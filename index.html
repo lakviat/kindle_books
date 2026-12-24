@@ -5,24 +5,35 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f7f5ef">
 <title>Kindle Books Studio — Book Review</title>
-<link rel="stylesheet" href="styles.css">
-<script src="books.js" defer></script>
-<script src="app.js" defer></script>
+<link rel="stylesheet" href="styles.css?v=2">
+<script src="books.js?v=2" defer></script>
+<script src="publishing.js" defer></script>
+<script src="app.js?v=2" defer></script>
 </head>
 <body>
 <header class="header">
   <div class="brand"><span class="brand-mark" aria-hidden="true">K<span>.</span></span><div><strong>Kindle Books Studio</strong><small>Book review workspace</small></div></div>
-  <div class="header-actions"><span class="draft-pill"><i></i> Concept proof</span><button class="secondary" id="exportBtn" title="Export review decisions and notes">Export reviews <span aria-hidden="true">↓</span></button><button class="secondary compact" id="importBtn" title="Import previously exported reviews">Import</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
+  <div class="header-actions"><span class="draft-pill" id="headerBookStatus"><i></i> Concept proof</span><button class="secondary" id="exportBtn" title="Export review decisions and notes">Export reviews <span aria-hidden="true">↓</span></button><button class="secondary compact" id="importBtn" title="Import previously exported reviews">Import</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
 </header>
 <main class="workspace">
   <aside class="sidebar" id="sidebar" aria-label="Book library and pages">
-    <div class="library"><div class="eyebrow">LIBRARY</div><label class="sr" for="bookSelect">Book</label><select id="bookSelect"></select><div class="book-meta" id="bookMeta"></div></div>
-    <div class="side-progress"><div class="row"><strong>Review progress</strong><span id="progressCount" class="mono">0 / 102</span></div><div class="progress-track"><div id="progressFill"></div></div><div class="progress-labels"><span id="approvedCount">0 approved</span><span id="revisionCount">0 changes</span></div></div>
-    <div class="side-controls"><div class="row"><strong>Pages</strong><button id="coverBtn" class="text-btn">Go to cover</button></div><label class="sr" for="filter">Filter pages</label><select id="filter"><option value="all">All pages</option><option value="pending">Awaiting review</option><option value="approved">Approved</option><option value="revision">Needs changes</option></select><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" placeholder="Find a page or animal…" aria-label="Find a page or animal"></label></div>
-    <nav class="page-nav" id="thumbnails" aria-label="Pages"></nav>
+    <div class="sidebar-tabs" role="tablist" aria-label="Workspace navigation"><button id="libraryTab" role="tab" aria-selected="true" aria-controls="libraryPanel" class="active">Library</button><button id="pagesTab" role="tab" aria-selected="false" aria-controls="pagesPanel">Pages</button></div>
+    <section id="libraryPanel" class="sidebar-panel catalog-panel" role="tabpanel" aria-labelledby="libraryTab">
+      <div class="catalog-head"><div class="row"><h2>Publishing library</h2><span id="libraryCount" class="mono"></span></div><div class="catalog-metrics" aria-label="Publishing summary"><button type="button" data-catalog-filter="all" aria-pressed="true"><strong id="countTracked">0</strong><small>Books</small></button><button type="button" data-catalog-filter="submitted"><strong id="countSubmitted">0</strong><small>In review</small></button><button type="button" data-catalog-filter="published"><strong id="countPublished">0</strong><small>Live</small></button></div></div>
+      <div class="catalog-controls"><label class="search-box"><span aria-hidden="true">⌕</span><input id="bookSearch" placeholder="Find a book…" aria-label="Search books"></label><label class="sr" for="bookStatusFilter">Filter by publishing status</label><select id="bookStatusFilter"><option value="all">All publishing statuses</option><option value="history">All past and current submissions</option><option value="draft">Draft / not submitted</option><option value="ready">Ready to submit</option><option value="submitted">Submitted / in review</option><option value="changes_requested">Changes requested</option><option value="published">Published / live</option><option value="archived">Archived</option></select></div>
+      <nav id="catalogList" class="catalog-list" aria-label="Books"></nav>
+      <section id="publishingDetails" class="publishing-details" aria-label="Selected book publishing status"></section>
+      <p class="catalog-source">Statuses are updated manually after checking Amazon KDP.</p>
+    </section>
+    <section id="pagesPanel" class="sidebar-panel" role="tabpanel" aria-labelledby="pagesTab" hidden>
+      <div class="library"><div class="eyebrow">SELECTED BOOK</div><strong id="selectedBookTitle"></strong><div class="book-meta" id="bookMeta"></div></div>
+      <div class="side-progress"><div class="row"><strong>Review progress</strong><span id="progressCount" class="mono">0 / 102</span></div><div class="progress-track"><div id="progressFill"></div></div><div class="progress-labels"><span id="approvedCount">0 approved</span><span id="revisionCount">0 changes</span></div></div>
+      <div class="side-controls"><div class="row"><strong>Pages</strong><button id="coverBtn" class="text-btn">Go to cover</button></div><label class="sr" for="filter">Filter pages</label><select id="filter"><option value="all">All pages</option><option value="pending">Awaiting review</option><option value="approved">Approved</option><option value="revision">Needs changes</option></select><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" placeholder="Find a page or animal…" aria-label="Find a page or animal"></label></div>
+      <nav class="page-nav" id="thumbnails" aria-label="Pages"></nav>
+    </section>
   </aside>
   <section class="reader">
-    <div class="reader-toolbar"><div><button id="mobilePages" class="secondary pages-toggle">Pages</button><div id="chapter" class="eyebrow">FRONT COVER</div><h1 id="currentTitle">My First 100 Animals</h1></div><div class="reader-options"><button class="secondary reader-focus" id="focusBtn" aria-pressed="false" title="Hide the review workspace for an immersive book preview">Reader view</button><div class="view-toggle" aria-label="View mode"><button id="singleBtn" aria-pressed="true" class="active">Single</button><button id="spreadBtn" aria-pressed="false">Spread</button></div></div></div>
+    <div class="reader-toolbar"><div><button id="mobilePages" class="secondary pages-toggle" aria-controls="sidebar" aria-expanded="false">Library &amp; pages</button><div id="chapter" class="eyebrow">FRONT COVER</div><h1 id="currentTitle">My First 100 Animals</h1></div><div class="reader-options"><button class="secondary reader-focus" id="focusBtn" aria-pressed="false" title="Hide the review workspace for an immersive book preview">Reader view</button><div class="view-toggle" aria-label="View mode"><button id="singleBtn" aria-pressed="true" class="active">Single</button><button id="spreadBtn" aria-pressed="false">Spread</button></div></div></div>
     <div class="reader-canvas" id="readerCanvas">
       <button class="arrow prev" id="prev" aria-label="Previous page">‹</button>
       <div id="bookStage" class="book-stage" aria-label="Book preview"></div>

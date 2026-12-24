@@ -4,3 +4,56 @@
 
 /* Optional distraction-free Kindle-style reader. */
 .reader-options{display:flex;align-items:center;gap:9px;flex:none}.reader-focus{font-size:11px;padding:8px 10px}.reader-focus-mode .workspace{grid-template-columns:minmax(0,1fr)}.reader-focus-mode .sidebar,.reader-focus-mode .review,.reader-focus-mode .pages-toggle{display:none}.reader-focus-mode .reader-toolbar{width:min(100%,1100px);margin:0 auto}.reader-focus-mode .reader-canvas{padding-left:58px;padding-right:58px}.reader-focus-mode .reader-canvas .arrow.prev{left:max(7px,calc(50% - 390px))}.reader-focus-mode .reader-canvas .arrow.next{right:max(7px,calc(50% - 390px))}.reader-focus-mode .reader-canvas:has(.spread) .arrow.prev{left:max(7px,calc(50% - 550px))}.reader-focus-mode .reader-canvas:has(.spread) .arrow.next{right:max(7px,calc(50% - 550px))}@media(max-width:850px){.reader-options{flex-direction:column;align-items:flex-end;gap:6px}.reader-focus{padding:6px 8px;font-size:10px}.reader-focus-mode .reader-canvas{padding-left:37px;padding-right:37px}.reader-focus-mode .reader-canvas .arrow.prev,.reader-focus-mode .reader-canvas:has(.spread) .arrow.prev{left:5px}.reader-focus-mode .reader-canvas .arrow.next,.reader-focus-mode .reader-canvas:has(.spread) .arrow.next{right:5px}}
+
+/* Shared catalog: book publication state is separate from per-page design review. */
+.workspace{grid-template-columns:288px minmax(0,1fr) 280px}
+.sidebar-tabs{display:flex;gap:4px;padding:12px 14px;border-bottom:1px solid var(--line);flex:none;background:var(--white)}
+.sidebar-tabs button{flex:1;font-size:12px;border:1px solid transparent;border-radius:7px;padding:9px 8px;color:var(--muted)}
+.sidebar-tabs button:hover{background:#f2f4ed}
+.sidebar-tabs button.active{color:var(--accent);background:#e8eee4;border-color:#d8e2d4}
+.sidebar-panel{display:flex;flex-direction:column;min-height:0;flex:1}
+.sidebar-panel[hidden]{display:none}
+.catalog-panel{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#ced5c9 transparent}
+.catalog-head{padding:18px 15px 12px;flex:none}
+.catalog-head h2{font-size:15px;letter-spacing:-.25px;margin:0;line-height:1.3}
+.catalog-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px}
+.catalog-metrics button{display:grid;gap:4px;text-align:left;padding:8px;background:#f4f5ef;border:1px solid var(--line);border-radius:7px;min-width:0}
+.catalog-metrics button[aria-pressed="true"]{background:#e8eee4;border-color:#cadac8;color:var(--accent)}
+.catalog-metrics button:hover{background:#e3ebe0}
+.catalog-metrics strong{font-size:19px;line-height:1.1;font-variant-numeric:tabular-nums}
+.catalog-metrics small{font-weight:600;font-size:10px;line-height:1.2;color:var(--muted)}
+.catalog-controls{padding:0 15px 10px;flex:none;display:grid;gap:7px}
+.catalog-controls select{width:100%;font-size:11px;height:34px}
+.catalog-list{padding:0 10px 12px;flex:1 0 110px;min-height:110px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#ced5c9 transparent}
+.catalog-book{width:100%;display:grid;grid-template-columns:63px minmax(0,1fr);gap:10px;align-items:center;text-align:left;padding:9px;border:1px solid transparent;border-radius:9px;margin-bottom:4px}
+.catalog-book:hover{background:#f1f4ee}
+.catalog-book.active{background:#e8eee4;border-color:#c5d5c3}
+.catalog-cover{display:block;width:63px;aspect-ratio:1;border-radius:2px 5px 5px 2px;border:1px solid #0002;background:#dce6d4;box-shadow:2px 3px 6px #203d2b26;overflow:hidden;position:relative;background-repeat:no-repeat}
+.catalog-cover:after{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(90deg,#15231e4b,transparent);pointer-events:none}
+.catalog-cover.no-art{display:grid;place-items:center;padding:7px;text-align:center;color:var(--muted);font-size:9px}
+.catalog-book-info{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+.catalog-book-info strong{font-size:12px;line-height:1.2;overflow-wrap:anywhere}
+.catalog-book-info small{font-size:10px;color:var(--muted);font-weight:500;line-height:1.3}
+.publication-status{font-size:9px;font-weight:700;line-height:1.2;display:inline-flex;align-items:center;gap:4px;border-radius:5px;background:#edeee9;color:#65736a;padding:4px 5px;white-space:normal}
+.publication-status.draft,.draft-pill.draft{background:#fbecd0;color:#885711}
+.publication-status.ready,.draft-pill.ready{background:#e5f0e0;color:#386247}
+.publication-status.review,.draft-pill.review{background:#e6eefa;color:#335888}
+.publication-status.warning,.draft-pill.warning{background:#f9e4da;color:#9d4822}
+.publication-status.live,.draft-pill.live{background:#d9efdd;color:#27643c}
+.publication-status.muted,.draft-pill.muted{background:#eeefe9;color:#64736b}
+.publishing-details{margin:0 12px 8px;padding:13px 12px;background:#f6f7f2;border:1px solid var(--line);border-radius:9px;flex:none}
+.publishing-details h3{font-size:12px;margin:0}
+.publication-meta{font-size:10px;color:var(--muted);line-height:1.5;margin-top:7px}
+.edition-list{margin:9px 0 0;border-top:1px solid var(--line)}
+.edition-row{padding:9px 0;display:flex;justify-content:space-between;align-items:flex-start;gap:8px;border-bottom:1px solid var(--line)}
+.edition-row strong{font-size:11px;font-weight:700;display:block}
+.edition-row small{font-size:9px;display:block;line-height:1.4;color:var(--muted);margin-top:3px}
+.edition-row .publication-status{flex:none;max-width:58%;text-align:center}
+.listing-link{display:block;padding:7px 0;font-size:11px;color:var(--accent)}
+.publication-next{margin-top:10px;color:var(--muted);font-size:10px;line-height:1.5}
+.publication-next strong{display:block;margin-bottom:3px;color:var(--ink);font-size:10px}
+.catalog-source{font-size:10px;color:var(--muted);line-height:1.4;margin:0 15px 12px;flex:none}
+.library #selectedBookTitle{display:block;margin:8px 0 5px;font-size:14px}
+@media(max-width:1100px) and (min-width:851px){.workspace{grid-template-columns:242px minmax(0,1fr) 235px}.reader-focus-mode .workspace{grid-template-columns:minmax(0,1fr)}.catalog-metrics button{padding:7px 5px}.catalog-metrics small{font-size:9px}.catalog-book{grid-template-columns:54px minmax(0,1fr);gap:8px}.catalog-cover{width:54px}}
+@media(max-width:850px){.sidebar{width:min(320px,90vw)}.catalog-head{padding-top:15px}.sidebar-tabs{padding-top:9px;padding-bottom:9px}.catalog-panel{overscroll-behavior:contain}}
+.reader-focus-mode .workspace{grid-template-columns:minmax(0,1fr)}

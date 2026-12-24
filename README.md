@@ -14,11 +14,29 @@ Visit http://localhost:8000. The site uses plain HTML, CSS, and JavaScript; no b
 
 - Turn pages with one click, arrow buttons, keyboard, or touch swipe.
 - Switch between individual pages and actual facing-page groupings. Use Reader view to hide the review sidebars.
-- Search/filter the thumbnail list. Jump to the cover or any interior page.
+- Browse the left-hand Library tab by title, status, or edition. Each book shows its actual front-cover proof. Selecting a book opens its front cover. Switch to Pages for the review thumbnails, page search, filters, and cover shortcuts.
+- Publishing status is maintained separately per edition (paperback, hardcover, Kindle eBook) and is shared by all visitors. The dashboard counts unique books and separates active submissions from live titles. It is not connected to Amazon; do not mark an edition submitted or published until KDP confirms it.
 - Approve concept design or request changes; record notes per page.
 - Review decisions save in the current browser and can be exported/imported as JSON. They **do not automatically sync across devices**.
-- Export includes all page decisions and notes.
-- Add additional books to the catalog in `books.js` using stable page IDs. Never reuse a book ID for an unrelated edition.
+- Export includes all page decisions and notes, plus a snapshot of the shared publication metadata. Import restores page reviews only; it never overwrites the verified shared status.
+- Add additional books to the catalog in `books.js` using stable book/page IDs. Never reuse an ID for an unrelated title. Use `type:"cover"` first, numbered interior pages (including generic `type:"picture"`), and `type:"back"` last. Artwork can be a whole image (`art:{src:"assets/file.webp"}`) or an existing concept-sheet tile. Define a title-specific `backCopy` heading and description.
+
+## Maintain the publishing catalog
+
+The version-controlled `publication.editions` manifest is the source of truth, not a browser-only status field. Update the record in `books.js` after verifying the status in Amazon KDP, then deploy the website. Each book supports multiple editions independently. A record looks like:
+
+```js
+publication: {
+  editions: [
+    { format: "Paperback", status: "draft", price: "$19.99 proposed" },
+    { format: "Hardcover", status: "not_started" },
+    { format: "Kindle eBook", status: "not_started" }
+  ],
+  nextStep: "Print-quality artwork and final print files required before KDP submission."
+}
+```
+
+Statuses: `not_started`, `draft`, `ready`, `submitted`, `in_review`, `changes_requested`, `published`, and `archived`. Add verified dates (`submittedAt`, `publishedAt`, YYYY-MM-DD), identifiers (`asin`, `isbn`), and a public Amazon listing `url` when available. Never include account credentials, tax details, or personal data in this public repository. The catalog is scalable and searchable; it contains no mock books or fabricated KDP events.
 
 ## Content and publishing caveats
 

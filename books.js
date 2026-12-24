@@ -24,7 +24,12 @@ const animals = animalGroups.flatMap(g=>g.names.map((name,i)=>{
   return {id:name.toLowerCase().replace(/[^a-z0-9]+/g,"-"),type:"animal",label:name,chapter:g.label,art:SHEETS[g.id]?{src:SHEETS[g.id],grid:n,index:i}:null};
 })).map((p,i)=>({...p,number:i+1,paper:colors[i%colors.length]}));
 const BOOKS=[{
-  id:"my-first-100-animals-v1",title:"My First 100 Animals",subtitle:"Look, Learn & Discover",size:"8.5 × 8.5 in",interiorCount:100,
+  id:"my-first-100-animals-v1",title:"My First 100 Animals",subtitle:"Look, Learn & Discover",size:"8.5 × 8.5 in",interiorCount:100, language:"English", ageRange:"3–5 years (proposed)",
+  backCopy:{heading:"A whole world of animals awaits!",description:"Meet 100 animals from familiar pets to amazing ocean creatures. Explore their names and colorful illustrations, one animal at a time."},
+  publication:{
+    editions:[{format:"Paperback",status:"draft",price:"$19.99 proposed"},{format:"Hardcover",status:"not_started"},{format:"Kindle eBook",status:"not_started"}],
+    nextStep:"Print-quality artwork and final print files required before KDP submission."
+  },
   pages:[
     {id:"front-cover",type:"cover",label:"Front cover",chapter:"Front cover",art:{src:"assets/concept.webp",cover:true}},
     ...animals,
