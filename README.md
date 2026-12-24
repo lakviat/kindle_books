@@ -13,7 +13,7 @@ python3 -m http.server 8000
 Visit http://localhost:8000. The site uses plain HTML, CSS, and JavaScript; no build step or external runtime dependencies.
 
 - Turn pages with one click, arrow buttons, keyboard, or touch swipe.
-- Switch between individual pages and actual facing-page groupings.
+- Switch between individual pages and actual facing-page groupings. Use Reader view to hide the review sidebars.
 - Search/filter the thumbnail list. Jump to the cover or any interior page.
 - Approve concept design or request changes; record notes per page.
 - Review decisions save in the current browser and can be exported/imported as JSON. They **do not automatically sync across devices**.
@@ -26,7 +26,7 @@ All illustrations are original generated concept art for design review. Contact-
 
 ## Hosting
 
-The folder can be served by any static web host. A private repository is recommended for unpublished manuscript assets. GitHub Pages may be publicly visible depending on plan and settings; do not turn it on for unpublished assets without explicit approval.
+The folder can be served by any static web host. This repository contains an explicitly authorized public digital concept proof, including artwork. To host it on GitHub Pages, select Settings → Pages → Deploy from a branch → main → /(root). A .nojekyll file disables Jekyll processing. The public review URL is https://lakviat.github.io/kindle_books/ once deployment succeeds. Review records remain local to each browser; no data is sent to the repository.
 
 ## Tests
 

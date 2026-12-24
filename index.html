@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f5ef">
+<title>Kindle Books Studio — Book Review</title>
+<link rel="stylesheet" href="styles.css">
+<script src="books.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <div class="brand"><span class="brand-mark" aria-hidden="true">K<span>.</span></span><div><strong>Kindle Books Studio</strong><small>Book review workspace</small></div></div>
+  <div class="header-actions"><span class="draft-pill"><i></i> Concept proof</span><button class="secondary" id="exportBtn" title="Export review decisions and notes">Export reviews <span aria-hidden="true">↓</span></button><button class="secondary compact" id="importBtn" title="Import previously exported reviews">Import</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
+</header>
+<main class="workspace">
+  <aside class="sidebar" id="sidebar" aria-label="Book library and pages">
+    <div class="library"><div class="eyebrow">LIBRARY</div><label class="sr" for="bookSelect">Book</label><select id="bookSelect"></select><div class="book-meta" id="bookMeta"></div></div>
+    <div class="side-progress"><div class="row"><strong>Review progress</strong><span id="progressCount" class="mono">0 / 102</span></div><div class="progress-track"><div id="progressFill"></div></div><div class="progress-labels"><span id="approvedCount">0 approved</span><span id="revisionCount">0 changes</span></div></div>
+    <div class="side-controls"><div class="row"><strong>Pages</strong><button id="coverBtn" class="text-btn">Go to cover</button></div><label class="sr" for="filter">Filter pages</label><select id="filter"><option value="all">All pages</option><option value="pending">Awaiting review</option><option value="approved">Approved</option><option value="revision">Needs changes</option></select><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" placeholder="Find a page or animal…" aria-label="Find a page or animal"></label></div>
+    <nav class="page-nav" id="thumbnails" aria-label="Pages"></nav>
+  </aside>
+  <section class="reader">
+    <div class="reader-toolbar"><div><button id="mobilePages" class="secondary pages-toggle">Pages</button><div id="chapter" class="eyebrow">FRONT COVER</div><h1 id="currentTitle">My First 100 Animals</h1></div><div class="reader-options"><button class="secondary reader-focus" id="focusBtn" aria-pressed="false" title="Hide the review workspace for an immersive book preview">Reader view</button><div class="view-toggle" aria-label="View mode"><button id="singleBtn" aria-pressed="true" class="active">Single</button><button id="spreadBtn" aria-pressed="false">Spread</button></div></div></div>
+    <div class="reader-canvas" id="readerCanvas">
+      <button class="arrow prev" id="prev" aria-label="Previous page">‹</button>
+      <div id="bookStage" class="book-stage" aria-label="Book preview"></div>
+      <button class="arrow next" id="next" aria-label="Next page">›</button>
+    </div>
+    <div class="reader-footer"><div id="pagePosition" class="page-position" aria-live="polite">Front cover</div><div class="scrubber-row"><button id="first" class="icon-button" aria-label="Go to front cover">|‹</button><input id="scrubber" type="range" min="0" max="101" value="0" aria-label="Jump to page"><button id="last" class="icon-button" aria-label="Go to back cover">›|</button></div><div class="nav-buttons"><button class="secondary" id="prevBottom">← Previous</button><button class="primary" id="nextBottom">Next page →</button></div><div class="hint">Click the page, use the arrows, or swipe to turn. Every session starts at the cover.</div></div>
+  </section>
+  <aside class="review" aria-label="Page review">
+    <div class="review-heading"><div class="eyebrow">REVIEW</div><h2 id="reviewTitle">Front cover</h2><div id="reviewStatus" class="status pending"><i></i> Awaiting review</div></div>
+    <div class="review-body"><div id="artStatus" class="art-info">Illustration preview · not print-ready</div><div class="decision-buttons"><button class="approve" id="approveBtn"><span aria-hidden="true">✓</span> Approve design</button><button class="revise" id="reviseBtn"><span aria-hidden="true">✎</span> Request changes</button><button id="resetBtn" class="text-btn reset">Reset decision</button></div>
+      <label class="notes-label" for="notes">Revision notes</label><textarea id="notes" rows="6" placeholder="What should we change on this page?"></textarea><span class="save-state" id="saveState">Saved in this browser</span>
+      <button id="approveNext" class="primary review-next">Approve &amp; next <span aria-hidden="true">→</span></button>
+    </div>
+    <div class="review-bottom"><strong>Review checklist</strong><ul><li>Spelling and age-appropriate wording</li><li>Animal features and accuracy</li><li>Colors, readability and composition</li><li>Print resolution checked separately</li></ul><small>Decisions are saved locally. Export to transfer them across devices.</small></div>
+  </aside>
+</main>
+<div id="shade" class="shade" hidden></div><div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>
