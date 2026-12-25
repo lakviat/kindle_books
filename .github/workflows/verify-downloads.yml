@@ -5,35 +5,30 @@ on:
     paths:
       - 'downloads/**'
       - 'downloads.js'
+      - 'downloads.css'
+      - 'index.html'
       - 'files.js'
       - 'tools/pack-downloads.py'
       - 'tests/**'
       - '.github/workflows/verify-downloads.yml'
   workflow_dispatch:
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
-    branches: [main]
 permissions:
   contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
       - name: Check catalog, PDF parts and static downloads
-        if: github.event_name != 'workflow_run'
         run: |
           node tests/catalog.test.cjs
           node tests/downloads.test.cjs
           node tests/direct-links.test.cjs
           python3 tests/direct-downloads.py
       - name: Save each file in Chrome on a desktop and a mobile viewport
-        if: github.event_name != 'workflow_run'
         run: |
           npm install --no-audit --no-fund --ignore-scripts --prefix "$RUNNER_TEMP/ui" playwright-core@1.57.0
           python3 -m http.server 8092 --bind 127.0.0.1 > "$RUNNER_TEMP/reader.log" 2>&1 &
@@ -42,5 +37,23 @@ jobs:
           curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8092/ > /dev/null
           NODE_PATH="$RUNNER_TEMP/ui/node_modules" node tests/save-print-files.cjs
       - name: Download and verify the published PDFs and ZIP
-        if: github.event_name != 'push'
-        run: python3 tests/direct-downloads.py --live
+        run: |
+          # Branch-based Pages deployments run separately from this check.
+          # Wait until the public manifest and controls match the local build.
+          root=https://lakviat.github.io/kindle_books
+          for attempt in {1..15}; do
+            ready=yes
+            for file in files.js downloads.js downloads.css index.html; do
+              if ! curl -fsSL --max-time 20 "$root/$file?check=$GITHUB_SHA-$attempt" | cmp -s "$file" -; then
+                ready=no
+                break
+              fi
+            done
+            if [[ "$ready" == yes ]]; then
+              python3 tests/direct-downloads.py --live
+              exit 0
+            fi
+            sleep 12
+          done
+          echo 'GitHub Pages did not serve the expected manifest and controls.' >&2
+          exit 1
