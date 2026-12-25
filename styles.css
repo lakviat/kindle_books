@@ -175,3 +175,8 @@ body:has(#pageZoom[open]) {overflow:hidden}
 @media(max-width:375px) {
  .portrait-proof .reader-canvas {padding-inline:36px}
 }
+/* Give both halves of a narrow spread room. Keep the full-size controls below. */
+@media(max-width:420px) {
+ .portrait-proof .reader-canvas:has(.book-stage.spread) {padding-inline:9px}
+ .portrait-proof .reader-canvas:has(.book-stage.spread) .arrow {display:none}
+}
