@@ -27,12 +27,12 @@ BOOKS.push({
   "editions": [
    {
     "format": "Paperback",
-    "status": "not_submitted",
-    "price": "$19.99 US proposed",
+    "status": "in_review",
+    "price": "$19.99 US",
     "trimSize": "8.5 × 11 in"
    }
   ],
-  "nextStep": "Review the artwork and fact-check the answers. Confirm standard color, bleed and pricing in the KDP preview before submission."
+  "nextStep": "KDP is reviewing this paperback. Add the Amazon link when the Bookshelf shows Live."
  },
  "pages": [
   {
