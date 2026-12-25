@@ -22,7 +22,8 @@ BOOKS.push({
    "6x9"
   ],
   "directory": "assets/express-r1",
-  "dpi": 302
+  "dpi": 302,
+  "assetVersion": "e030cf5828ce"
  },
  "publication": {
   "editions": [
@@ -99,7 +100,7 @@ BOOKS.push({
    "number": 7,
    "label": "Fair shares",
    "chapter": "Dining car",
-   "searchText": "PUZZLE  04 ON THE CASE Fair shares Twelve cookies are ready for the feast. Pip puts the same number on each of three plates. How many go on a plate? CHECK IT   /   p. 72 7 ? ? ? On each plate",
+   "searchText": "PUZZLE  04 ON THE CASE Fair shares When the tin turns up, Pip will share all 12 cookies equally among three plates. How many will go on each plate? CHECK IT   /   p. 72 7 ? ? ? On each plate",
    "puzzleNumber": 4
   },
   {
@@ -126,7 +127,7 @@ BOOKS.push({
    "number": 10,
    "label": "Ticket riddle 1",
    "chapter": "Dining car",
-   "searchText": "PUZZLE  07 COLLECT A LETTER Ticket riddle 1 Solve the riddle. Use each of the jumbled letters once. Put the first letter of your answer on the ticket on page 2. CHECK IT   /   p. 72 10 I seem to change shape from night to night. Sometimes I look like one of our moon cookies. What am I? O   M   O   N Hint • I have craters, and I travel around Earth.",
+   "searchText": "PUZZLE  07 COLLECT A LETTER Ticket riddle 1 Solve the riddle. Use each of the jumbled letters once. Put the first letter of your answer on the ticket on page 2. CHECK IT   /   p. 72 10 I seem to change shape from night to night. Sometimes I look like a thin, curved cookie. What am I? O   M   O   N Hint • I have craters, and I travel around Earth.",
    "puzzleNumber": 7
   },
   {
@@ -179,7 +180,7 @@ BOOKS.push({
    "number": 16,
    "label": "On the handle",
    "chapter": "Baggage car",
-   "searchText": "PUZZLE  12 SECRET MESSAGE On the handle A sticker is stuck to Pip’s tail. What does it say? Match each symbol to its letter in the key. CHECK IT   /   p. 73 16 SYMBOL KEY A D E F I N V “A word can be just one letter.”",
+   "searchText": "PUZZLE  12 SECRET MESSAGE On the handle A sticker from a suitcase handle is stuck to Pip’s tail. What does it say? Match each symbol to its letter in the key. CHECK IT   /   p. 73 16 SYMBOL KEY A D E F I N V “A word can be just one letter.”",
    "puzzleNumber": 12
   },
   {
@@ -223,7 +224,7 @@ BOOKS.push({
    "number": 21,
    "label": "Among the leaves",
    "chapter": "Greenhouse car",
-   "searchText": "PUZZLE  16 WORD SEARCH Among the leaves Find all six words. Look to the right and straight down. CHECK IT   /   p. 74 21 M Z P V E H B U M W H L E A F F I R W R N N K L B L O O M W S S I A G O X A I T E O M T W T V E O W U S E E D M H U R I L R G N BLOOM SEED LEAF STEM WATER ROOT",
+   "searchText": "PUZZLE  16 WORD SEARCH Among the leaves Find all six words. Look to the right and straight down. CHECK IT   /   p. 74 21 M Z P V E H B U M W H L E A F F I R W R N N K L B L O O M W S S I A G O X A I T E O M T W T V E O W U S E E D M Q U R I L R G N BLOOM SEED LEAF STEM WATER ROOT",
    "puzzleNumber": 16
   },
   {
@@ -303,7 +304,7 @@ BOOKS.push({
    "number": 30,
    "label": "The reading nook",
    "chapter": "Library car",
-   "searchText": "PUZZLE  24 WORD SEARCH The reading nook Find all six words. Look to the right, straight down and diagonally down to the right. CHECK IT   /   p. 75 30 A L L V R X A G A K B S D W V Z E S T Z T W V X P E H W B O O K A I O E Y Y R T G E I G L J E Y E I A K U F A X M S P I N E D Z BOOK SHELF STORY PAGE READ SPINE",
+   "searchText": "PUZZLE  24 WORD SEARCH The reading nook Find all six words. Look to the right, straight down and diagonally down to the right. CHECK IT   /   p. 75 30 A L L V R X A G A K B S D W V Z E S T Z T W V X P E H W B O O K A I O E Y Y R T G E I G L J E Y E I A K Q F A X M S P I N E D Z BOOK SHELF STORY PAGE READ SPINE",
    "puzzleNumber": 24
   },
   {
@@ -339,7 +340,7 @@ BOOKS.push({
    "number": 34,
    "label": "Ticket riddle 4",
    "chapter": "Library car",
-   "searchText": "PUZZLE  28 COLLECT A LETTER Ticket riddle 4 Solve the riddle. Use each of the jumbled letters once. Put the first letter of your answer on the ticket on page 2. CHECK IT   /   p. 75 34 I am a single sheet in a book. I can also grow on a branch. What am I? E   L   A   F Hint • In the fall, lots of me land on the ground.",
+   "searchText": "PUZZLE  28 COLLECT A LETTER Ticket riddle 4 Solve the riddle. Use each of the jumbled letters once. Put the first letter of your answer on the ticket on page 2. CHECK IT   /   p. 75 34 I am a single sheet in a book. I can also grow on a branch. What am I? E   L   A   F Hint • In the fall, I might drift down from a tree.",
    "puzzleNumber": 28
   },
   {
@@ -356,7 +357,7 @@ BOOKS.push({
    "number": 36,
    "label": "The mystery solo",
    "chapter": "Music car",
-   "searchText": "PUZZLE  29 DEDUCTION The mystery solo Who played the tuba? CHECK IT   /   p. 76 36 1 The three musicians played different instruments. One drum, one flute and one tuba. 2 Bo played the flute. 3 Lin played neither flute nor drum. Bo Lin Tess Which clue helped you decide?",
+   "searchText": "PUZZLE  29 DEDUCTION The mystery solo Who played the tuba? CHECK IT   /   p. 76 36 1 One musician played the drum, one played the flute and one played the tuba. 2 Bo played the flute. 3 Lin played neither flute nor drum. Bo Lin Tess Which clue helped you decide?",
    "puzzleNumber": 29
   },
   {
@@ -365,7 +366,7 @@ BOOKS.push({
    "number": 37,
    "label": "Echo practice",
    "chapter": "Music car",
-   "searchText": "PUZZLE  30 EAGLE EYES Echo practice Every instrument plays a pair of beats twice, like A B A B. Which line breaks the rule? CHECK IT   /   p. 76 37 A B C D E F",
+   "searchText": "PUZZLE  30 EAGLE EYES Echo practice Each line should repeat a pair of beats, like A B A B. Which line breaks the rule? CHECK IT   /   p. 76 37 A B C D E F",
    "puzzleNumber": 30
   },
   {
@@ -383,7 +384,7 @@ BOOKS.push({
    "number": 39,
    "label": "A little louder",
    "chapter": "Music car",
-   "searchText": "PUZZLE  32 SECRET MESSAGE A little louder The scrap that flew out of the tuba has a warning for noisy mice. Match each symbol to its letter in the key. CHECK IT   /   p. 76 39 SYMBOL KEY E I N O P T W “The first word has two letter T’s.”",
+   "searchText": "PUZZLE  32 SECRET MESSAGE A little louder The scrap that flew out of the tuba has a warning for noisy mice. Match each symbol to its letter in the key. CHECK IT   /   p. 76 39 SYMBOL KEY E I N O P T W “The letter T appears twice in the first word.”",
    "puzzleNumber": 32
   },
   {
@@ -507,7 +508,7 @@ BOOKS.push({
    "number": 53,
    "label": "Through the lens",
    "chapter": "Telescope car",
-   "searchText": "PUZZLE  44 EAGLE EYES Through the lens Find three stars in a straight line, side by side, up and down or diagonally. Give the row and column of the middle star. CHECK IT   /   p. 78 53 1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8",
+   "searchText": "PUZZLE  44 EAGLE EYES Through the lens Find three stars in a straight line with no gaps. Look across, down or diagonally. Give the row and column of the middle star. CHECK IT   /   p. 78 53 1 1 2 2 3 3 4 4 5 5 6 6 7 7 8 8",
    "puzzleNumber": 44
   },
   {
@@ -587,7 +588,7 @@ BOOKS.push({
    "number": 62,
    "label": "Parcel patrol",
    "chapter": "Post Office car",
-   "searchText": "PUZZLE  52 DEDUCTION Parcel patrol Only one of these notes is true. Where is the parcel? CHECK IT   /   p. 79 62 1 Note A says, “It’s in bin 1.” 2 Note B says, “It’s not in bin 1.” 3 Note C says, “It’s not in bin 3.” Bin 1 Bin 2 Bin 3 Which clue helped you decide?",
+   "searchText": "PUZZLE  52 DEDUCTION Parcel patrol One of three bins holds a parcel of socks. Only one note is true. Which bin holds the parcel? CHECK IT   /   p. 79 62 1 Note A says, “It’s in bin 1.” 2 Note B says, “It’s not in bin 1.” 3 Note C says, “It’s not in bin 3.” Bin 1 Bin 2 Bin 3 Which clue helped you decide?",
    "puzzleNumber": 52
   },
   {
@@ -596,7 +597,7 @@ BOOKS.push({
    "number": 63,
    "label": "Sorting time",
    "chapter": "Post Office car",
-   "searchText": "PUZZLE  53 WORD SEARCH Sorting time Find all six words. Look to the right, straight down and diagonally down to the right. CHECK IT   /   p. 79 63 U K N S A E U A U P O S T I O P H I A L M A I L H X A E S S M R B C R T F E U P Z A M T I A A D I R Z E S M T L L D N R B R E N STAMP LETTER MAIL POST CARD SEAL",
+   "searchText": "PUZZLE  53 WORD SEARCH Sorting time Find all six words. Look to the right, straight down and diagonally down to the right. CHECK IT   /   p. 79 63 U K N S A E U A U P O S T I O P H I A L M A I L H X A E S S M R B C R T Q E U P Z A M T I A A D I R Z E S M T L L D N R B R E N STAMP LETTER MAIL POST CARD SEAL",
    "puzzleNumber": 53
   },
   {
@@ -692,7 +693,7 @@ BOOKS.push({
    "number": 74,
    "label": "Answers 15–21",
    "chapter": "Answer key",
-   "searchText": "ANSWER KEY    /    CAR  03 Greenhouse car 19   Maze 16   Words M Z P V E H B U M W H L E A F F I R W R N N K L B L O O M W S S I A G O X A I T E O M T W T V E O W U S E E D M H U R I L R G N 15 A secret stitch LOOK IN A BOOK. 17 Sprout by sprout 14 leaves. Start at 2 and add 3 each day. 18 Hearts in bloom 10 hearts. From top to bottom, the rows have 0, 2, 2, 1, 1, 2, 1, 1. 20 Watering time Rose. The only order is Fern, Rose, Mint. 21 Ticket riddle 3 INK. Save the letter I for box 3. PUZZLES  15 – 21 74"
+   "searchText": "ANSWER KEY    /    CAR  03 Greenhouse car 19   Maze 16   Words M Z P V E H B U M W H L E A F F I R W R N N K L B L O O M W S S I A G O X A I T E O M T W T V E O W U S E E D M Q U R I L R G N 15 A secret stitch LOOK IN A BOOK. 17 Sprout by sprout 14 leaves. Start at 2 and add 3 each day. 18 Hearts in bloom 10 hearts. From top to bottom, the rows have 0, 2, 2, 1, 1, 2, 1, 1. 20 Watering time Rose. The only order is Fern, Rose, Mint. 21 Ticket riddle 3 INK. Save the letter I for box 3. PUZZLES  15 – 21 74"
   },
   {
    "type": "answer",
@@ -700,7 +701,7 @@ BOOKS.push({
    "number": 75,
    "label": "Answers 22–28",
    "chapter": "Answer key",
-   "searchText": "ANSWER KEY    /    CAR  04 Library car 23   Maze 24   Words A L L V R X A G A K B S D W V Z E S T Z T W V X P E H W B O O K A I O E Y Y R T G E I G L J E Y E I A K U F A X M S P I N E D Z 22 Shelf shuffle TURN. Bear, Door, Egg, Nest give T, U, R, N. 25 One empty shelf Top. Maps must go in the middle, with tales just below. 26 Key to the key TURN ME ONCE. 27 Bookmark mix-up Rows 2, 4 and 5. Check shapes 5, 3 and 2 in those rows. 28 Ticket riddle 4 LEAF. Save the letter L for box 4. PUZZLES  22 – 28 75"
+   "searchText": "ANSWER KEY    /    CAR  04 Library car 23   Maze 24   Words A L L V R X A G A K B S D W V Z E S T Z T W V X P E H W B O O K A I O E Y Y R T G E I G L J E Y E I A K Q F A X M S P I N E D Z 22 Shelf shuffle TURN. Bear, Door, Egg, Nest give T, U, R, N. 25 One empty shelf Top. Maps must go in the middle, with tales just below. 26 Key to the key TURN ME ONCE. 27 Bookmark mix-up Rows 2, 4 and 5. Check shapes 5, 3 and 2 in those rows. 28 Ticket riddle 4 LEAF. Save the letter L for box 4. PUZZLES  22 – 28 75"
   },
   {
    "type": "answer",
@@ -708,7 +709,7 @@ BOOKS.push({
    "number": 76,
    "label": "Answers 29–35",
    "chapter": "Answer key",
-   "searchText": "ANSWER KEY    /    CAR  05 Music car 31   Maze 33   Words Y U U E B A F J F L U T E E C U W P A J T C A U H O I H S I O T I E D A O T N Z J D H R N N V D P J U P G O L E C K D D R U M Z 29 The mystery solo Lin. Lin cannot play either of the other two instruments. 30 Echo practice E. The first beat is a ring but the third is a heart. 32 A little louder TIPTOE NOW. 34 Tap it back 14 taps. Each line has seven taps. The triangles are silent. 35 Ticket riddle 5 CELLO. Save the letter C for box 5. PUZZLES  29 – 35 76"
+   "searchText": "ANSWER KEY    /    CAR  05 Music car 31   Maze 33   Words Y U U E B A F J F L U T E E C U W P A J T C A U H O I H S I O T I E D A O T N Z J D H R N N V D P J U P G O L E C K D D R U M Z 29 The mystery solo Lin. Lin cannot play either of the other two instruments. 30 Echo practice E. The first beat is a ring, but the third is a heart. 32 A little louder TIPTOE NOW. 34 Tap it back 14 taps. Each line has seven taps. The triangles are silent. 35 Ticket riddle 5 CELLO. Save the letter C for box 5. PUZZLES  29 – 35 76"
   },
   {
    "type": "answer",
@@ -724,7 +725,7 @@ BOOKS.push({
    "number": 78,
    "label": "Answers 43–49",
    "chapter": "Answer key",
-   "searchText": "ANSWER KEY    /    CAR  07 Telescope car 43   Maze 48   Words E S T A R U K L Z M P O E S W E C O B O U C W N N O M A R S A S C N M A C B E V G R F E A L I E C E L A T E V T V M F Z L C Z I 44 Through the lens Row 4, column 5. The line goes from row 3, column 6 to row 5, column 4. 45 Star steps R. You land one row down and one square to the right of the star. 46 The red stamp TO THE POST. 47 The first flash Blue. Two more flashes after blue means blue was first. 49 Ticket riddle 7 ROCKET. Save the letter R for box 7. PUZZLES  43 – 49 78"
+   "searchText": "ANSWER KEY    /    CAR  07 Telescope car 43   Maze 48   Words E S T A R U K L Z M P O E S W E C O B O U C W N N O M A R S A S C N M A C B E V G R F E A L I E C E L A T E V T V M F Z L C Z I 44 Through the lens Row 4, column 5. The line goes from row 3, column 6 to row 5, column 4. 45 Star steps R. You land one row down and one square to the right of the star. 46 The red stamp TO THE POST. 47 The first flash Blue. Both other colors flashed after blue, so blue came first. 49 Ticket riddle 7 ROCKET. Save the letter R for box 7. PUZZLES  43 – 49 78"
   },
   {
    "type": "answer",
@@ -732,7 +733,7 @@ BOOKS.push({
    "number": 79,
    "label": "Answers 50–56",
    "chapter": "Answer key",
-   "searchText": "ANSWER KEY    /    CAR  08 Post Office car 51   Maze 53   Words U K N S A E U A U P O S T I O P H I A L M A I L H X A E S S M R B C R T F E U P Z A M T I A A D I R Z E S M T L L D N R B R E N 50 Letter by letter NIGHT CREW. 52 Parcel patrol Bin 3. A and B disagree, so one is true. C must be false. It’s in bin 3. 54 Pay the postage 4 + 5 + 8 = 17 cents. 55 The sorting stamp A and D. They start with a star and end with a ring. 56 Ticket riddle 8 TICKET. Save the letter T for box 8. PUZZLES  50 – 56 79"
+   "searchText": "ANSWER KEY    /    CAR  08 Post Office car 51   Maze 53   Words U K N S A E U A U P O S T I O P H I A L M A I L H X A E S S M R B C R T Q E U P Z A M T I A A D I R Z E S M T L L D N R B R E N 50 Letter by letter NIGHT CREW. 52 Parcel patrol Bin 3. A and B disagree, so one is true. C must be false. It’s in bin 3. 54 Pay the postage 4 + 5 + 8 = 17 cents. 55 The sorting stamp A and D. They start with a star and end with a ring. 56 Ticket riddle 8 TICKET. Save the letter T for box 8. PUZZLES  50 – 56 79"
   },
   {
    "type": "answer",

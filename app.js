@@ -22,7 +22,7 @@ function printImage(b,i,size,thumb=false){
   img.alt=thumb?"":[page.label,page.sound,page.searchText].filter(Boolean).join(". ");
   img.draggable=false;
   img.loading=thumb?"lazy":"eager";
-  const assetVersion=b.printProof.portrait?b.printProof.version:i===0?b.printProof.coverVersion:page.sound?b.printProof.captionVersion:null;
+  const assetVersion=b.printProof.portrait?(b.printProof.assetVersion||b.printProof.version):i===0?b.printProof.coverVersion:page.sound?b.printProof.captionVersion:null;
   const revision=assetVersion?"?v="+encodeURIComponent(assetVersion):"";
   img.src=b.printProof.directory+"/"+String(i).padStart(3,"0")+"."+(b.printProof.extension||"jpg")+revision;
   return img;

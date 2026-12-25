@@ -44,10 +44,10 @@ const PRINT_FILES = {
       "kind": "interior",
       "name": "Midnight_Cookie_Express_Interior.pdf",
       "base": "downloads/003/interior",
-      "bytes": 16865656,
+      "bytes": 16865709,
       "parts": 9,
-      "sha256": "cf121fdc6c9aa59dc67adc88df591b0a83b012ef612c7bc99159ca14524de0e0",
-      "crc": 3771691120
+      "sha256": "e030cf5828cef11585fc3decc9dbc0fc70818360864e5ed65c5bca270065d35e",
+      "crc": 3916555392
     },
     {
       "kind": "cover",
