@@ -30,7 +30,7 @@ function matchesWorkflow(book,filter){
   const [group,status]=filter.split(":");
   return group==="design"?(book.design?.status||"pending")===status:(book.production?.status||"not_started")===status;
 }
-function editionSearchFields(e){return [e.format,e.asin,e.isbn,e.status,PUBLICATION_STATUS[e.status]?.label];}
+function editionSearchFields(e){return [e.format,e.asin,e.isbn,e.isbnSource,e.trimSize,e.price,e.status,PUBLICATION_STATUS[e.status]?.label];}
 function editionsFor(book){return book.publication?.editions?.length?book.publication.editions:[{format:"Paperback",status:"not_submitted"}];}
 function publicationStatus(book){const editions=editionsFor(book);return EDITION_PRIORITY.find(s=>editions.some(e=>e.status===s))||"not_submitted";}
 function matchesEdition(edition, filter){
@@ -57,7 +57,7 @@ function filterBooks(books,query,filter){
   const q=query.trim().toLowerCase();
   return books.filter(book=>{
     const edition=matchingEdition(book,filter,q);
-    return edition&&(!q||[book.title,book.subtitle,book.id,designStatus(book).label,productionStatus(book).label,...editionSearchFields(edition)]
+    return edition&&(!q||[book.title,book.subtitle,book.author,book.id,designStatus(book).label,productionStatus(book).label,...editionSearchFields(edition)]
       .some(value=>value&&String(value).toLowerCase().includes(q)));
   });
 }

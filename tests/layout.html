@@ -37,6 +37,10 @@ for (const [width,height,scale] of [[390,844,.8],[1440,900,.53],[360,720,.8],[10
     check(doc.documentElement.scrollWidth<=width+1,"Horizontal overflow");
    };
    check(get("#pagePosition").textContent==="Front cover","Wrong starting page");
+   check(get("#bookStage img").src.endsWith("000.jpg?v=nora1"),"Cover version");
+   check(get("#publishingDetails").textContent.includes("By Nora Books"),"Author");
+   check(get("#publishingDetails").textContent.includes("Print files ready"),"Print production");
+   check(get("#publishingDetails").textContent.includes("ISBN not assigned"),"ISBN");
    await page();get("#next").click(); await page();
    check(get("#currentTitle").textContent==="Cat","Next page");
    check(get("#bookStage img").alt==="Cat. Meow, meow!","Missing read-aloud line");
@@ -50,7 +54,7 @@ for (const [width,height,scale] of [[390,844,.8],[1440,900,.53],[360,720,.8],[10
    out.dataset.result="pass";out.textContent="Passed · cover, next page, sound captions, layout switch and margins";
   }catch(e){out.dataset.result="fail";out.textContent="Check required · "+e.message}
  };
- frame.src="../index.html?proof=sounds1";box.append(frame);document.getElementById("checks").append(item);
+ frame.src="../index.html?proof=paperback1";box.append(frame);document.getElementById("checks").append(item);
 }
 </script>
 </html>

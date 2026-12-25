@@ -18,7 +18,8 @@ function printImage(b,i,size,thumb=false){
   img.alt=thumb?"":[page.label,page.sound].filter(Boolean).join(". ");
   img.draggable=false;
   img.loading=thumb?"lazy":"eager";
-  const revision=page.sound?"?v="+encodeURIComponent(b.printProof.captionVersion):"";
+  const assetVersion=i===0?b.printProof.coverVersion:page.sound?b.printProof.captionVersion:null;
+  const revision=assetVersion?"?v="+encodeURIComponent(assetVersion):"";
   img.src=b.printProof.directory+"/"+String(i).padStart(3,"0")+".jpg"+revision;
   return img;
 }
@@ -38,6 +39,7 @@ function setRecord(patch){const p=book.pages[index];reviews[reviewKey()]??={};re
 function status(p){return record(p).status||"pending"}
 function pageStatusLabel(p){return !revised()&&status(p)==="pending"&&book.design?.status==="approved"?"Covered by book design approval":states[status(p)];}
 function approvalSummary(book){
+  if(revised()&&book.production?.status==="print_files_ready")return proof===book.printProof.sizes[0]?"This layout is approved for paperback production. Page-specific notes are optional.":"This comparison layout keeps its own review notes. The 8½″ layout was selected for publication.";
   if(revised()&&book.printProof.captionVersion)return "Try the sounds and movements together. Each layout keeps its own review notes.";
   if(revised())return "New artwork for review. Notes and decisions are saved separately for each layout.";
   if(book.design?.status!=="approved")return "Whole-book design has not yet been approved.";
@@ -61,7 +63,7 @@ function renderPublishingDetails(){
   const header=document.createElement("div");header.className="row";
   const heading=document.createElement("h3");heading.textContent="Book status";header.append(heading);
   const details=document.createElement("div");details.className="publication-meta";
-  details.textContent=[book.interiorCount+" interior pages",book.printProof?"8½″ and 6″ proofs":book.size,book.language||"English",book.ageRange].filter(Boolean).join(" · ");
+  details.textContent=[book.author?"By "+book.author:null,book.interiorCount+" interior pages",book.size,book.language||"English",book.ageRange].filter(Boolean).join(" · ");
   const workflow=document.createElement("div");workflow.className="workflow-status";
   for(const [label,state] of [["Design",designStatus(book)],["Print production",productionStatus(book)]]){
     const row=document.createElement("div");row.className="row workflow-row";const name=document.createElement("strong");name.textContent=label;row.append(name,badge(state));workflow.append(row);
@@ -73,8 +75,8 @@ function renderPublishingDetails(){
     const row=document.createElement("div");row.className="edition-row";
     const label=document.createElement("div"),name=document.createElement("strong");
     name.textContent=edition.format;label.append(name);
-    if(edition.price||edition.asin||edition.isbn||edition.submittedAt||edition.publishedAt){
-      const extra=document.createElement("small");extra.textContent=[edition.price,edition.asin?"ASIN "+edition.asin:null,edition.isbn?"ISBN "+edition.isbn:null,edition.submittedAt?"Submitted "+edition.submittedAt:null,edition.publishedAt?"Published "+edition.publishedAt:null].filter(Boolean).join(" · ");label.append(extra);
+    if(edition.price||edition.trimSize||edition.asin||edition.isbn||edition.isbnSource||edition.submittedAt||edition.publishedAt){
+      const extra=document.createElement("small");extra.textContent=[edition.trimSize,edition.price,edition.asin?"ASIN "+edition.asin:null,edition.isbn?"ISBN "+edition.isbn:edition.isbnSource?"ISBN not assigned":null,edition.isbnSource,edition.submittedAt?"Submitted "+edition.submittedAt:null,edition.publishedAt?"Published "+edition.publishedAt:null].filter(Boolean).join(" · ");label.append(extra);
     }
     row.append(label,statusBadge(edition.status));rows.append(row);
     if(edition.url&&/^https:\/\//i.test(edition.url)){
@@ -100,9 +102,9 @@ function renderCatalog(){
     cover.setAttribute("role","img");cover.setAttribute("aria-label",item.title+" front cover");
     const info=document.createElement("span"),title=document.createElement("strong"),meta=document.createElement("small");info.className="catalog-book-info";title.textContent=item.title;
     const edition=matchingEdition(item,filter,els.bookSearch.value);
-    meta.textContent=item.interiorCount+" pages · "+edition.format;
+    meta.textContent=[item.author,item.interiorCount+" pages",edition.format].filter(Boolean).join(" · ");
     const badges=document.createElement("span");badges.className="catalog-book-badges";badges.append(badge(designStatus(item)),badge(productionStatus(item)),statusBadge(edition.status));info.append(title,meta,badges);
-    card.setAttribute("aria-label",item.title+", "+designStatus(item).label+", "+productionStatus(item).label+", "+edition.format+", "+PUBLICATION_STATUS[edition.status].label+", open front cover");
+    card.setAttribute("aria-label",item.title+(item.author?", by "+item.author:"")+", "+designStatus(item).label+", "+productionStatus(item).label+", "+edition.format+", "+PUBLICATION_STATUS[edition.status].label+", open front cover");
     if(item.id===book.id)card.setAttribute("aria-current","true");
     card.append(cover,info);card.onclick=()=>{selectBook(item.id);closeSidebar();};frag.append(card);
   }
@@ -134,7 +136,7 @@ function showToast(msg){clearTimeout(toastTimer);els.toast.hidden=false;els.toas
 function openSidebar(){els.sidebar.classList.add("open");els.shade.hidden=false;els.mobilePages.setAttribute("aria-expanded","true")}
 function closeSidebar(){els.sidebar.classList.remove("open");els.shade.hidden=true;els.mobilePages.setAttribute("aria-expanded","false")}
 function selectBook(id){book=BOOKS.find(b=>b.id===id)||BOOKS[0];index=0;els.filter.value="all";els.search.value="";els.selectedBookTitle.textContent=book.title;selectLayout(book.printProof?.sizes[0]||"original")}
-function exportReviews(){const payload={schemaVersion:1,selectedLayout:proof,exportedAt:new Date().toISOString(),books:BOOKS.map(b=>({id:b.id,reviewLayout:reviewKey(b),title:b.title,interiorCount:b.interiorCount,design:b.design,production:b.production,publication:b.publication,pages:b.pages.map(p=>({id:p.id,label:p.label,page:p.number??p.type,status:reviews[reviewKey(b)]?.[p.id]?.status||"pending",notes:reviews[reviewKey(b)]?.[p.id]?.notes||""}))})),reviews};const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="kindle-books-reviews-"+new Date().toISOString().slice(0,10)+".json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);showToast("Review file exported")}
+function exportReviews(){const payload={schemaVersion:1,selectedLayout:proof,exportedAt:new Date().toISOString(),books:BOOKS.map(b=>({id:b.id,reviewLayout:reviewKey(b),title:b.title,author:b.author,interiorCount:b.interiorCount,design:b.design,production:b.production,publication:b.publication,pages:b.pages.map(p=>({id:p.id,label:p.label,page:p.number??p.type,status:reviews[reviewKey(b)]?.[p.id]?.status||"pending",notes:reviews[reviewKey(b)]?.[p.id]?.notes||""}))})),reviews};const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="kindle-books-reviews-"+new Date().toISOString().slice(0,10)+".json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);showToast("Review file exported")}
 function importReviews(data){if(!data||data.schemaVersion!==1||!data.reviews||typeof data.reviews!=="object")throw Error("Choose a valid review export.");let count=0;for(const b of BOOKS)for(const size of ["original",...(b.printProof?.sizes||[])]){const key=reviewKey(b,size),source=data.reviews[key];if(!source||typeof source!=="object")continue;for(const p of b.pages){const r=source[p.id];if(!r||typeof r!=="object"||!Object.hasOwn(states,r.status)||typeof r.notes!=="string")continue;reviews[key]??={};reviews[key][p.id]={status:r.status,notes:r.notes,updatedAt:typeof r.updatedAt==="string"?r.updatedAt:new Date().toISOString()};count++;}}if(!count)throw Error("No matching reviews in that file.");persist();render(false);showToast(count+" page reviews imported")}
 els.prev.onclick=els.prevBottom.onclick=()=>step(-1);els.next.onclick=els.nextBottom.onclick=()=>step(1);els.first.onclick=els.coverBtn.onclick=()=>go(0);els.last.onclick=()=>go(book.pages.length-1);els.scrubber.oninput=e=>go(e.target.value,false);els.singleBtn.onclick=()=>{mode="single";render(false)};els.spreadBtn.onclick=()=>{mode="spread";render(false)};els.focusBtn.onclick=()=>{const focused=document.body.classList.toggle("reader-focus-mode");els.focusBtn.setAttribute("aria-pressed",String(focused));els.focusBtn.textContent=focused?"Exit reader view":"Reader view";closeSidebar();};els.filter.onchange=renderThumbs;els.search.oninput=renderThumbs;els.approveBtn.onclick=()=>setDecision("approved");els.reviseBtn.onclick=()=>setDecision("revision");els.resetBtn.onclick=()=>setDecision("pending");els.approveNext.onclick=()=>setDecision("approved",true);els.notes.oninput=()=>setRecord({notes:els.notes.value});els.exportBtn.onclick=exportReviews;els.importBtn.onclick=()=>els.importFile.click();els.importFile.onchange=async()=>{const file=els.importFile.files?.[0];if(!file)return;try{importReviews(JSON.parse(await file.text()))}catch(e){showToast("Import failed: "+e.message)}finally{els.importFile.value=""}};els.mobilePages.onclick=openSidebar;els.shade.onclick=closeSidebar;els.libraryTab.onclick=()=>switchSidebar("library");els.pagesTab.onclick=()=>switchSidebar("pages");for(const tab of [els.libraryTab,els.pagesTab]){tab.onkeydown=e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();e.stopPropagation();switchSidebar(sidebarMode==="library"?"pages":"library");(sidebarMode==="library"?els.libraryTab:els.pagesTab).focus();}};}els.bookSearch.oninput=renderCatalog;els.bookStatusFilter.onchange=renderCatalog;document.querySelectorAll("[data-catalog-filter]").forEach(btn=>btn.onclick=()=>{els.bookStatusFilter.value=btn.dataset.catalogFilter;renderCatalog();});
 document.addEventListener("keydown",e=>{if(/input|textarea|select/i.test(e.target.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();step(1)}if(e.key==="ArrowLeft"){e.preventDefault();step(-1)}if(e.key==="Home"){e.preventDefault();go(0)}if(e.key==="End"){e.preventDefault();go(book.pages.length-1)}if(e.key==="Escape")closeSidebar()});

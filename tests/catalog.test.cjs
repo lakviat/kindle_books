@@ -47,17 +47,27 @@ console.log("PASS: truthful edition status, status filters, and a 100-book catal
 
 const approvedBook=BOOKS.find(b=>b.id==="my-first-100-animals-v1");
 assert.equal(approvedBook.design.approvedAt,"2026-12-24");
+assert.equal(approvedBook.author,"Nora Books");
+assert.equal(approvedBook.size,"8.5 × 8.5 in");
+assert.equal(approvedBook.ageRange,"3–5 years");
+const paperback=editionsFor(approvedBook).find(e=>e.format==="Paperback");
+assert.equal(paperback.price,"$19.99 US");
+assert.equal(paperback.trimSize,approvedBook.size);
+assert.equal(paperback.isbnSource,"Free KDP ISBN");
+assert.equal(paperback.isbn,null);
+assert.equal(filterBooks(BOOKS,"Nora Books","all").includes(approvedBook),true);
+assert.equal(filterBooks(BOOKS,"free kdp isbn","not_submitted").includes(approvedBook),true);
 assert.equal(designStatus(approvedBook).label,"Design approved");
-assert.equal(productionStatus(approvedBook).label,"New proofs for review");
+assert.equal(productionStatus(approvedBook).label,"Print files ready");
 assert.equal(publicationStatus(approvedBook),"not_submitted");
 assert.equal(matchesPublication(approvedBook,"draft"),false,"No confirmed KDP draft");
 assert.equal(matchesPublication(approvedBook,"submitted"),false);
 assert.equal(matchesPublication(approvedBook,"history"),false);
 assert.equal(matchesPublication(approvedBook,"published"),false);
-for(const text of ["Design approved","New proofs for review","Not submitted"]){
+for(const text of ["Design approved","Print files ready","Not submitted"]){
  assert.ok(filterBooks(BOOKS,text,"all").includes(approvedBook));
 }
-for(const filter of ["design:approved","production:proof_review","not_submitted"]){
+for(const filter of ["design:approved","production:print_files_ready","not_submitted"]){
  assert.ok(filterBooks(BOOKS,"",filter).includes(approvedBook));
 }
 assert.ok(!filterBooks(BOOKS,"","design:pending").includes(approvedBook));
@@ -66,6 +76,7 @@ console.log("PASS: shared book design approval, print production, and KDP submis
 
 const proof=approvedBook.printProof;
 assert.ok(proof.captionVersion);
+assert.ok(proof.coverVersion);
 assert.equal(approvedBook.pages.filter(p=>p.sound).length,100);
 for(const p of approvedBook.pages.slice(1,-1)){
  assert.ok(p.sound&&p.sound.length<=25&&p.sound.trim()===p.sound,p.label+" read-aloud line");
