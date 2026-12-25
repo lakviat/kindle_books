@@ -9,7 +9,7 @@ const animalGroups = [
   {id:"small-creatures",label:"Little creatures",names:["Monarch Butterfly","Ladybug","Honey Bee","Garden Snail"]}
 ];
 const colors=["#e0f3e7","#eee2fa","#fff1d1","#dbedf6","#fae7d8","#e4eed5","#fff2e1","#e9e5f7"];
-// Artwork manifest populated as concept sheets are verified. Images are previews, not print masters.
+// Keep original sheets for design comparisons and past approvals. Current previews use the two-panel renders below.
 const SHEETS = {
   "pets-farm": "assets/pets-farm.webp",
   "woodland": "assets/woodland.webp",
@@ -27,10 +27,11 @@ const BOOKS=[{
   id:"my-first-100-animals-v1",title:"My First 100 Animals",subtitle:"Look, Learn & Discover",size:"8.5 × 8.5 in",interiorCount:100, language:"English", ageRange:"3–5 years (proposed)",
   backCopy:{heading:"A whole world of animals awaits!",description:"Meet 100 animals from familiar pets to amazing ocean creatures. Explore their names and colorful illustrations, one animal at a time."},
   design:{status:"approved",approvedAt:"2026-12-24"},
-  production:{status:"preparing_print_files"},
+  production:{status:"proof_review"},
+  printProof:{version:"r2",directory:"assets/animals-r2",sizes:["8.5","6"],dpi:302},
   publication:{
     editions:[{format:"Paperback",status:"not_submitted",price:"$19.99 proposed"},{format:"Hardcover",status:"not_started"},{format:"Kindle eBook",status:"not_started"}],
-    nextStep:"Prepare and verify print-resolution interior and cover files before KDP submission. No KDP draft or submission confirmed."
+    nextStep:"Compare the revised artwork and choose a trim size. Author and ISBN are open. No KDP submission."
   },
   pages:[
     {id:"front-cover",type:"cover",label:"Front cover",chapter:"Front cover",art:{src:"assets/concept.webp",cover:true}},

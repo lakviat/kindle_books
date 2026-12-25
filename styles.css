@@ -67,3 +67,24 @@
 .workflow-row .publication-status{max-width:65%;text-align:center}
 .edition-heading{margin-top:12px!important}
 .page-approval-summary{margin:9px 0 0;font-size:10px;color:var(--muted);line-height:1.4}
+
+/* Both proof sizes are rendered directly from the print layouts, excluding bleed. */
+.proof-selector{display:flex;justify-content:center;align-items:center;gap:12px;padding:6px 10px 11px;border-bottom:1px solid #dce4db;flex:none;background:#faf9f4}
+.proof-selector[hidden]{display:none}
+.proof-selector>span{font-size:12px;font-weight:600;color:#52645b}
+.proof-options{display:inline-flex;background:#e9eee8;border-radius:9px;padding:3px;gap:3px}
+.proof-options button{white-space:nowrap;border:none;background:none;color:#375449;border-radius:7px;font-size:12px;font-weight:650;padding:7px 13px;line-height:1.2}
+.proof-options button[aria-pressed="true"]{background:#265641;color:#fff;box-shadow:0 1px 4px #2543302b}
+.proof-options button:hover:not([aria-pressed="true"]){background:#f9fcf8}
+.book-page.rendered-proof{padding:0;display:block;border:0;background:#faf9f4}
+img.proof-render{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:0% center;pointer-events:none}
+img.proof-render.compact-print{object-position:100% center}
+.reader:has(.proof-selector:not([hidden])) .book-stage{width:min(100%,640px,max(188px,calc(100dvh - 330px)))}
+.reader:has(.proof-selector:not([hidden])) .book-stage.spread{width:min(100%,1060px,max(360px,2 * (100dvh - 330px)))}
+.reader-focus-mode .reader:has(.proof-selector:not([hidden])) .book-stage{width:min(100%,820px,max(180px,calc(100dvh - 270px)))}
+.reader-focus-mode .reader:has(.proof-selector:not([hidden])) .book-stage.spread{width:min(100%,1420px,max(360px,2 * (100dvh - 270px)))}
+@media(max-width:650px){
+ .proof-selector{padding:5px 6px}
+ .proof-selector>span{display:none}
+ .proof-options button{padding:7px 12px}
+}

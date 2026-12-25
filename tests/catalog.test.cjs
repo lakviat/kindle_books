@@ -48,18 +48,27 @@ console.log("PASS: truthful edition status, status filters, and a 100-book catal
 const approvedBook=BOOKS.find(b=>b.id==="my-first-100-animals-v1");
 assert.equal(approvedBook.design.approvedAt,"2026-12-24");
 assert.equal(designStatus(approvedBook).label,"Design approved");
-assert.equal(productionStatus(approvedBook).label,"Preparing print files");
+assert.equal(productionStatus(approvedBook).label,"New proofs for review");
 assert.equal(publicationStatus(approvedBook),"not_submitted");
 assert.equal(matchesPublication(approvedBook,"draft"),false,"No confirmed KDP draft");
 assert.equal(matchesPublication(approvedBook,"submitted"),false);
 assert.equal(matchesPublication(approvedBook,"history"),false);
 assert.equal(matchesPublication(approvedBook,"published"),false);
-for(const text of ["Design approved","Preparing print files","Not submitted"]){
+for(const text of ["Design approved","New proofs for review","Not submitted"]){
  assert.ok(filterBooks(BOOKS,text,"all").includes(approvedBook));
 }
-for(const filter of ["design:approved","production:preparing_print_files","not_submitted"]){
+for(const filter of ["design:approved","production:proof_review","not_submitted"]){
  assert.ok(filterBooks(BOOKS,"",filter).includes(approvedBook));
 }
 assert.ok(!filterBooks(BOOKS,"","design:pending").includes(approvedBook));
 assert.ok(!filterBooks(BOOKS,"","draft").includes(approvedBook));
 console.log("PASS: shared book design approval, print production, and KDP submission are independent and searchable.");
+
+const proof=approvedBook.printProof;
+assert.deepEqual(proof.sizes,["8.5","6"]);
+assert.ok(proof.dpi>=300);
+for (const i of approvedBook.pages.keys()){
+ const file=path.join(__dirname,"..",proof.directory,String(i).padStart(3,"0")+".jpg");
+ assert.ok(fs.statSync(file).size>1000,file);
+}
+console.log("PASS: all 102 revised print proof pairs, including covers.");

@@ -1,6 +1,6 @@
 # Kindle Books Studio
 
-A lightweight offline-capable book-review application for illustrated KDP projects. Its first concept manuscript is **My First 100 Animals**: 100 interior pages (one animal per page), plus front and back covers. It always starts at the front cover rather than resuming the previous page.
+A lightweight offline-capable book-review application for illustrated KDP projects. Its first manuscript is **My First 100 Animals**: 100 interior pages (one animal per page), plus front and back covers. It always starts at the front cover rather than resuming the previous page.
 
 ## Open locally
 
@@ -27,14 +27,15 @@ The version-controlled `design`, `production`, and `publication.editions` manife
 
 ```js
 design: { status: "approved", approvedAt: "2026-12-24" },
-production: { status: "preparing_print_files" },
+production: { status: "proof_review" },
+  printProof: { version: "r2", directory: "assets/animals-r2", sizes: ["8.5","6"], dpi: 302 },
 publication: {
   editions: [
     { format: "Paperback", status: "not_submitted", price: "$19.99 proposed" },
     { format: "Hardcover", status: "not_started" },
     { format: "Kindle eBook", status: "not_started" }
   ],
-  nextStep: "Print-quality artwork and final print files required before KDP submission."
+  nextStep: "Compare both proofs and review new artwork before KDP submission."
 }
 ```
 
@@ -42,7 +43,9 @@ Edition statuses: `not_started`, `not_submitted`, `draft`, `ready`, `submitted`,
 
 ## Content and publishing caveats
 
-All illustrations are original generated concept art for design review. Contact-sheet previews are not individual high-resolution print masters. Some animal identifications or anatomy may require correction during review. Front/back covers and interior layout are draft proof designs, not final KDP cover/interior PDFs. The first title needs a full copy edit, animal review, copyright/title/imprint treatment, print-resolution masters, KDP bleed and margin checks, and a physical proof before publishing. The app intentionally labels approvals as **design approvals**, not manufacturing or publishing approvals. KDP requires disclosure of AI-generated content.
+The latest review pairs are screen renders of two revised 100-page print layouts. The reader starts on the 8½-inch front cover. The size controls keep the current page selected, including on mobile. Original restores the first concept artwork and existing page notes. Current decisions use review keys for each revision and size. Importing a v1 export retains the original review history.
+
+Each file in assets/animals-r2 has two trimmed page renders side by side, 8½-inch on the left and 6-inch on the right. Number 000 is the front cover, 001–100 are the interiors and 101 is the back cover. The print manuscripts separately embed 1,254-pixel square paintings at 4.15 inches. Use the private PDFs for printing. The web images are compressed previews. The new paintings still need owner review, and the catalog tracks KDP activity manually. Disclose AI-generated content to KDP.
 
 ## Hosting
 
@@ -53,3 +56,5 @@ The folder can be served by any static web host. This repository contains an exp
 ```sh
 node tests/catalog.test.cjs
 ```
+
+For responsive checks on a web server, open [the layout test](tests/layout.html). The four viewport checks exercise the reader without saving notes.

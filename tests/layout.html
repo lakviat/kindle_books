@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kindle Books Studio · Layout checks</title>
+<style>
+ body {background:#f5f4ed;color:#17342a;font:15px system-ui;margin:24px}
+ h1 {font-size:22px}
+ .row {display:flex;align-items:start;gap:20px;flex-wrap:wrap}
+ h2 {font-size:16px} iframe {border:0;transform-origin:top left}
+ .stage {overflow:hidden;border:1px solid #cee0ce}
+ p {font-size:13px;max-width:60ch}
+ [data-result="pass"] {color:#15634c} [data-result="fail"] {color:#ad3b0e}
+</style>
+<h1>Kindle Books Studio · Layout checks</h1>
+<p>Each preview opens at the front cover and turns to the cat. This test checks all three layout controls without saving a review.</p>
+<div class="row" id="checks"></div>
+<script>
+for (const [width,height,scale] of [[390,844,.8],[1440,900,.53],[360,720,.8],[1024,768,.75]]){
+ const item=document.createElement("section");
+ item.innerHTML='<h2>'+width+' × '+height+'</h2><p>Loading…</p><div class="stage"></div>';
+ const out=item.querySelector("p"),box=item.querySelector(".stage");
+ box.style.width=width*scale+"px";box.style.height=height*scale+"px";
+ const frame=document.createElement("iframe");
+ frame.title=width+" pixel preview";frame.width=width;frame.height=height;frame.style.transform="scale("+scale+")";
+ frame.onload=async()=>{
+  try{
+   const doc=frame.contentDocument;
+   const get=selector=>doc.querySelector(selector);
+   const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+   const page=async()=>{
+    await get("#bookStage img").decode();
+    await Promise.all(get("#bookStage").getAnimations().map(a=>a.finished));
+    const p=get(".book-page").getBoundingClientRect(),d=get(".reader-canvas").getBoundingClientRect();
+    check(p.width>140&&p.left>=d.left-1&&p.right<=d.right+1&&p.top>=d.top-1&&p.bottom<=d.bottom+1,"Page cropped");
+    check(doc.documentElement.scrollWidth<=width+1,"Horizontal overflow");
+   };
+   check(get("#pagePosition").textContent==="Front cover","Wrong starting page");
+   await page();get("#next").click(); await page();
+   check(get("#currentTitle").textContent==="Cat","Next page");
+   get('[data-proof="original"]').click();
+   check(get(".animal-word").textContent==="CAT","Original artwork");
+   get('[data-proof="6"]').click();await page();
+   check(get("#bookStage .compact-print"),"Compact rendering");
+   get('[data-proof="8.5"]').click();await page();
+   check(get("#currentTitle").textContent==="Cat"&&!get("#bookStage .compact-print"),"Page changed");
+   out.dataset.result="pass";out.textContent="Passed · cover, next page, layout switch and margins";
+  }catch(e){out.dataset.result="fail";out.textContent="Check required · "+e.message}
+ };
+ frame.src="../index.html?proof=2";box.append(frame);document.getElementById("checks").append(item);
+}
+</script>
+</html>

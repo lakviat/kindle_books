@@ -20,6 +20,7 @@ const DESIGN_STATUS=Object.freeze({
 const PRODUCTION_STATUS=Object.freeze({
   not_started:{label:"Print preparation not started",tone:"muted"},
   preparing_print_files:{label:"Preparing print files",tone:"ready"},
+  proof_review:{label:"New proofs for review",tone:"review"},
   print_files_ready:{label:"Print files ready",tone:"ready"}
 });
 function designStatus(book){return DESIGN_STATUS[book.design?.status]||DESIGN_STATUS.pending;}
