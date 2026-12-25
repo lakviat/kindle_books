@@ -77,3 +77,17 @@ For responsive checks on a web server, open [the layout test](tests/layout.html)
 Run `python3 tests/direct-downloads.py` to verify the standalone print PDFs against the SHA-256 values in files.js. The test extracts the print ZIP in memory and compares both files byte for byte. After deployment, run `python3 tests/direct-downloads.py --live` for the same check against GitHub Pages. The Verify print downloads workflow also runs these checks and can be started manually from Actions.
 
 For the direct-link interface, run `node tests/direct-links.test.cjs`. The read-only verification workflow uses Chrome with Playwright Core to click and tap all three Book 003 links on desktop and mobile viewports. It compares each saved file with the corresponding PDF or ZIP.
+
+
+### Kindle eBook preparation · December 25, 2026
+
+The owner's ChatGPT Library contains the following prepared eBook assets. Their presence was confirmed in the Library file list; this update does not certify EPUB validation or KDP acceptance.
+
+| Book | Kindle manuscript | Kindle front cover | KDP status last checked |
+| --- | --- | --- | --- |
+| 001 — My First 100 Animals: Look, Learn & Discover | `Ebook_My_First_100_Animals.epub` | `Ebook_My_First_100_Animals_Cover.jpg` | No Kindle edition attached; paperback in review |
+| 002 — 1,000 Whys for Curious Kids | `Ebook_1000_Whys_for_Curious_Kids.epub` | `Ebook_1000_Whys_for_Curious_Kids_Cover.jpg` | No Kindle edition attached; paperback in review |
+
+The combined Library archive is `Nora_Kindle_001_002.zip`. Local eBook backups and KDP uploads are still pending because the Library download could not be completed in this session. The public `downloads/001` and `downloads/002` directories continue to contain print files only.
+
+Next: retrieve the prepared EPUBs and JPG covers, save each pair in its matching local book folder, validate the files, and use **Create Kindle eBook** on each existing KDP Bookshelf title. Preserve the existing title/author metadata and paperback records. Update Kindle publication status only after KDP confirms the resulting draft or submission.
