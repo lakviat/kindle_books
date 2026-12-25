@@ -6,7 +6,7 @@ const dispatcher={Blob,crypto:require('node:crypto').webcrypto,TextEncoder,fetch
  const part=fs.readFileSync(path.join(root,url.split("?")[0]));if(corrupt)part[0]^=1;calls++;
  return {ok:true,arrayBuffer:async()=>part.buffer.slice(part.byteOffset,part.byteOffset+part.length)};
 }};
-const {BOOKS,PRINT_FILES,printDownloads}=vm.runInNewContext(["books.js","whys.js","express.js","files.js","downloads.js"].map(x=>fs.readFileSync(path.join(root,x),"utf-8")).join("\n")+"\n;({BOOKS,PRINT_FILES,printDownloads})",dispatcher);
+const {BOOKS,PRINT_FILES,printDownloads}=vm.runInNewContext(["books.js","whys.js","express.js","million.js","files.js","downloads.js"].map(x=>fs.readFileSync(path.join(root,x),"utf-8")).join("\n")+"\n;({BOOKS,PRINT_FILES,printDownloads})",dispatcher);
 (async()=>{
  const packed=[];
  for(const b of BOOKS){

@@ -1,6 +1,16 @@
 # Kindle Books Studio
 
-A lightweight review application for illustrated KDP projects. Every book opens at its front cover. The reader supports square, 8½ × 11 inch and 6 × 9 inch proofs.
+A lightweight review application for illustrated KDP projects. Every book opens at its front cover. The reader supports square, 8½ × 11 inch, 8 × 10 inch and 6 × 9 inch proofs.
+
+## Book 004: One Million Whys
+
+[Read the complete book](https://lakviat.github.io/kindle_books/?book=one-million-whys) · [Pricing, downloads and production notes](https://lakviat.github.io/kindle_books/production/004/review.html)
+
+**One Million Whys: 32 Little Questions for Big Curious Minds**, by Nora Books, is a complete original 40-page illustrated review proof for ages 3-7. It includes 32 questions across 16 topics, 17 original illustrations, parent guidance, noticing activities, and a source note. The title is figurative; the subtitle accurately states the question count.
+
+Proposed paperback: 8 × 10 inches, premium color on white paper, bleed, $14.99 US. Current standard Amazon.com economics estimate about $4.79 royalty per sale after printing, before ads, tax and other expenses. The production page explains the assumptions and cost allowance for the user's $300-$400 per 100-copy goal.
+
+Status: **design review pending; not submitted to KDP**. The repository includes separate interior and wraparound-cover PDFs, a 42-page screen review with covers, a front-cover JPEG, an integrity-checked print-files ZIP, 42 page previews, and reproducible production sources under [`production/004`](production/004/README.md). Automated checks cover content completeness, dimensions, fonts, CMYK images, resolution, safe text bounds and download integrity. KDP Previewer acceptance, ISBN/barcode assignment, generated-content disclosure and a physical proof remain publication steps.
 
 ## Open locally
 
@@ -20,11 +30,11 @@ Visit http://localhost:8000. The site uses plain HTML, CSS, and JavaScript; no b
 - Whole-book design approval and print-file preparation are shared catalog milestones independently of each edition’s KDP status. Page-specific approvals and notes are optional and remain local to the current browser.
 - Review decisions save in the current browser and can be exported/imported as JSON. They **do not automatically sync across devices**.
 - Export includes all page decisions and notes, plus a snapshot of the shared publication metadata. Import restores page reviews only; it never overwrites the verified shared status.
-- To add a book, load a new script after `books.js` and before `app.js` in `index.html`. Include the script in the catalog and download tests. Use stable book and page IDs, `type:"cover"` first, numbered interior pages and `type:"back"` last. The portrait books use one WebP per trimmed page. Set `printProof.sizes` to `["6x9"]` for the compact portrait layout or `["8.5x11"]` for large pages. Use a numeric `puzzleNumber` for each puzzle and `searchText` for searchable clues.
+- To add a book, load a new script after `books.js` and before `app.js` in `index.html`. Include the script in the catalog and download tests. Use stable book and page IDs, `type:"cover"` first, numbered interior pages and `type:"back"` last. The portrait books use one WebP per trimmed page. Set `printProof.sizes` to `["6x9"]` for the compact portrait layout `["8x10"]` for Book 004, or `["8.5x11"]` for large pages. Use a numeric `puzzleNumber` for each puzzle and `searchText` for searchable clues.
 
 ## Maintain the publishing catalog
 
-The catalog tracks design approval, print preparation and KDP status separately. After verifying the status in Amazon KDP, update the relevant record in `books.js`, `whys.js` or `express.js` and deploy the site. Each book can track several editions.
+The catalog tracks design approval, print preparation and KDP status separately. After verifying the status in Amazon KDP, update the relevant record in `books.js`, `whys.js`, `express.js` or `million.js` and deploy the site. Each book can track several editions.
 
 ```js
 design: { status: "approved", approvedAt: "2026-12-24" },

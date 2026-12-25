@@ -1,0 +1,58 @@
+{
+  "checked": "2026-12-25",
+  "status": "passed",
+  "scope": "Automated print and content checks; visual review performed separately. Not KDP acceptance.",
+  "files": [
+    {
+      "name": "One_Million_Whys_Interior.pdf",
+      "pages": 40,
+      "page_inches": [
+        8.125,
+        10.25
+      ],
+      "fonts_embedded": [
+        "FredokaBook-SemiBold",
+        "NunitoBook-Bold",
+        "NunitoBook-Regular"
+      ],
+      "image_color_space": "DeviceCMYK",
+      "minimum_effective_image_ppi": 302.17,
+      "checked_text_spans": 503,
+      "sha256": "8a257860889c2d634e1f9e30f1846304587a1b3174c0a4c9e582a8c78c21947d",
+      "bytes": 43956047
+    },
+    {
+      "name": "One_Million_Whys_Cover.pdf",
+      "pages": 1,
+      "page_inches": [
+        16.343875,
+        10.25
+      ],
+      "fonts_embedded": [
+        "FredokaBook-SemiBold",
+        "NunitoBook-Bold",
+        "NunitoBook-Regular"
+      ],
+      "image_color_space": "DeviceCMYK",
+      "minimum_effective_image_ppi": 302.17,
+      "checked_text_spans": 0,
+      "sha256": "9248ee9e8b2a91c2fc8dc78b3e2e280409a6c826eee890f59ca786dea24078c5",
+      "bytes": 2036431
+    }
+  ],
+  "content_checks": {
+    "unique_questions": 32,
+    "complete_answers": 32,
+    "noticing_activities": 16,
+    "review_pages_including_covers": 42,
+    "preview_images": 42
+  },
+  "remaining_before_publication": [
+    "Owner review and approval",
+    "KDP Print Previewer with exact premium-color, white-paper, 8 x 10, bleed settings",
+    "ISBN assignment and KDP barcode placement",
+    "AI-generated text and image disclosure",
+    "Physical proof for color, trim and readability",
+    "Recheck current pricing and royalty calculation"
+  ]
+}

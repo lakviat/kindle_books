@@ -180,3 +180,9 @@ body:has(#pageZoom[open]) {overflow:hidden}
  .portrait-proof .reader-canvas:has(.book-stage.spread) {padding-inline:9px}
  .portrait-proof .reader-canvas:has(.book-stage.spread) .arrow {display:none}
 }
+
+/* Book 004 uses an 8 x 10 trim, including thumbnails and the zoom view. */
+.eight-ten-portrait .reader,
+.eight-ten-portrait .page-nav,
+.eight-ten-portrait #pageZoom,
+.catalog-cover.eight-ten-cover {--proof-ratio:4/5}

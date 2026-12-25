@@ -1,0 +1,42 @@
+{
+  "checked": "2026-12-25",
+  "note": "Original explanations, checked against the following educational references. Illustrations are stylized, not scientific scale diagrams. No source text or artwork is reproduced.",
+  "sources": {
+    "sky": {"title":"NASA Space Place - Why Is the Sky Blue?","url":"https://spaceplace.nasa.gov/blue-sky/en/","check":"Air scatters shorter visible wavelengths strongly; a longer atmospheric path shifts direct sunset light toward red/orange."},
+    "clouds": {"title":"Smithsonian - How do clouds float?","url":"https://howthingsfly.si.edu/ask-an-explainer/how-do-clouds-float-0","check":"Small droplets fall slowly; air currents help suspend them. Larger drops can fall as rain."},
+    "water": {"title":"USGS - The Water Cycle","url":"https://www.usgs.gov/special-topics/water-science-school/science/water-cycle","check":"Precipitation, melting, and transitions between water's solid, liquid, and gas states."},
+    "rainbow": {"title":"NOAA NESDIS - What Causes a Rainbow?","url":"https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow","check":"Refraction, internal reflection, wavelength-dependent bending, observer geometry and primary rainbow color order."},
+    "day": {"title":"NASA - What Is Earth?","url":"https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/","check":"Rotation produces the normal day/night cycle; simplified to about one day per turn."},
+    "moonlight": {"title":"NASA Science - Moonlight","url":"https://science.nasa.gov/moon/moonlight/","check":"Moonlight is reflected sunlight, not light made by the Moon."},
+    "phases": {"title":"NASA Science - Moon Phases","url":"https://science.nasa.gov/moon/moon-phases/","check":"Phases are changing views of the sunlit half as the Moon orbits Earth, not Earth's shadow."},
+    "daymoon": {"title":"NASA - Why Can You See the Moon During the Day?","url":"https://www.nasa.gov/solar-system/why-can-you-see-the-moon-during-the-day-we-asked-a-nasa-scientist-episode-19/","check":"The Moon can be above the horizon in daytime and bright enough to see against the sky."},
+    "shadows": {"title":"NASA Sun-Earth Day - Changing Shadows","url":"https://sunearthday.nasa.gov/2007/materials/changing_shadows.pdf","check":"Changing solar angle changes the length and direction of outdoor shadows; low Sun produces long shadows."},
+    "plants": {"title":"West Virginia University Extension - How Plants Use Water","url":"https://extension.wvu.edu/lawn-gardening-pests/news/2021/03/01/how-plants-use-water","check":"Water is used in photosynthesis, dissolved nutrient transport and turgor support."},
+    "green": {"title":"Kew - Why do leaves change colour in autumn?","url":"https://www.kew.org/read-and-watch/why-do-leaves-change-colour","check":"Chlorophyll is the dominant green pigment in many leaves. Green is less strongly absorbed than blue/red, not wholly unabsorbed."},
+    "pollination": {"title":"USDA Forest Service - Why do pollinators visit flowers?","url":"https://www.fs.usda.gov/wildflowers/pollinators/documents/simpletruthbrochure.pdf","check":"Flower signals attract visitors; nectar and pollen are food rewards; transferred pollen helps fertilization and seed formation."},
+    "butterflies": {"title":"Smithsonian Gardens - About Butterflies","url":"https://gardens.si.edu/learn/for-educators/cultivating-habitat/butterfly-gardening/about-butterflies/","check":"Caterpillar, pupa/chrysalis and adult are life stages of one animal; the chrysalis is not a silk cocoon."},
+    "butterflyscales": {"title":"Smithsonian - Butterflies","url":"https://www.si.edu/spotlight/buginfo/butterfly?page=1","check":"Wings carry tiny scales; coloration has pigment and structural causes and can support camouflage, warning and mate signaling."},
+    "flight": {"title":"Smithsonian How Things Fly - How do birds fly?","url":"https://howthingsfly.si.edu/ask-an-explainer/how-do-birds-fly","check":"Wings and moving air generate lift; flapping also provides thrust. Not all birds fly."},
+    "feathers": {"title":"Cornell Lab of Ornithology - How Feathers Are Built","url":"https://academy.allaboutbirds.org/features/all-about-feathers/how-feathers-are-built.php","check":"Flight feathers form aerodynamic surfaces; fluffy feathers trap air for insulation."},
+    "gills": {"title":"Smithsonian Q?rius - About Bony Fishes: Respiration","url":"https://qrius.si.edu/taxonomy/term/12176?page=1","check":"Gills exchange dissolved oxygen with water; blood carries oxygen through the body."},
+    "schools": {"title":"NOAA repository - Marine schooling and aggregation","url":"https://repository.library.noaa.gov/view/noaa/36095/noaa_36095_DS1.pdf","check":"Schooling can improve detection and protection; wording says some fish and can, not universal protection."},
+    "turtles": {"title":"San Diego Zoo - Turtle and Tortoise","url":"https://animals.sandiegozoo.org/animals/turtle-and-tortoise","check":"A shell is part of the skeleton, attached to backbone and ribs; a turtle cannot leave it."},
+    "snails": {"title":"Natural History Museum - For the love of snails and slugs","url":"https://www.nhm.ac.uk/discover/snails-and-slugs.html","check":"Mucus supports movement and protects the soft body; land snails can leave shiny trails."},
+    "bubbles": {"title":"Exploratorium - Bubble Tray","url":"https://www.exploratorium.edu/snacks/bubble-tray","check":"Surface tension minimizes area for trapped air; thin-film reflections interfere to produce colors."},
+    "evaporation": {"title":"USGS - Evaporation and the Water Cycle","url":"https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle","check":"Liquid water becomes invisible water vapor. A puddle can also drain or infiltrate the ground."},
+    "sound": {"title":"Musical Instrument Museum - The Connection Between Music and Science","url":"https://mim.org/news/the-connection-between-music-and-science/","check":"Vibrating surfaces produce pressure waves through air; no music is reproduced in this book."},
+    "echoes": {"title":"Exploratorium - Echo Tube","url":"https://annex.exploratorium.edu/texnet/exhibits/sound/echo_tube/","check":"Reflected sound with enough delay is heard again as an echo."},
+    "wheels": {"title":"SchoolNova mathematics - Circles and wheels","url":"https://schoolnova.org/sites/default/files/classes/6fb5jj90sb/ay2025/math5a/Math5-18_.pdf","check":"Constant radius keeps the center at constant height while a circular wheel rolls along a flat plane. Basic geometry also checked directly."},
+    "buoyancy": {"title":"Questacon - Boats: Science Time","url":"https://www.questacon.edu.au/sites/default/files/Boats%20-%20Science%20Time%20Topic%20Sheet.pdf","check":"Floating depends on displaced water and upward force balancing weight, not simply being made of a light material."}
+  },
+  "publishing": [
+    {"title":"KDP Paperback Printing Cost","url":"https://kdp.amazon.com/en_US/help/topic/G201834340"},
+    {"title":"KDP Paperback Royalties","url":"https://kdp.amazon.com/en_US/help/topic/G201834330"},
+    {"title":"KDP Trim Size, Bleed, and Margins","url":"https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6/"},
+    {"title":"KDP Create a Paperback Cover","url":"https://kdp.amazon.com/en_US/help/topic/G201953020"},
+    {"title":"KDP Content Guidelines, including AI disclosure","url":"https://kdp.amazon.com/en_US/help/topic/G200672390"},
+    {"title":"KDP Metadata Guidelines","url":"https://kdp.amazon.com/en_US/help/topic/G201097560"},
+    {"title":"KDP Color Ink Options","url":"https://kdp.amazon.com/en_US/help/topic/GX56BFPW4BKNPGFW"}
+  ],
+  "market_reference": {"title":"National Geographic Little Kids First Big Book of Why - publisher listing with Amazon purchase link","url":"https://randomhousekids.com/books/9781426307935/","use":"Broad reference for an age-appropriate question-and-answer book. No competitor text, images, branded characters, or distinctive page design used. Current Amazon sale price and sales rank were not verified."}
+}

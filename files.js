@@ -60,5 +60,27 @@ const PRINT_FILES = {
       "crc": 3583998176,
       "direct": true
     }
+  ],
+  "one-million-whys": [
+    {
+      "kind": "interior",
+      "name": "One_Million_Whys_Interior.pdf",
+      "base": "downloads/004/interior",
+      "bytes": 43956047,
+      "parts": 22,
+      "sha256": "8a257860889c2d634e1f9e30f1846304587a1b3174c0a4c9e582a8c78c21947d",
+      "crc": 3085947719,
+      "direct": true
+    },
+    {
+      "kind": "cover",
+      "name": "One_Million_Whys_Cover.pdf",
+      "base": "downloads/004/cover",
+      "bytes": 2036431,
+      "parts": 2,
+      "sha256": "9248ee9e8b2a91c2fc8dc78b3e2e280409a6c826eee890f59ca786dea24078c5",
+      "crc": 917347511,
+      "direct": true
+    }
   ]
 };

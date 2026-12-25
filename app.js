@@ -32,6 +32,7 @@ function selectLayout(size){
   proofSelector.hidden=!book.printProof||portrait();
   document.body.classList.toggle("portrait-proof",portrait());
   document.body.classList.toggle("compact-portrait",Boolean(compactPortrait(book)));
+  document.body.classList.toggle("eight-ten-portrait",book.printProof?.sizes[0]==="8x10");
   hasPuzzles=book.pages.some(p=>p.puzzleNumber);
   $("enlarge").hidden=!portrait();
   $("accuracyCheck").textContent=hasPuzzles?"Try the puzzle and check its solution":portrait()?"Accuracy of questions, answers and artwork":"Animal features and accuracy";
@@ -117,6 +118,7 @@ function renderPublishingDetails(){
   }
   section.replaceChildren(header,details,workflow,editionTitle,rows);
   if(book.publication?.nextStep){const next=document.createElement("div");next.className="publication-next";const title=document.createElement("strong");title.textContent="Next step";next.append(title,document.createTextNode(book.publication.nextStep));section.append(next);}
+  if(book.reviewBrief){const link=document.createElement("a");link.className="listing-link";link.href=book.reviewBrief.href;link.textContent=book.reviewBrief.label;section.append(link);}
   const overall=PUBLICATION_STATUS[publicationStatus(book)]||PUBLICATION_STATUS.not_submitted;
   els.headerBookStatus.className="draft-pill "+overall.tone;
   els.headerBookStatus.replaceChildren(document.createElement("i"),document.createTextNode(" "+overall.label));
@@ -132,6 +134,7 @@ function renderCatalog(){
     const cover=document.createElement("span");cover.className="catalog-cover";
     const front=item.pages[0];if(item.printProof?.portrait)cover.classList.add("portrait-cover");
     if(compactPortrait(item))cover.classList.add("compact-cover");
+    if(item.printProof?.sizes[0]==="8x10")cover.classList.add("eight-ten-cover");
     if(item.printProof)cover.append(printImage(item,0,item.printProof.sizes[0]));else if(front.art)artStyle(cover,front.art);else{cover.classList.add("no-art");cover.textContent="Cover pending";}
     cover.setAttribute("role","img");cover.setAttribute("aria-label",item.title+" front cover");
     const info=document.createElement("span"),title=document.createElement("strong"),meta=document.createElement("small");info.className="catalog-book-info";title.textContent=item.title;

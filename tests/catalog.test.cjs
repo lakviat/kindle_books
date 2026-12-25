@@ -2,7 +2,7 @@ const assert=require("node:assert/strict");
 const {BOOKS}=require("../books.js");
 const fs=require("node:fs");
 const path=require("node:path");
-for(const script of ["whys.js","express.js"]){
+for(const script of ["whys.js","express.js","million.js"]){
  require("node:vm").runInNewContext(fs.readFileSync(path.join(__dirname,"..",script),"utf-8"),{BOOKS});
 }
 for(const book of BOOKS){
@@ -132,3 +132,22 @@ for(const i of express.pages.keys()){
  assert.ok(fs.statSync(file).size>1000,file);
 }
 console.log("PASS 60 numbered puzzles, 80 pages, 2 covers and proposed paperback details");
+
+const million=BOOKS.find(b=>b.id==='one-million-whys');
+assert.equal(million.interiorCount,40);
+assert.equal(million.printProof.sizes[0],'8x10');
+assert.equal(million.ageRange,'3–7 years');
+assert.equal(publicationStatus(million),'not_submitted');
+assert.equal(designStatus(million).label,'Design review pending');
+assert.equal(million.subtitle,'32 Little Questions for Big Curious Minds');
+const manuscript=JSON.parse(fs.readFileSync(path.join(__dirname,'../production/004/book.json'),'utf8'));
+assert.equal(manuscript.topics.length,16);
+assert.equal(new Set(manuscript.topics.flatMap(t=>[t.question,t.bonus_question])).size,32);
+for(const [i,t] of manuscript.topics.entries()){
+  assert.equal(million.pages[6+i*2].label,t.question);
+  assert.ok(million.pages[7+i*2].searchText.includes(t.answer));
+  assert.ok(million.pages[7+i*2].searchText.includes(t.bonus_answer));
+}
+for(const i of million.pages.keys())assert.ok(fs.statSync(path.join(__dirname,'..',million.printProof.directory,String(i).padStart(3,'0')+'.webp')).size>1000);
+assert.ok(fs.existsSync(path.join(__dirname,'..',million.reviewBrief.href)));
+console.log('PASS Book 004: 32 unique questions, 40 pages, 42 previews, correct review status');

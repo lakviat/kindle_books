@@ -1,0 +1,3390 @@
+{
+  "images": [
+    {
+      "asset": "01-sky.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "02-clouds.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "03-rainbow.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "04-day-night.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "05-moon.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "06-shadows.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "07-plants.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "08-flowers.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "09-butterflies.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "10-birds.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "11-fish.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "12-shells.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "13-bubbles.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "14-water.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "15-sound.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "16-move.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    },
+    {
+      "asset": "cover.png",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "max_placed_inches": 4.15,
+      "minimum_effective_ppi": 302.17
+    }
+  ],
+  "text_blocks": [
+    {
+      "page": 1,
+      "text": "NORA BOOKS  /  LITTLE DISCOVERIES",
+      "x": 48,
+      "top": 35,
+      "width": 480,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 1,
+      "text": "ONE MILLION",
+      "x": 30,
+      "top": 67,
+      "width": 516,
+      "height": 52,
+      "size": 47
+    },
+    {
+      "page": 1,
+      "text": "WHYS",
+      "x": 30,
+      "top": 115,
+      "width": 516,
+      "height": 100,
+      "size": 91
+    },
+    {
+      "page": 1,
+      "text": "READ TOGETHER  ·  AGES 3–7",
+      "x": 189,
+      "top": 227,
+      "width": 198,
+      "height": 13,
+      "size": 10.5
+    },
+    {
+      "page": 1,
+      "text": "32 Little Questions",
+      "x": 44,
+      "top": 583,
+      "width": 488,
+      "height": 28,
+      "size": 23
+    },
+    {
+      "page": 1,
+      "text": "for Big Curious Minds",
+      "x": 44,
+      "top": 613,
+      "width": 488,
+      "height": 28,
+      "size": 23
+    },
+    {
+      "page": 1,
+      "text": "NORA BOOKS",
+      "x": 44,
+      "top": 666,
+      "width": 488,
+      "height": 17,
+      "size": 13
+    },
+    {
+      "page": 2,
+      "text": "For the grown-ups",
+      "x": 48,
+      "top": 56,
+      "width": 480,
+      "height": 42.9,
+      "size": 33
+    },
+    {
+      "page": 2,
+      "text": "Little questions make room for big conversations.",
+      "x": 48,
+      "top": 111,
+      "width": 472,
+      "height": 58,
+      "size": 22
+    },
+    {
+      "page": 2,
+      "text": "Read a little at a time. Let your child point, guess, repeat, and change their mind. Younger children can enjoy the pictures and your voice; older children can try the words and explain an idea back to you.",
+      "x": 48,
+      "top": 191,
+      "width": 472,
+      "height": 100,
+      "size": 18
+    },
+    {
+      "page": 2,
+      "text": "Explore safely together",
+      "x": 48,
+      "top": 319,
+      "width": 472,
+      "height": 27.3,
+      "size": 21
+    },
+    {
+      "page": 2,
+      "text": "Observe the sky without looking at the Sun. Stay indoors during storms. Watch wildlife from a distance, leave plants and animals undisturbed, and keep children away from unsupervised water. All outdoor noticing is for a child with a grown-up.",
+      "x": 48,
+      "top": 359.3,
+      "width": 472,
+      "height": 88,
+      "size": 16
+    },
+    {
+      "page": 2,
+      "text": "One Million Whys\n32 Little Questions for Big Curious Minds\nNora Books · First edition, 2026",
+      "x": 48,
+      "top": 505,
+      "width": 472,
+      "height": 51,
+      "size": 12
+    },
+    {
+      "page": 2,
+      "text": "Original text and illustrations developed with generative AI; edited and arranged by Nora Books. Illustrations are stylized and are not to scale. Facts are simplified for young readers. Sources for further reading appear on page 39.",
+      "x": 48,
+      "top": 569,
+      "width": 472,
+      "height": 48,
+      "size": 11.5
+    },
+    {
+      "page": 2,
+      "text": "© 2026 Nora Books. Rights reserved to the extent applicable.\nTypography: Nunito and Fredoka, licensed under the SIL Open Font License.",
+      "x": 48,
+      "top": 627,
+      "width": 472,
+      "height": 26,
+      "size": 9.5
+    },
+    {
+      "page": 2,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 2,
+      "text": "2",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 3,
+      "text": "A million whys\nstart with one.",
+      "x": 48,
+      "top": 55,
+      "width": 480,
+      "height": 88,
+      "size": 39
+    },
+    {
+      "page": 3,
+      "text": "You may have a million whys.\nHere are 32 places to start.",
+      "x": 48,
+      "top": 162,
+      "width": 480,
+      "height": 60,
+      "size": 23
+    },
+    {
+      "page": 3,
+      "text": "1",
+      "x": 48,
+      "top": 269,
+      "width": 48,
+      "height": 31.200000000000003,
+      "size": 24
+    },
+    {
+      "page": 3,
+      "text": "LOOK",
+      "x": 117,
+      "top": 261,
+      "width": 400,
+      "height": 18.2,
+      "size": 14
+    },
+    {
+      "page": 3,
+      "text": "Let the picture catch your eye. Name something you notice.",
+      "x": 117,
+      "top": 286,
+      "width": 400,
+      "height": 46,
+      "size": 17.5
+    },
+    {
+      "page": 3,
+      "text": "2",
+      "x": 48,
+      "top": 380,
+      "width": 48,
+      "height": 31.200000000000003,
+      "size": 24
+    },
+    {
+      "page": 3,
+      "text": "WONDER",
+      "x": 117,
+      "top": 372,
+      "width": 400,
+      "height": 18.2,
+      "size": 14
+    },
+    {
+      "page": 3,
+      "text": "Read the big question. Say what you think before turning to the answer.",
+      "x": 117,
+      "top": 397,
+      "width": 400,
+      "height": 46,
+      "size": 17.5
+    },
+    {
+      "page": 3,
+      "text": "3",
+      "x": 48,
+      "top": 491,
+      "width": 48,
+      "height": 31.200000000000003,
+      "size": 24
+    },
+    {
+      "page": 3,
+      "text": "DISCOVER",
+      "x": 117,
+      "top": 483,
+      "width": 400,
+      "height": 18.2,
+      "size": 14
+    },
+    {
+      "page": 3,
+      "text": "Read the answer and the “One more why” together. Try the noticing idea.",
+      "x": 117,
+      "top": 508,
+      "width": 400,
+      "height": 46,
+      "size": 17.5
+    },
+    {
+      "page": 3,
+      "text": "There is always another wonderful thing to notice.",
+      "x": 48,
+      "top": 611,
+      "width": 480,
+      "height": 24,
+      "size": 18
+    },
+    {
+      "page": 3,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 3,
+      "text": "3",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 4,
+      "text": "Find a question",
+      "x": 48,
+      "top": 51,
+      "width": 480,
+      "height": 42.9,
+      "size": 33
+    },
+    {
+      "page": 4,
+      "text": "Start anywhere. Come back anytime.",
+      "x": 48,
+      "top": 98,
+      "width": 480,
+      "height": 20.8,
+      "size": 16
+    },
+    {
+      "page": 4,
+      "text": "The big blue",
+      "x": 62,
+      "top": 157,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 4,
+      "text": "is the sky blue?",
+      "x": 62,
+      "top": 179,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 4,
+      "text": "6",
+      "x": 456,
+      "top": 164,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 4,
+      "text": "Clouds and raindrops",
+      "x": 62,
+      "top": 219,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 4,
+      "text": "do clouds stay up?",
+      "x": 62,
+      "top": 241,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 4,
+      "text": "8",
+      "x": 456,
+      "top": 226,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 4,
+      "text": "A ribbon of colors",
+      "x": 62,
+      "top": 281,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 4,
+      "text": "do rainbows appear?",
+      "x": 62,
+      "top": 303,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 4,
+      "text": "10",
+      "x": 456,
+      "top": 288,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 4,
+      "text": "Our turning world",
+      "x": 62,
+      "top": 343,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 4,
+      "text": "does night come?",
+      "x": 62,
+      "top": 365,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 4,
+      "text": "12",
+      "x": 456,
+      "top": 350,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 4,
+      "text": "Hello, Moon",
+      "x": 62,
+      "top": 405,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 4,
+      "text": "does the Moon change shape?",
+      "x": 62,
+      "top": 427,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 4,
+      "text": "14",
+      "x": 456,
+      "top": 412,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 4,
+      "text": "A shadow follows",
+      "x": 62,
+      "top": 467,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 4,
+      "text": "do we have shadows?",
+      "x": 62,
+      "top": 489,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 4,
+      "text": "16",
+      "x": 456,
+      "top": 474,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 4,
+      "text": "Roots to leaves",
+      "x": 62,
+      "top": 529,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 4,
+      "text": "do plants need water?",
+      "x": 62,
+      "top": 551,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 4,
+      "text": "18",
+      "x": 456,
+      "top": 536,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 4,
+      "text": "Flowers and visitors",
+      "x": 62,
+      "top": 591,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 4,
+      "text": "are flowers colorful?",
+      "x": 62,
+      "top": 613,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 4,
+      "text": "20",
+      "x": 456,
+      "top": 598,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 4,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 4,
+      "text": "4",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 5,
+      "text": "Find a question",
+      "x": 48,
+      "top": 51,
+      "width": 480,
+      "height": 42.9,
+      "size": 33
+    },
+    {
+      "page": 5,
+      "text": "Start anywhere. Come back anytime.",
+      "x": 48,
+      "top": 98,
+      "width": 480,
+      "height": 20.8,
+      "size": 16
+    },
+    {
+      "page": 5,
+      "text": "A remarkable change",
+      "x": 62,
+      "top": 157,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 5,
+      "text": "does a caterpillar become a butterfly?",
+      "x": 62,
+      "top": 179,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 5,
+      "text": "22",
+      "x": 456,
+      "top": 164,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 5,
+      "text": "Made for the air",
+      "x": 62,
+      "top": 219,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 5,
+      "text": "can birds fly?",
+      "x": 62,
+      "top": 241,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 5,
+      "text": "24",
+      "x": 456,
+      "top": 226,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 5,
+      "text": "Under the water",
+      "x": 62,
+      "top": 281,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 5,
+      "text": "can fish breathe underwater?",
+      "x": 62,
+      "top": 303,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 5,
+      "text": "26",
+      "x": 456,
+      "top": 288,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 5,
+      "text": "Shells and trails",
+      "x": 62,
+      "top": 343,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 5,
+      "text": "do turtles have shells?",
+      "x": 62,
+      "top": 365,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 5,
+      "text": "28",
+      "x": 456,
+      "top": 350,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 5,
+      "text": "A floating rainbow",
+      "x": 62,
+      "top": 405,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 5,
+      "text": "are bubbles round?",
+      "x": 62,
+      "top": 427,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 5,
+      "text": "30",
+      "x": 456,
+      "top": 412,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 5,
+      "text": "Water keeps changing",
+      "x": 62,
+      "top": 467,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 5,
+      "text": "does ice melt?",
+      "x": 62,
+      "top": 489,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 5,
+      "text": "32",
+      "x": 456,
+      "top": 474,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 5,
+      "text": "Listen closely",
+      "x": 62,
+      "top": 529,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 5,
+      "text": "do things make sounds?",
+      "x": 62,
+      "top": 551,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 5,
+      "text": "34",
+      "x": 456,
+      "top": 536,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 5,
+      "text": "Roll and float",
+      "x": 62,
+      "top": 591,
+      "width": 386,
+      "height": 19,
+      "size": 16
+    },
+    {
+      "page": 5,
+      "text": "do wheels roll so smoothly?",
+      "x": 62,
+      "top": 613,
+      "width": 386,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 5,
+      "text": "36",
+      "x": 456,
+      "top": 598,
+      "width": 56,
+      "height": 26,
+      "size": 21
+    },
+    {
+      "page": 5,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 5,
+      "text": "5",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 6,
+      "text": "LOOK UP  /  01",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 6,
+      "text": "Why is the sky blue?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 6,
+      "text": "A whole sky full of color.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 6,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 6,
+      "text": "6",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 7,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 7,
+      "text": "Sunlight holds many colors. When it meets the tiny molecules in air, blue light scatters more easily than red light. That blue light reaches our eyes from all around the sky.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 7,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 7,
+      "text": "Why can a sunset look orange?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 7,
+      "text": "Near sunset, sunlight travels through more air to reach us. Much of the blue scatters away from that path. More orange and red light can reach our eyes.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 7,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 7,
+      "text": "Name three blue things in this picture. Outside, look at the sky, never at the Sun.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 7,
+      "text": "Scatter  /  To spread in many directions.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 7,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 7,
+      "text": "7",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 8,
+      "text": "LOOK UP  /  02",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 8,
+      "text": "Why do clouds stay up?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 8,
+      "text": "Tiny drops. Great big clouds.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 8,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 8,
+      "text": "8",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 9,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 9,
+      "text": "A cloud is made of tiny water drops, tiny ice crystals, or both. They fall very slowly through air. Rising air can keep them aloft. They are small enough to drift above us!",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 9,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 9,
+      "text": "Why does rain fall?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 9,
+      "text": "Inside a cloud, water drops can join and grow. When drops become too large for rising air to hold up, gravity pulls them down as rain.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 9,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 9,
+      "text": "Watch clouds through a window. Point to one that reminds you of an animal.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 9,
+      "text": "Gravity  /  A pull that draws things toward Earth.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 9,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 9,
+      "text": "9",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 10,
+      "text": "LOOK UP  /  03",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 10,
+      "text": "Why do rainbows appear?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 10,
+      "text": "Sunshine and raindrops make a bright team.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 10,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 10,
+      "text": "10",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 11,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 11,
+      "text": "Sunlight can enter raindrops, bend, bounce inside, and bend again as it leaves. The drops spread the light into colors. When the Sun is behind us and rain is ahead, a rainbow may appear.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 11,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 11,
+      "text": "Why do the colors line up?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 11,
+      "text": "Different colors bend by different amounts in water. In the main rainbow, red is on the outer edge and violet is on the inner edge. The colors blend between them.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 11,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 11,
+      "text": "Trace the rainbow in the picture with your finger. Start at the red outer edge.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 11,
+      "text": "Bend  /  To change direction.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 11,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 11,
+      "text": "11",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 12,
+      "text": "LOOK UP  /  04",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 12,
+      "text": "Why does night come?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 12,
+      "text": "Day here. Night there. One turning planet.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 12,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 12,
+      "text": "12",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 13,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 13,
+      "text": "Earth turns all the time. When our part of Earth faces the Sun, we have day. As it turns away, we have night. One whole turn takes about a day.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 84,
+      "size": 21
+    },
+    {
+      "page": 13,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 208,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 13,
+      "text": "Why does the Moon shine?",
+      "x": 48,
+      "top": 235,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 13,
+      "text": "The Moon does not make its own light like the Sun does. Sunlight lands on the Moon and reflects toward us. That reflected light is the moonlight we see.",
+      "x": 48,
+      "top": 275,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 13,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 13,
+      "text": "Point to the bright side of Earth in the picture. Then point to the dark side.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 13,
+      "text": "Reflect  /  To bounce light back.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 13,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 13,
+      "text": "13",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 14,
+      "text": "LOOK UP  /  05",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 14,
+      "text": "Why does the Moon change shape?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 76.16000000000001,
+      "size": 34
+    },
+    {
+      "page": 14,
+      "text": "One round Moon. Many different views.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 14,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 14,
+      "text": "14",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 15,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 15,
+      "text": "The Moon stays round like a ball. The Sun lights half of it. As the Moon travels around Earth, we see different amounts of its sunlit half. These changing views are called phases.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 15,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 15,
+      "text": "Why can we see it in daytime?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 15,
+      "text": "The Moon is sometimes above us during daylight. Its bright surface can stand out against the blue sky. We can see it when the sky is clear enough and it is in view.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 15,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 15,
+      "text": "With a grown-up, look for the Moon on different days. Describe its shape each time.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 15,
+      "text": "Crescent  /  A thin, curved shape like this Moon.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 15,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 15,
+      "text": "15",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 16,
+      "text": "LOOK UP  /  06",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 16,
+      "text": "Why do we have shadows?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 16,
+      "text": "A wave from you. A wave from your shadow.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 16,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 16,
+      "text": "16",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 17,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 17,
+      "text": "Light travels in straight paths. Your body blocks some of that light. The darker patch behind you, where less light reaches the ground or a wall, is your shadow.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 17,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 17,
+      "text": "Why do shadows change size?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 17,
+      "text": "The positions of the light, the object, and the surface matter. Outdoors, a low Sun makes long shadows. When the Sun is higher, the same object's shadow is usually shorter.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 100,
+      "size": 18.5
+    },
+    {
+      "page": 17,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 17,
+      "text": "Find your shadow in a safe, sunny spot. Wave. Watch the shadow wave too!",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 17,
+      "text": "Block  /  To stop something from passing through.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 17,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 17,
+      "text": "17",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 18,
+      "text": "MEET NATURE  /  07",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 18,
+      "text": "Why do plants need water?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 18,
+      "text": "A little water. A little light. A lot of growing.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 18,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 18,
+      "text": "18",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 19,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 19,
+      "text": "Plants use water, air, and sunlight to make their own food. Water also carries nutrients from the roots and helps leaves and stems stay firm. A thirsty plant may droop.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 19,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 19,
+      "text": "Why are many leaves green?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 19,
+      "text": "Many leaves contain chlorophyll, a green substance that helps catch light for making food. It absorbs some colors of light more strongly than green. The green light reaching our eyes makes the leaf look green.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 100,
+      "size": 18.5
+    },
+    {
+      "page": 19,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 19,
+      "text": "Follow the plant in the picture from its roots to its highest leaf. Count the leaves.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 19,
+      "text": "Roots  /  Plant parts that take in water from the soil.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 19,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 19,
+      "text": "19",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 20,
+      "text": "MEET NATURE  /  08",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 20,
+      "text": "Why are flowers colorful?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 20,
+      "text": "A flower's bright invitation.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 20,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 20,
+      "text": "20",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 21,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 21,
+      "text": "Many flowers have colors that help visiting animals find them. Bees, butterflies, and other visitors may carry pollen from flower to flower. That helps many plants make seeds.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 21,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 21,
+      "text": "Why do bees visit flowers?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 21,
+      "text": "Bees collect sweet nectar for energy and pollen for food. As a bee moves between flowers, some pollen may rub off in a new place. The bee gets food, and the plant gets help.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 100,
+      "size": 18.5
+    },
+    {
+      "page": 21,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 21,
+      "text": "Look at flowers from a distance with a grown-up. Count visitors without touching or disturbing them.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 21,
+      "text": "Pollen  /  Tiny grains that help flowering plants make seeds.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 21,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 21,
+      "text": "21",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 22,
+      "text": "MEET NATURE  /  09",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 22,
+      "text": "Why does a caterpillar become a butterfly?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 76.16000000000001,
+      "size": 34
+    },
+    {
+      "page": 22,
+      "text": "Small crawler. Quiet chrysalis. Fluttering wings.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 22,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 22,
+      "text": "22",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 23,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 23,
+      "text": "A caterpillar is a young butterfly. Its body changes as part of its life cycle. Inside a chrysalis, it develops into an adult with wings. Adult butterflies can fly and find mates. Females can lay eggs.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 140,
+      "size": 21
+    },
+    {
+      "page": 23,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 264,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 23,
+      "text": "Why are butterfly wings colorful?",
+      "x": 48,
+      "top": 291,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 23,
+      "text": "Tiny scales cover butterfly wings. Their colors come from pigments and from the way some scales reflect light. Colors can help a butterfly hide, warn hungry animals, or find a mate.",
+      "x": 48,
+      "top": 331,
+      "width": 480,
+      "height": 100,
+      "size": 18.5
+    },
+    {
+      "page": 23,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 23,
+      "text": "Point to the caterpillar, chrysalis, and butterfly. Describe what changes. Leave real butterflies undisturbed.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 23,
+      "text": "Chrysalis  /  The stage in which a caterpillar becomes an adult butterfly.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 23,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 23,
+      "text": "23",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 24,
+      "text": "MEET NATURE  /  10",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 24,
+      "text": "Why can birds fly?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 24,
+      "text": "Feathers for flying. Fluff for warmth.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 24,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 24,
+      "text": "24",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 25,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 25,
+      "text": "Most birds have wings that push on air as they flap. Air pushes back, helping lift the bird and move it forward. Strong muscles and light bodies help too. Some birds, like penguins, do not fly.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 25,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 25,
+      "text": "Why do feathers keep birds warm?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 25,
+      "text": "Fluffy feathers trap air close to a bird's skin. That trapped air slows the escape of body heat. A cold bird may fluff its feathers to trap a thicker layer of air.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 25,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 25,
+      "text": "Pretend your arms are wings. Stretch them wide, then fold them neatly at your sides.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 25,
+      "text": "Lift  /  An upward push that helps hold a flying bird up.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 25,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 25,
+      "text": "25",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 26,
+      "text": "MEET NATURE  /  11",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 26,
+      "text": "Why can fish breathe underwater?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 76.16000000000001,
+      "size": 34
+    },
+    {
+      "page": 26,
+      "text": "A little school with no desks at all.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 26,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 26,
+      "text": "26",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 27,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 27,
+      "text": "Most fish have gills. As water flows over them, gills take in oxygen dissolved in the water. Oxygen then travels around the fish's body in its blood. Our lungs cannot do the same job underwater.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 27,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 27,
+      "text": "Why do some fish swim in schools?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 27,
+      "text": "A school is a group of fish swimming together. Many eyes can help spot danger. Moving together can also make it harder for a hungry hunter to pick out just one fish.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 27,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 27,
+      "text": "Count the fish in this picture. Trace the direction they are swimming with your finger.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 27,
+      "text": "Gills  /  Body parts that take oxygen from water.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 27,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 27,
+      "text": "27",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 28,
+      "text": "MEET NATURE  /  12",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 28,
+      "text": "Why do turtles have shells?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 28,
+      "text": "Two small animals, each with its own protection.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 50,
+      "size": 20
+    },
+    {
+      "page": 28,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 28,
+      "text": "28",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 29,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 29,
+      "text": "A turtle's shell helps protect its body. The shell is part of the turtle, connected to its ribs and backbone. It grows as the turtle grows. A turtle cannot leave its shell like a person leaving a house.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 29,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 29,
+      "text": "Why does a snail leave a shiny trail?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 29,
+      "text": "A land snail makes mucus, a slippery slime that helps it move over surfaces and protects its soft body. Some of that mucus stays behind as a trail that can catch the light.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 29,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 29,
+      "text": "Find the turtle's shell and the snail's trail. Watch real animals without picking them up.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 29,
+      "text": "Protect  /  To help keep something safe.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 29,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 29,
+      "text": "29",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 30,
+      "text": "TRY WONDERING  /  13",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 30,
+      "text": "Why are bubbles round?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 30,
+      "text": "A tiny floating ball of air.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 30,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 30,
+      "text": "30",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 31,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 31,
+      "text": "A soap bubble has a thin, stretchy film around some air. The film pulls inward. A round ball shape holds that air with the least surface area. So a bubble floating freely is usually round.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 31,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 31,
+      "text": "Why do bubbles show colors?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 31,
+      "text": "Light reflects from the front and back of the bubble's thin film. Those reflections combine in ways that make some colors look brighter. As the film changes thickness, the colors change too.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 100,
+      "size": 18.5
+    },
+    {
+      "page": 31,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 31,
+      "text": "Find the biggest bubble in the picture. Now find the smallest. Name the colors you see.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 31,
+      "text": "Film  /  A very thin layer of something.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 31,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 31,
+      "text": "31",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 32,
+      "text": "TRY WONDERING  /  14",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 32,
+      "text": "Why does ice melt?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 32,
+      "text": "Ice, water, vapor: water in different forms.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 32,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 32,
+      "text": "32",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 33,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 33,
+      "text": "Ice is water that has frozen solid. When ice gets enough warmth from its surroundings, its tiny parts can move around more freely. The solid becomes liquid water. This change is called melting.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 140,
+      "size": 21
+    },
+    {
+      "page": 33,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 264,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 33,
+      "text": "Why do puddles disappear?",
+      "x": 48,
+      "top": 291,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 33,
+      "text": "Some puddle water turns into an invisible gas called water vapor and mixes with the air. That is evaporation. Some water may also soak into the ground or flow away.",
+      "x": 48,
+      "top": 331,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 33,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 33,
+      "text": "With a grown-up, look at a puddle from a dry spot. Check it again later.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 33,
+      "text": "Evaporate  /  To change from a liquid into a gas.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 33,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 33,
+      "text": "33",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 34,
+      "text": "TRY WONDERING  /  15",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 34,
+      "text": "Why do things make sounds?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 38.080000000000005,
+      "size": 34
+    },
+    {
+      "page": 34,
+      "text": "A little tap can start a traveling sound.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 34,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 34,
+      "text": "34",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 35,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 35,
+      "text": "Sounds start when something vibrates, or moves back and forth. A drum's top vibrates when it is tapped. It makes nearby air vibrate too. Those vibrations travel to our ears as sound waves.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 35,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 35,
+      "text": "Why do we hear echoes?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 35,
+      "text": "Sound can bounce off surfaces, such as a distant wall or a cliff. If the sound takes long enough to come back to our ears, we hear it again as an echo.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 75,
+      "size": 18.5
+    },
+    {
+      "page": 35,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 35,
+      "text": "Hum softly. Rest your fingers gently on the front of your throat and feel the vibration.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 35,
+      "text": "Vibrate  /  To move back and forth.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 35,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 35,
+      "text": "35",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 36,
+      "text": "TRY WONDERING  /  16",
+      "x": 48,
+      "top": 49,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 36,
+      "text": "Why do wheels roll so smoothly?",
+      "x": 48,
+      "top": 88,
+      "width": 480,
+      "height": 76.16000000000001,
+      "size": 34
+    },
+    {
+      "page": 36,
+      "text": "Round wheels roll. Wide hulls float.",
+      "x": 64,
+      "top": 561,
+      "width": 448,
+      "height": 25,
+      "size": 20
+    },
+    {
+      "page": 36,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 36,
+      "text": "36",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 37,
+      "text": "HERE’S WHY",
+      "x": 48,
+      "top": 48,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 37,
+      "text": "A round wheel has no corners to bump over. Its edge stays the same distance from its center. On a flat surface, the center can move along at a steady height as the wheel turns.",
+      "x": 48,
+      "top": 82,
+      "width": 480,
+      "height": 112,
+      "size": 21
+    },
+    {
+      "page": 37,
+      "text": "ONE MORE WHY",
+      "x": 48,
+      "top": 236,
+      "width": 480,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 37,
+      "text": "Why can a boat float?",
+      "x": 48,
+      "top": 263,
+      "width": 480,
+      "height": 28,
+      "size": 24
+    },
+    {
+      "page": 37,
+      "text": "A boat pushes water aside. The water pushes upward on it. A wide, hollow shape can move enough water for that upward push to balance the boat's weight, keeping it afloat.",
+      "x": 48,
+      "top": 303,
+      "width": 480,
+      "height": 100,
+      "size": 18.5
+    },
+    {
+      "page": 37,
+      "text": "LET’S NOTICE",
+      "x": 65,
+      "top": 535,
+      "width": 446,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 37,
+      "text": "Find a wheel in the picture. Draw a circle in the air with your finger.",
+      "x": 65,
+      "top": 558,
+      "width": 446,
+      "height": 42,
+      "size": 16
+    },
+    {
+      "page": 37,
+      "text": "Float  /  To stay supported at the surface of a liquid.",
+      "x": 48,
+      "top": 631,
+      "width": 480,
+      "height": 15,
+      "size": 11.5
+    },
+    {
+      "page": 37,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 37,
+      "text": "37",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 38,
+      "text": "Take a wonder walk",
+      "x": 48,
+      "top": 55,
+      "width": 480,
+      "height": 44.2,
+      "size": 34
+    },
+    {
+      "page": 38,
+      "text": "Choose a safe place with a grown-up.\nA window can be your starting place, too.",
+      "x": 48,
+      "top": 109,
+      "width": 480,
+      "height": 54,
+      "size": 20
+    },
+    {
+      "page": 38,
+      "text": "LOOK UP",
+      "x": 65,
+      "top": 217,
+      "width": 445,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 38,
+      "text": "Find a cloud, a patch of sky, or the Moon. Never look at the Sun.",
+      "x": 65,
+      "top": 240,
+      "width": 445,
+      "height": 42,
+      "size": 16.5
+    },
+    {
+      "page": 38,
+      "text": "LOOK DOWN",
+      "x": 65,
+      "top": 316,
+      "width": 445,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 38,
+      "text": "Notice a shadow, a fallen leaf, or a shiny trail. Leave living things where they are.",
+      "x": 65,
+      "top": 339,
+      "width": 445,
+      "height": 42,
+      "size": 16.5
+    },
+    {
+      "page": 38,
+      "text": "LISTEN",
+      "x": 65,
+      "top": 415,
+      "width": 445,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 38,
+      "text": "Be still for a moment. Name a sound that is near and one that is far away.",
+      "x": 65,
+      "top": 438,
+      "width": 445,
+      "height": 42,
+      "size": 16.5
+    },
+    {
+      "page": 38,
+      "text": "LOOK AGAIN",
+      "x": 65,
+      "top": 514,
+      "width": 445,
+      "height": 14.3,
+      "size": 11
+    },
+    {
+      "page": 38,
+      "text": "Choose one thing. Describe its color, shape, size, and movement.",
+      "x": 65,
+      "top": 537,
+      "width": 445,
+      "height": 42,
+      "size": 16.5
+    },
+    {
+      "page": 38,
+      "text": "Tell someone what surprised you.",
+      "x": 48,
+      "top": 628,
+      "width": 480,
+      "height": 24.7,
+      "size": 19
+    },
+    {
+      "page": 38,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 38,
+      "text": "38",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 39,
+      "text": "Keep exploring",
+      "x": 48,
+      "top": 52,
+      "width": 480,
+      "height": 44.2,
+      "size": 34
+    },
+    {
+      "page": 39,
+      "text": "For grown-ups: science behind the whys",
+      "x": 48,
+      "top": 101,
+      "width": 480,
+      "height": 22.1,
+      "size": 17
+    },
+    {
+      "page": 39,
+      "text": "These organizations offer useful starting points for learning more. The explanations in this book are original summaries. The organizations do not endorse this book.",
+      "x": 48,
+      "top": 135,
+      "width": 480,
+      "height": 60,
+      "size": 14
+    },
+    {
+      "page": 39,
+      "text": "SKY, MOON & SHADOWS",
+      "x": 48,
+      "top": 220,
+      "width": 480,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 39,
+      "text": "NASA Space Place: “Why Is the Sky Blue?”\nNASA Science: “Moon Phases” and “Moonlight”\nspaceplace.nasa.gov · science.nasa.gov",
+      "x": 48,
+      "top": 242,
+      "width": 480,
+      "height": 51,
+      "size": 12.5
+    },
+    {
+      "page": 39,
+      "text": "RAINBOWS & CHANGING WATER",
+      "x": 48,
+      "top": 324,
+      "width": 480,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 39,
+      "text": "NOAA NESDIS: “What Causes a Rainbow?”\nUSGS Water Science School: “Evaporation and the Water Cycle”\nnesdis.noaa.gov · usgs.gov/water-science-school",
+      "x": 48,
+      "top": 346,
+      "width": 480,
+      "height": 51,
+      "size": 12.5
+    },
+    {
+      "page": 39,
+      "text": "PLANTS, INSECTS & ANIMALS",
+      "x": 48,
+      "top": 428,
+      "width": 480,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 39,
+      "text": "Kew: “Why do leaves change colour in autumn?”\nSmithsonian Gardens: “About Butterflies”\nCornell Lab: “How Feathers Are Built”\nkew.org · gardens.si.edu · academy.allaboutbirds.org",
+      "x": 48,
+      "top": 450,
+      "width": 480,
+      "height": 68,
+      "size": 12.5
+    },
+    {
+      "page": 39,
+      "text": "SHELLS, BUBBLES & SOUND",
+      "x": 48,
+      "top": 532,
+      "width": 480,
+      "height": 13.65,
+      "size": 10.5
+    },
+    {
+      "page": 39,
+      "text": "San Diego Zoo: “Turtle and Tortoise”\nNatural History Museum: “For the love of snails and slugs”\nExploratorium: “Bubble Tray” and sound exhibits\nanimals.sandiegozoo.org · nhm.ac.uk · exploratorium.edu",
+      "x": 48,
+      "top": 554,
+      "width": 480,
+      "height": 68,
+      "size": 12.5
+    },
+    {
+      "page": 39,
+      "text": "Source pages checked December 2026. Full fact-check notes accompany the publisher’s production files.",
+      "x": 48,
+      "top": 639,
+      "width": 480,
+      "height": 12,
+      "size": 9.5
+    },
+    {
+      "page": 39,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 39,
+      "text": "39",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    },
+    {
+      "page": 40,
+      "text": "The world is full\nof wonderful whys.",
+      "x": 48,
+      "top": 57,
+      "width": 480,
+      "height": 86,
+      "size": 37
+    },
+    {
+      "page": 40,
+      "text": "Notice something.\nShare an idea.\nKeep asking why.",
+      "x": 48,
+      "top": 523,
+      "width": 480,
+      "height": 111,
+      "size": 28
+    },
+    {
+      "page": 40,
+      "text": "ONE MILLION WHYS",
+      "x": 44,
+      "top": 680,
+      "width": 350,
+      "height": 11,
+      "size": 8.5
+    },
+    {
+      "page": 40,
+      "text": "40",
+      "x": 492,
+      "top": 675,
+      "width": 40,
+      "height": 16,
+      "size": 12
+    }
+  ],
+  "interior_inches": [
+    8.125,
+    10.25
+  ],
+  "cover_inches": [
+    16.34388,
+    10.25
+  ],
+  "spine_inches": 0.09388
+}

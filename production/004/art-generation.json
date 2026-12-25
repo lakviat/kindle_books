@@ -1,0 +1,148 @@
+{
+  "mode": "built-in image_gen",
+  "assets": [
+    {
+      "id": "cover",
+      "path": "art/cover.png",
+      "generated_filename": "exec-22863445-d4de-49a5-a4af-38d020b14166.png"
+    },
+    {
+      "id": "01-sky",
+      "path": "art/01-sky.png",
+      "generated_filename": "exec-2b6b4a90-ab57-4251-9a47-13921c90a40f.png"
+    },
+    {
+      "id": "02-clouds",
+      "path": "art/02-clouds.png",
+      "generated_filename": "exec-b5a95e5a-0ca0-40b7-b8b0-d69463530690.png"
+    },
+    {
+      "id": "03-rainbow",
+      "path": "art/03-rainbow.png",
+      "generated_filename": "exec-68b07f8c-6afd-4f95-9084-c5d761cb8fb2.png"
+    },
+    {
+      "id": "04-day-night",
+      "path": "art/04-day-night.png",
+      "generated_filename": "exec-dad53f9d-3d06-4198-93e2-72de36a1a5f8.png"
+    },
+    {
+      "id": "05-moon",
+      "path": "art/05-moon.png",
+      "generated_filename": "exec-f8a6969e-97ce-4c4e-a0e0-6ca8040e7f3d.png"
+    },
+    {
+      "id": "06-shadows",
+      "path": "art/06-shadows.png",
+      "generated_filename": "exec-fa7a7a20-9419-41a6-86fe-09c99ba3a709.png"
+    },
+    {
+      "id": "07-plants",
+      "path": "art/07-plants.png",
+      "generated_filename": "exec-76f25a26-25f3-47b1-81b9-ea46d368bbe7.png"
+    },
+    {
+      "id": "08-flowers",
+      "path": "art/08-flowers.png",
+      "generated_filename": "exec-d1f6d74c-48e3-49f3-bf3b-2987a8972033.png"
+    },
+    {
+      "id": "09-butterflies",
+      "path": "art/09-butterflies.png",
+      "generated_filename": "exec-67582542-c782-4643-9779-10cda47b0b71.png"
+    },
+    {
+      "id": "10-birds",
+      "path": "art/10-birds.png",
+      "generated_filename": "exec-fc8b77b7-363c-4e1d-a707-e57e3f2100f6.png"
+    },
+    {
+      "id": "11-fish",
+      "path": "art/11-fish.png",
+      "generated_filename": "exec-95224c0b-7253-416a-9444-565e26c97a3a.png"
+    },
+    {
+      "id": "12-shells",
+      "path": "art/12-shells.png",
+      "generated_filename": "exec-3574c926-b88c-41c7-8c65-c17fd40e1fe3.png"
+    },
+    {
+      "id": "13-bubbles",
+      "path": "art/13-bubbles.png",
+      "generated_filename": "exec-2738613b-edd3-4a9c-872a-540a147386d0.png"
+    },
+    {
+      "id": "14-water",
+      "path": "art/14-water.png",
+      "generated_filename": "exec-eb2b4352-fe28-43dc-968e-ea8b3d055f78.png"
+    },
+    {
+      "id": "15-sound",
+      "path": "art/15-sound.png",
+      "generated_filename": "exec-1408b3b7-91a0-4faf-a814-ece34f7e6c1e.png"
+    },
+    {
+      "id": "16-move",
+      "path": "art/16-move.png",
+      "generated_filename": "exec-a9943c58-d73c-4833-82b7-b30e2e61d822.png"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "05-moon",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A peaceful dark navy night-sky vignette with one beautiful waxing crescent Moon, illuminated thin crescent on its right side, subtle gray unlit remainder faintly visible, delicate craters and tiny distant stars. Below, a small sleepy village of three warmly lit houses, gently rolling teal hills and a curled orange fox in a garden. One Moon only, no human face on Moon. The sky vignette fades softly to warm cream around the edges."
+    },
+    {
+      "id": "06-shadows",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A little curly-haired Black girl in coral overalls standing on a simple sunny garden path, waving one hand. A clear single shadow on the flat pale ground stretches diagonally down-right away from her, accurately matching her standing body and raised arm, connected at her feet. Warm light comes from upper-left outside the frame; do not draw the Sun. Two tiny flowers at a distance. Use a simple clean scene with one child and one physically consistent shadow."
+    },
+    {
+      "id": "07-plants",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A beautiful bean plant in a cutaway terracotta pot, showing branching roots inside dark soil below and a healthy stem with six broad green leaves above. A small turquoise watering can rests nearby. One yellow flower, a tiny seedling in another small pot, and a few stylized sunlight dashes from upper-left. Root system actually connects to stem. No text or arrows. Scientific charm, calm uncluttered composition."
+    },
+    {
+      "id": "08-flowers",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A fluffy bumblebee seen side-on visiting the yellow center of a large coral flower, with two delicate translucent wings visible and six little legs, pollen dust on its hind leg. Rich green leaves, a second small blue flower and one bud. Flowers and bee are the focus, large enough to inspect, cheerful garden colors, natural anatomy, no human faces."
+    },
+    {
+      "id": "09-butterflies",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A scientifically coherent monarch butterfly transformation vignette: at bottom-left a small monarch caterpillar with yellow, white and black stripes chewing a milkweed leaf; in the middle a single jade-green chrysalis hanging by its tip from a slender twig; at upper-right one adult monarch butterfly with exactly four orange-and-black wings and two clubbed antennae, open wings showing recognizable black vein patterns. All three forms distinct and clearly separated, no connecting arrows. Leafy milkweed plant unifies the picture. No cocoon wrapping."
+    },
+    {
+      "id": "10-birds",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. One small blue-and-coral songbird flying with two wings spread, tail fanned, anatomically plausible feathers, above a leafy branch where one similar songbird perches fluffed up for warmth. A few small loose feathers at the margin. No human faces. Clear feather shapes, bright pale blue sky vignette, warm cream surrounding the scene. Two birds only, no extra limbs."
+    },
+    {
+      "id": "11-fish",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A peaceful underwater vignette with exactly seven small silver-and-teal fish swimming together toward the right, each fish seen side-on with one eye, one gill cover behind its head, plausible fins and tail, coherent streamlined anatomy. Three green aquatic plants at bottom, soft water ripples above. No bubbles emerging from mouths, no scuba equipment, no text. A loose school with seven easily countable separated fish."
+    },
+    {
+      "id": "12-shells",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. An endearing but natural small freshwater turtle resting on a smooth rock at the edge of a pond, its olive shell visibly connected to its body, four plausible legs, one head, short tail. In the foreground beside a leaf, a small garden snail with a spiral shell and two long eye stalks glides across a damp stone leaving a fine shiny mucus trail. Turtle larger than snail, no animals wearing clothes, no human faces. Quiet reeds, small fern, warm garden colors."
+    },
+    {
+      "id": "13-bubbles",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A delightful quiet garden scene dominated by five separated spherical soap bubbles of different sizes, floating above soft grass and a few tiny coral flowers. Bubbles have very thin transparent surfaces with subtle iridescent cyan, pink, violet and yellow patches and delicate curved highlights; they are hollow transparent spheres not solid balls. A simple blue bubble wand rests on a closed bottle at the lower edge, no people, no pouring or drinking."
+    },
+    {
+      "id": "14-water",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A naturalistic child-friendly still-life: three translucent ice cubes, one of them partly melted, resting on a shallow turquoise saucer on a sun-warmed garden table. A small clear pool of melted water surrounds the ice. Behind the table is a garden path with a small puddle reflecting sky. No visible steam or arrows, no hot stove, no boiling water. Warm peaceful daylight and fresh green leaves."
+    },
+    {
+      "id": "15-sound",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A small coral toy hand drum with a taut cream drumhead sits on a woven mat. A young light-brown child's hand gently taps the drumhead with bare fingertips, only the forearm and anatomically plausible single hand visible entering from the left. A few short curved decorative vibration marks just above the drum, not musical notes. Simple leafy background. No mallets, no loudspeaker, no text."
+    },
+    {
+      "id": "16-move",
+      "prompt": "Original premium children's nonfiction illustration for ages 3–7. Single square art plate, no text. Hand-painted gouache and cut-paper collage, visible paper grain, clean confident organic shapes, warm cream background, rich teal, coral, sunflower, azure and mint. Charming contemporary editorial quality, nuanced texture, not clipart, not 3D. Standalone centered vignette within 90% of canvas; no border, lettering, numbers, labels or watermark. Natural subjects anatomically plausible. A neatly composed pair of playful objects in a garden: at left a small red wooden pull wagon seen side-on, with two perfectly circular visible teal wheels attached to axles, and at right a shallow wide garden basin filled with still blue water holding a small wooden toy boat with a yellow triangular sail. The boat's hollow hull sits partly below the waterline and floats upright. These are clearly separate objects on the same level stone patio. No child near water, no extra wheels, no text. Bright inviting shapes."
+    }
+  ],
+  "note": "Original illustrations generated with the built-in image_gen tool. No competitor art was supplied. Saved prompts are production instructions; the first five entries below are concise prompt briefs.",
+  "prompt_briefs": {
+    "cover": "Original gouache/cut-paper storybook vignette: two diverse young children reading with an orange fox, flowers, rainbow and Moon, warm cream ground, teal/coral/gold palette, no text.",
+    "01-sky": "Original gouache meadow with orange fox, blue sky, two swallows and a warm sunset horizon; no text.",
+    "02-clouds": "Original gouache white cumulus cloud, gentle rain over a garden, closed coral umbrella and puddle; no text.",
+    "03-rainbow": "Original gouache primary rainbow with red outer edge through violet inner edge, rain clouds and meadow; no text.",
+    "04-day-night": "Original gouache spherical Earth, Sun at left, light left hemisphere and dark right hemisphere; no labels or orbit lines."
+  }
+}
