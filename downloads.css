@@ -1,0 +1,20 @@
+.catalog-list{flex:0 0 auto;height:auto;max-height:clamp(214px,36dvh,420px);min-height:0;padding-bottom:5px}
+.catalog-book{padding:8px 7px;min-height:97px}
+.catalog-book-info strong{font-size:13px;line-height:1.18}
+.catalog-book-info small{font-size:10px}
+.catalog-book-badges .publication-status{font-size:10px}
+#bookDownloads{margin:5px 12px 15px;padding:13px;border:1px solid #d1ded2;border-radius:12px;background:#f4f7f1;flex-shrink:0;color:var(--ink)}
+#bookDownloads h3{font-size:14px;line-height:1.35;margin:0}
+.dl-meta,.dl-notice{font-size:11px;line-height:1.4;margin:4px 0 8px;color:#496659}
+.dl-title{display:block;font-size:12px;line-height:1.35;margin:10px 0 6px}
+.dl-item{padding:9px 8px;display:flex;gap:5px;align-items:center;justify-content:space-between;font-size:11.5px;background:white;border:1px solid #d5dfd2;width:100%;text-align:left;border-radius:7px;margin-top:5px;min-height:37px;font-weight:650;line-height:1.18}
+.dl-item:hover:not(:disabled){border-color:var(--accent);box-shadow:0 1px 4px #315c4d24}
+.dl-item small{margin-left:auto;white-space:nowrap;font-size:10px;font-weight:500;font-variant-numeric:tabular-nums}
+.dl-arrow{line-height:.8;font-size:16px;font-weight:500}
+.dl-primary{background:var(--accent);color:white;border-color:var(--accent)}
+.dl-primary:hover:not(:disabled){background:#204838}
+.dl-all{background:transparent;color:#234b3c;border-color:transparent}
+.dl-cancel,.dl-save{font-size:11px;text-decoration:underline;color:#174937;overflow-wrap:anywhere}
+#transferBar{display:block;width:100%;height:9px;accent-color:#315c4d}
+.dl-notice{margin-top:8px}
+@media(max-width:850px){.dl-item{min-height:43px;font-size:12px}}

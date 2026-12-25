@@ -5,10 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f7f5ef">
 <title>Kindle Books Studio — Book Review</title>
-<link rel="stylesheet" href="styles.css?v=art3">
-<script src="books.js?v=paperback1" defer></script>
-<script src="publishing.js?v=paperback1" defer></script>
-<script src="app.js?v=paperback1" defer></script>
+<link rel="stylesheet" href="styles.css?v=whys1">
+<script src="books.js?v=whys1" defer></script>
+<script src="whys.js?v=whys1" defer></script>
+<script src="publishing.js?v=whys1" defer></script>
+<link rel="stylesheet" href="downloads.css?v=whys1">
+<script src="files.js?v=whys1" defer></script>
+<script src="downloads.js?v=whys1" defer></script>
+<script src="app.js?v=whys1" defer></script>
 </head>
 <body>
 <header class="header">
@@ -19,11 +23,12 @@
   <aside class="sidebar" id="sidebar" aria-label="Book library and pages">
     <div class="sidebar-tabs" role="tablist" aria-label="Workspace navigation"><button id="libraryTab" role="tab" aria-selected="true" aria-controls="libraryPanel" class="active">Library</button><button id="pagesTab" role="tab" aria-selected="false" aria-controls="pagesPanel">Pages</button></div>
     <section id="libraryPanel" class="sidebar-panel catalog-panel" role="tabpanel" aria-labelledby="libraryTab">
-      <div class="catalog-head"><div class="row"><h2>Publishing library</h2><span id="libraryCount" class="mono"></span></div><div class="catalog-metrics" aria-label="Publishing summary"><button type="button" data-catalog-filter="all" aria-pressed="true"><strong id="countTracked">0</strong><small>Books</small></button><button type="button" data-catalog-filter="submitted"><strong id="countSubmitted">0</strong><small>In review</small></button><button type="button" data-catalog-filter="published"><strong id="countPublished">0</strong><small>Live</small></button></div></div>
+      <div class="catalog-head"><div class="row"><h2>Publishing library</h2><span id="libraryCount" class="mono"></span></div><div class="catalog-metrics" aria-label="Publishing summary"><button type="button" data-catalog-filter="all" aria-pressed="true"><strong id="countTracked">0</strong><small>Books</small></button><button type="button" data-catalog-filter="submitted"><strong id="countSubmitted">0</strong><small>Submitted</small></button><button type="button" data-catalog-filter="published"><strong id="countPublished">0</strong><small>Live</small></button></div></div>
       <div class="catalog-controls"><label class="search-box"><span aria-hidden="true">⌕</span><input id="bookSearch" placeholder="Find a book or author…" aria-label="Search books by title, author or status"></label><label class="sr" for="bookStatusFilter">Filter by publishing status</label><select id="bookStatusFilter"><option value="all">All publishing statuses</option><option value="history">All past and current submissions</option><option value="design:approved">Design approved</option><option value="design:pending">Design review pending</option><option value="production:preparing_print_files">Preparing print files</option><option value="production:proof_review">New proofs for review</option><option value="production:print_files_ready">Print files ready</option><option value="not_submitted">Not submitted</option><option value="draft">KDP draft</option><option value="ready">Ready to submit</option><option value="submitted">Submitted / in review</option><option value="changes_requested">Changes requested</option><option value="published">Published / live</option><option value="archived">Archived</option></select></div>
       <nav id="catalogList" class="catalog-list" aria-label="Books"></nav>
+      <div id="bookDownloads"></div>
       <section id="publishingDetails" class="publishing-details" aria-label="Selected book publishing status"></section>
-      <p class="catalog-source">Statuses are updated manually after checking Amazon KDP.</p>
+      <p class="catalog-source">Submission status is tracked manually. Page notes stay in this browser.</p>
     </section>
     <section id="pagesPanel" class="sidebar-panel" role="tabpanel" aria-labelledby="pagesTab" hidden>
       <div class="library"><div class="eyebrow">SELECTED BOOK</div><strong id="selectedBookTitle"></strong><div class="book-meta" id="bookMeta"></div></div>
@@ -47,7 +52,10 @@
       <div id="bookStage" class="book-stage" aria-label="Book preview"></div>
       <button class="arrow next" id="next" aria-label="Next page">›</button>
     </div>
-    <div class="reader-footer"><div id="pagePosition" class="page-position" aria-live="polite">Front cover</div><div class="scrubber-row"><button id="first" class="icon-button" aria-label="Go to front cover">|‹</button><input id="scrubber" type="range" min="0" max="101" value="0" aria-label="Jump to page"><button id="last" class="icon-button" aria-label="Go to back cover">›|</button></div><div class="nav-buttons"><button class="secondary" id="prevBottom">← Previous</button><button class="primary" id="nextBottom">Next page →</button></div><div class="hint">Click the page, use the arrows, or swipe to turn. Every session starts at the cover.</div></div>
+    <div class="reader-footer"><div class="position-row">
+      <div id="pagePosition" class="page-position" aria-live="polite">Front cover</div>
+      <button type="button" class="enlarge" id="enlarge" aria-haspopup="dialog" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 5 5M7 10h6m-3-3v6"/></svg>Zoom page</button>
+    </div><div class="scrubber-row"><button id="first" class="icon-button" aria-label="Go to front cover">|‹</button><input id="scrubber" type="range" min="0" max="101" value="0" aria-label="Jump to page"><button id="last" class="icon-button" aria-label="Go to back cover">›|</button></div><div class="nav-buttons"><button class="secondary" id="prevBottom">← Previous</button><button class="primary" id="nextBottom">Next page →</button></div><div class="hint">Click the page, use the arrows, or swipe to turn. Every session starts at the cover.</div></div>
   </section>
   <aside class="review" aria-label="Page review">
     <div class="review-heading"><div class="eyebrow">REVIEW</div><h2 id="reviewTitle">Front cover</h2><div id="reviewStatus" class="status pending"><i></i> No separate page decision</div><p id="reviewBookApproval" class="page-approval-summary"></p></div>
@@ -55,9 +63,25 @@
       <label class="notes-label" for="notes">Revision notes</label><textarea id="notes" rows="6" placeholder="What should we change on this page?"></textarea><span class="save-state" id="saveState">Saved in this browser</span>
       <button id="approveNext" class="primary review-next">Approve &amp; next <span aria-hidden="true">→</span></button>
     </div>
-    <div class="review-bottom"><strong>Review checklist</strong><ul><li>Spelling and age-appropriate wording</li><li>Animal features and accuracy</li><li>Colors, readability and composition</li><li>Check margins and page numbers</li></ul><small>Decisions are saved locally. Export to transfer them across devices.</small></div>
+    <div class="review-bottom"><strong>Review checklist</strong><ul><li>Spelling and age-appropriate wording</li><li id="accuracyCheck">Animal features and accuracy</li><li>Colors, readability and composition</li><li>Check margins and page numbers</li></ul><small>Decisions are saved locally. Export to transfer them across devices.</small></div>
   </aside>
 </main>
 <div id="shade" class="shade" hidden></div><div id="toast" class="toast" role="status" hidden></div>
+<dialog id="pageZoom" aria-labelledby="zoomTitle">
+  <div class="zoom-heading">
+    <h2 id="zoomTitle" aria-live="polite"></h2>
+    <button class="secondary" type="button" id="zoomClose" autofocus>Close <span aria-hidden="true">×</span></button>
+  </div>
+  <div id="zoomWindow" tabindex="0" role="region" aria-label="Enlarged proof. Scroll or drag to read."></div>
+  <div class="zoom-controls">
+    <button type="button" class="secondary" id="zoomPrev" aria-label="Previous page">←<span> Previous</span></button>
+    <div class="zoom-options" role="group" aria-label="Page size">
+      <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
+      <button type="button" id="zoomFit" title="Fit to screen width">Fit width</button>
+      <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+    </div>
+    <button type="button" class="secondary" id="zoomNext" aria-label="Next page"><span>Next </span>→</button>
+  </div>
+</dialog>
 </body>
 </html>

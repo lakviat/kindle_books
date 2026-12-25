@@ -5,7 +5,7 @@ const PUBLICATION_STATUS=Object.freeze({
   not_submitted:{label:"Not submitted",tone:"draft"},
   draft:{label:"KDP draft · not submitted",tone:"draft"},
   ready:{label:"Ready to submit",tone:"ready"},
-  submitted:{label:"Submitted",tone:"review"},
+  submitted:{label:"Submitted to KDP",tone:"review"},
   in_review:{label:"In KDP review",tone:"review"},
   changes_requested:{label:"Changes requested",tone:"warning"},
   published:{label:"Published",tone:"live"},

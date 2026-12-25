@@ -2,6 +2,7 @@ const assert=require("node:assert/strict");
 const {BOOKS}=require("../books.js");
 const fs=require("node:fs");
 const path=require("node:path");
+require("node:vm").runInNewContext(fs.readFileSync(path.join(__dirname,"..","whys.js"),"utf-8"),{BOOKS});
 for(const book of BOOKS){
  assert.equal(book.pages[0].type,"cover");
  assert.equal(book.pages.at(-1).type,"back");
@@ -12,7 +13,7 @@ for(const book of BOOKS){
  interior.forEach((p,i)=>assert.equal(p.number,i+1));
  for(const p of book.pages)if(p.art)assert.ok(fs.existsSync(path.join(__dirname,"..",p.art.src)),p.art.src+" missing");
 }
-console.log("PASS: front cover, 100 numbered interiors, back cover, stable IDs, and assets.");
+console.log("PASS: front cover, numbered interiors, back cover, stable IDs, and assets.");
 
 const {PUBLICATION_STATUS,designStatus,productionStatus,editionsFor,publicationStatus,matchingEdition,matchesPublication,filterBooks,publishingMetrics}=require("../publishing.js");
 assert.equal(new Set(BOOKS.map(b=>b.id)).size,BOOKS.length,"Book IDs must be unique");
@@ -54,20 +55,21 @@ const paperback=editionsFor(approvedBook).find(e=>e.format==="Paperback");
 assert.equal(paperback.price,"$19.99 US");
 assert.equal(paperback.trimSize,approvedBook.size);
 assert.equal(paperback.isbnSource,"Free KDP ISBN");
-assert.equal(paperback.isbn,null);
+assert.equal(paperback.isbn,"9798156532650");
+assert.equal(paperback.submittedAt,"2026-12-24");
 assert.equal(filterBooks(BOOKS,"Nora Books","all").includes(approvedBook),true);
-assert.equal(filterBooks(BOOKS,"free kdp isbn","not_submitted").includes(approvedBook),true);
+assert.equal(filterBooks(BOOKS,"free kdp isbn","submitted").includes(approvedBook),true);
 assert.equal(designStatus(approvedBook).label,"Design approved");
 assert.equal(productionStatus(approvedBook).label,"Print files ready");
-assert.equal(publicationStatus(approvedBook),"not_submitted");
-assert.equal(matchesPublication(approvedBook,"draft"),false,"No confirmed KDP draft");
-assert.equal(matchesPublication(approvedBook,"submitted"),false);
-assert.equal(matchesPublication(approvedBook,"history"),false);
+assert.equal(publicationStatus(approvedBook),"submitted");
+assert.equal(matchesPublication(approvedBook,"draft"),false,"Submitted paperback is past draft status");
+assert.equal(matchesPublication(approvedBook,"submitted"),true);
+assert.equal(matchesPublication(approvedBook,"history"),true);
 assert.equal(matchesPublication(approvedBook,"published"),false);
-for(const text of ["Design approved","Print files ready","Not submitted"]){
+for(const text of ["Design approved","Print files ready","Submitted to KDP"]){
  assert.ok(filterBooks(BOOKS,text,"all").includes(approvedBook));
 }
-for(const filter of ["design:approved","production:print_files_ready","not_submitted"]){
+for(const filter of ["design:approved","production:print_files_ready","submitted"]){
  assert.ok(filterBooks(BOOKS,"",filter).includes(approvedBook));
 }
 assert.ok(!filterBooks(BOOKS,"","design:pending").includes(approvedBook));
@@ -92,3 +94,14 @@ for (const i of approvedBook.pages.keys()){
  assert.ok(fs.statSync(file).size>1000,file);
 }
 console.log("PASS: all 102 revised print proof pairs, including covers.");
+
+const whys=BOOKS.find(b=>b.id==="1000-whys");
+assert.equal(whys.interiorCount,176);
+const prompts=whys.pages.flatMap(p=>p.searchText?p.searchText.split("\n"):[]);
+assert.equal(prompts.length,1000);
+assert.equal(new Set(prompts.map(v=>v.split("?")[0].replace(/^\d+\. /,""))).size,1000);
+prompts.forEach((s,i)=>assert.ok(s.startsWith((i+1)+". ")&&s.includes("? ")));
+whys.pages.forEach((_,i)=>assert.ok(fs.existsSync(path.join(__dirname,"..",whys.printProof.directory,String(i).padStart(3,"0")+".webp"))));
+assert.equal(publicationStatus(whys),"not_submitted");
+assert.equal(designStatus(whys).label,"Design review pending");
+console.log("PASS 1,000 questions, full page set and design review status");
