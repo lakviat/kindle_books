@@ -14,7 +14,7 @@
  [data-result="pass"] {color:#15634c} [data-result="fail"] {color:#ad3b0e}
 </style>
 <h1>Kindle Books Studio · Layout checks</h1>
-<p>Each preview opens at the front cover and turns to the cat. This test checks all three layout controls without saving a review.</p>
+<p>Each preview checks the three covers, trim sizes, search and spread view without saving a review.</p>
 <div class="row" id="checks"></div>
 <script>
 for (const [width,height,scale] of [[390,844,.8],[1440,900,.53],[360,720,.8],[1024,768,.75]]){
@@ -40,7 +40,8 @@ for (const [width,height,scale] of [[390,844,.8],[1440,900,.53],[360,720,.8],[10
    check(get("#bookStage img").src.endsWith("000.jpg?v=nora1"),"Cover version");
    check(get("#publishingDetails").textContent.includes("By Nora Books"),"Author");
    check(get("#publishingDetails").textContent.includes("Print files ready"),"Print production");
-   check(get("#publishingDetails").textContent.includes("ISBN not assigned"),"ISBN");
+   check(get("#publishingDetails").textContent.includes("ISBN 9798156532650"),"ISBN");
+   check(get("#headerBookStatus").textContent.includes("In KDP review"),"Paperback status");
    await page();get("#next").click(); await page();
    check(get("#currentTitle").textContent==="Cat","Next page");
    check(get("#bookStage img").alt==="Cat. Meow, meow!","Missing read-aloud line");
@@ -51,7 +52,36 @@ for (const [width,height,scale] of [[390,844,.8],[1440,900,.53],[360,720,.8],[10
    check(get("#bookStage img").alt==="Cat. Meow, meow!","Missing compact read-aloud line");
    get('[data-proof="8.5"]').click();await page();
    check(get("#currentTitle").textContent==="Cat"&&!get("#bookStage .compact-print"),"Page changed");
-   out.dataset.result="pass";out.textContent="Passed · cover, next page, sound captions, layout switch and margins";
+   const openBook=async(title,ratio)=>{
+    get("#libraryTab").click();
+    get('.catalog-book[aria-label^="'+title+'"]').click();
+    await page();
+    check(get("#pagePosition").textContent==="Front cover","Cover on book switch");
+    const p=get(".book-page").getBoundingClientRect();
+    check(Math.abs(p.width/p.height-ratio)<.003,"Incorrect trim ratio");
+    get("#pagesTab").click();
+   };
+   const search=q=>{
+    const input=get("#search");
+    input.value=q;
+    input.dispatchEvent(new frame.contentWindow.Event("input"));
+    const results=doc.querySelectorAll("#thumbnails .thumb");
+    check(results.length===1,"Expected one match for "+q);
+    return results[0];
+   };
+   await openBook("The Midnight Cookie Express",2/3);
+   const puzzle=search("#12").dataset.index;
+   check(puzzle!=="12"&&search("12").dataset.index==="12","Distinguish puzzle from page");
+   check(puzzle===search("Puzzle #12").dataset.index,"Puzzle aliases");
+   search("Puzzle 12").click();await page();
+   check(get("#chapter").textContent.includes("PUZZLE 12"),"Puzzle number in header");
+   get("#spreadBtn").click();await page();
+   check(doc.querySelectorAll(".book-page").length===2,"Facing pages");
+   get("#singleBtn").click();
+   await openBook("1,000 Whys",17/22);
+   search("Q301").click();await page();
+   await openBook("My First 100 Animals",1);
+   out.dataset.result="pass";out.textContent="Passed · covers, margins, layouts, captions and search";
   }catch(e){out.dataset.result="fail";out.textContent="Check required · "+e.message}
  };
  frame.src="../index.html?proof=paperback1";box.append(frame);document.getElementById("checks").append(item);

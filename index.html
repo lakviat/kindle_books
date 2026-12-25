@@ -5,14 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f7f5ef">
 <title>Kindle Books Studio — Book Review</title>
-<link rel="stylesheet" href="styles.css?v=whys1">
-<script src="books.js?v=whys1" defer></script>
-<script src="whys.js?v=whys1" defer></script>
-<script src="publishing.js?v=whys1" defer></script>
-<link rel="stylesheet" href="downloads.css?v=whys1">
-<script src="files.js?v=whys1" defer></script>
-<script src="downloads.js?v=whys1" defer></script>
-<script src="app.js?v=whys1" defer></script>
+<link rel="stylesheet" href="styles.css?v=exp1">
+<script src="books.js?v=exp1" defer></script>
+<script src="whys.js?v=exp1" defer></script>
+<script src="express.js?v=exp1" defer></script>
+<script src="publishing.js?v=exp1" defer></script>
+<link rel="stylesheet" href="downloads.css?v=exp1">
+<script src="files.js?v=exp1" defer></script>
+<script src="downloads.js?v=exp1" defer></script>
+<script src="app.js?v=exp1" defer></script>
 </head>
 <body>
 <header class="header">
@@ -24,7 +25,7 @@
     <div class="sidebar-tabs" role="tablist" aria-label="Workspace navigation"><button id="libraryTab" role="tab" aria-selected="true" aria-controls="libraryPanel" class="active">Library</button><button id="pagesTab" role="tab" aria-selected="false" aria-controls="pagesPanel">Pages</button></div>
     <section id="libraryPanel" class="sidebar-panel catalog-panel" role="tabpanel" aria-labelledby="libraryTab">
       <div class="catalog-head"><div class="row"><h2>Publishing library</h2><span id="libraryCount" class="mono"></span></div><div class="catalog-metrics" aria-label="Publishing summary"><button type="button" data-catalog-filter="all" aria-pressed="true"><strong id="countTracked">0</strong><small>Books</small></button><button type="button" data-catalog-filter="submitted"><strong id="countSubmitted">0</strong><small>Submitted</small></button><button type="button" data-catalog-filter="published"><strong id="countPublished">0</strong><small>Live</small></button></div></div>
-      <div class="catalog-controls"><label class="search-box"><span aria-hidden="true">⌕</span><input id="bookSearch" placeholder="Find a book or author…" aria-label="Search books by title, author or status"></label><label class="sr" for="bookStatusFilter">Filter by publishing status</label><select id="bookStatusFilter"><option value="all">All publishing statuses</option><option value="history">All past and current submissions</option><option value="design:approved">Design approved</option><option value="design:pending">Design review pending</option><option value="production:preparing_print_files">Preparing print files</option><option value="production:proof_review">New proofs for review</option><option value="production:print_files_ready">Print files ready</option><option value="not_submitted">Not submitted</option><option value="draft">KDP draft</option><option value="ready">Ready to submit</option><option value="submitted">Submitted / in review</option><option value="changes_requested">Changes requested</option><option value="published">Published / live</option><option value="archived">Archived</option></select></div>
+      <div class="catalog-controls"><label class="search-box"><span aria-hidden="true">⌕</span><input id="bookSearch" placeholder="Find a book or author…" aria-label="Search books by title, author or status"></label><label class="sr" for="bookStatusFilter">Filter by publishing status</label><select id="bookStatusFilter"><option value="all">All publishing statuses</option><option value="history">All past and current submissions</option><option value="design:approved">Design approved</option><option value="design:pending">Design review pending</option><option value="production:preparing_print_files">Preparing print files</option><option value="production:proof_review">New proofs for review</option><option value="production:print_files_ready">Print files ready</option><option value="not_submitted">Not submitted</option><option value="draft">KDP draft</option><option value="ready">Ready to submit</option><option value="submitted">Submitted / in review</option><option value="in_review">In KDP review</option><option value="changes_requested">Changes requested</option><option value="published">Published / live</option><option value="archived">Archived</option></select></div>
       <nav id="catalogList" class="catalog-list" aria-label="Books"></nav>
       <div id="bookDownloads"></div>
       <section id="publishingDetails" class="publishing-details" aria-label="Selected book publishing status"></section>

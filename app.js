@@ -9,6 +9,9 @@ const proofSelector=$("proofSelector");
 let proof="8.5";
 const revised=()=>Boolean(book.printProof)&&proof!=="original";
 const portrait=()=>Boolean(book.printProof?.portrait);
+const compactPortrait=b=>b.printProof?.portrait&&b.printProof.sizes[0]==="6x9";
+const pageDetail=p=>p.puzzleNumber?"Puzzle "+p.puzzleNumber:p.range;
+let hasPuzzles=false;
 function reviewKey(b=book,size=b===book?proof:b.printProof?.sizes[0]){
   return b.printProof && size!=="original"?b.id+"-"+b.printProof.version+"-"+size:b.id;
 }
@@ -28,11 +31,13 @@ function selectLayout(size){
   proof=book.printProof && (size==="original"||book.printProof.sizes.includes(size))?size:"original";
   proofSelector.hidden=!book.printProof||portrait();
   document.body.classList.toggle("portrait-proof",portrait());
+  document.body.classList.toggle("compact-portrait",Boolean(compactPortrait(book)));
+  hasPuzzles=book.pages.some(p=>p.puzzleNumber);
   $("enlarge").hidden=!portrait();
-  $("accuracyCheck").textContent=portrait()?"Accuracy of questions, answers and artwork":"Animal features and accuracy";
-  els.search.placeholder=portrait()?"Find a page, topic or question…":"Find a page or animal…";
+  $("accuracyCheck").textContent=hasPuzzles?"Try the puzzle and check its solution":portrait()?"Accuracy of questions, answers and artwork":"Animal features and accuracy";
+  els.search.placeholder=hasPuzzles?"Page, clue or puzzle #…":portrait()?"Find a page, topic or question…":"Find a page or animal…";
   els.search.setAttribute("aria-label",els.search.placeholder.replace("…",""));
-  els.notes.placeholder=portrait()?"Which question or illustration needs a change?":"What should we change on this page?";
+  els.notes.placeholder=hasPuzzles?"Which clue, picture or solution needs a change?":portrait()?"Which question or illustration needs a change?":"What should we change on this page?";
   proofSelector.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.proof===proof)));
   els.bookMeta.textContent=book.interiorCount+" interior pages · "+(revised()&&!portrait()?proof+" × "+proof+" in":book.size)+" · "+(book.language||"English");
   renderCatalog();
@@ -46,6 +51,7 @@ function setRecord(patch){const p=book.pages[index];reviews[reviewKey()]??={};re
 function status(p){return record(p).status||"pending"}
 function pageStatusLabel(p){return !revised()&&status(p)==="pending"&&book.design?.status==="approved"?"Covered by book design approval":states[status(p)];}
 function approvalSummary(book){
+  if(hasPuzzles&&book.design?.status!=="approved")return "Try the clues and check the answer key. Under Pages, search #12 for puzzle 12 or 12 for page 12.";
   if(portrait())return book.design?.status==="approved"?"Design approved. Page notes are optional.":"Review the questions and artwork. Use Zoom page for a closer look, or search inside the book under Pages.";
   if(revised()&&book.production?.status==="print_files_ready")return proof===book.printProof.sizes[0]?"This layout is approved for paperback production. Page-specific notes are optional.":"This comparison layout keeps its own review notes. The 8½″ layout was selected for publication.";
   if(revised()&&book.printProof.captionVersion)return "Try the sounds and movements together. Each layout keeps its own review notes.";
@@ -64,19 +70,21 @@ function normalized(value){
 }
 function findPages(){
   const q=normalized(els.search.value),f=els.filter.value;
-  const number=portrait()&&q.match(/^(?:q(?:uestion)?\s*|#)0*(\d+)$/);
+  const puzzle=hasPuzzles&&q.match(/^(?:p(?:uzzle)?\s*#?|#)\s*(\d+)$/);
+  const number=portrait()&&!hasPuzzles&&q.match(/^(?:q(?:uestion)?\s*|#)0*(\d+)$/);
   return book.pages.map((p,i)=>({p,i})).filter(({p})=>{
     if(f!=="all"&&status(p)!==f)return false;
     if(!q)return true;
+    if(puzzle)return p.puzzleNumber===+puzzle[1];
     if(number){
       const range=String(p.range||"").replace(/,/g,"").match(/\d+/g);
       return range&&+range[0]<=+number[1]&&+number[1]<=+range.at(-1);
     }
     if(/^\d+$/.test(q))return p.number===+q;
-    return [p.label,p.chapter,loc(p),p.range,p.searchText].some(x=>normalized(x).includes(q));
+    return [p.label,p.chapter,loc(p),pageDetail(p),p.searchText].some(x=>normalized(x).includes(q));
   });
 }
-function renderThumbs(){const items=findPages();els.thumbnails.replaceChildren();if(!items.length){const m=document.createElement("div");m.className="empty-filter";m.textContent="No matching pages.";els.thumbnails.append(m);return;}const frag=document.createDocumentFragment();for(const {p,i} of items){const btn=document.createElement("button");btn.className="thumb"+(i===index?" active":"");btn.type="button";btn.dataset.index=i;btn.setAttribute("aria-label",loc(p)+(isInterior(p)?": "+p.label:"")+", "+pageStatusLabel(p));if(i===index)btn.setAttribute("aria-current","page");const info=document.createElement("div"),name=document.createElement("span"),sub=document.createElement("small"),dot=document.createElement("span");name.className="thumb-name";name.textContent=p.label;sub.textContent=isInterior(p)?loc(p)+" · "+(p.range||p.chapter):pageStatusLabel(p);dot.className="dot "+status(p);dot.setAttribute("aria-hidden","true");info.append(name,sub);btn.append(thumbArt(p),info,dot);btn.addEventListener("click",()=>{go(i);closeSidebar();});frag.append(btn);}els.thumbnails.append(frag)}
+function renderThumbs(){if(sidebarMode!=="pages")return;const items=findPages();els.thumbnails.replaceChildren();if(!items.length){const m=document.createElement("div");m.className="empty-filter";m.textContent="No matching pages.";els.thumbnails.append(m);return;}const frag=document.createDocumentFragment();for(const {p,i} of items){const btn=document.createElement("button");btn.className="thumb"+(i===index?" active":"");btn.type="button";btn.dataset.index=i;btn.setAttribute("aria-label",loc(p)+(isInterior(p)?": "+p.label:"")+", "+pageStatusLabel(p));if(i===index)btn.setAttribute("aria-current","page");const info=document.createElement("div"),name=document.createElement("span"),sub=document.createElement("small"),dot=document.createElement("span");name.className="thumb-name";name.textContent=p.label;sub.textContent=isInterior(p)?loc(p)+" · "+(pageDetail(p)||p.chapter):pageStatusLabel(p);dot.className="dot "+status(p);dot.setAttribute("aria-hidden","true");info.append(name,sub);btn.append(thumbArt(p),info,dot);btn.addEventListener("click",()=>{go(i);closeSidebar();});frag.append(btn);}els.thumbnails.append(frag)}
 function badge(details){
   const node=document.createElement("span");
   node.className="publication-status "+details.tone;node.textContent=details.label;return node;
@@ -123,6 +131,7 @@ function renderCatalog(){
     const card=document.createElement("button");card.type="button";card.className="catalog-book"+(item.id===book.id?" active":"");
     const cover=document.createElement("span");cover.className="catalog-cover";
     const front=item.pages[0];if(item.printProof?.portrait)cover.classList.add("portrait-cover");
+    if(compactPortrait(item))cover.classList.add("compact-cover");
     if(item.printProof)cover.append(printImage(item,0,item.printProof.sizes[0]));else if(front.art)artStyle(cover,front.art);else{cover.classList.add("no-art");cover.textContent="Cover pending";}
     cover.setAttribute("role","img");cover.setAttribute("aria-label",item.title+" front cover");
     const info=document.createElement("span"),title=document.createElement("strong"),meta=document.createElement("small");info.className="catalog-book-info";title.textContent=item.title;
@@ -151,7 +160,7 @@ function switchSidebar(view){
   els.libraryTab.classList.toggle("active",isLibrary);els.pagesTab.classList.toggle("active",!isLibrary);
   els.libraryTab.setAttribute("aria-selected",String(isLibrary));els.pagesTab.setAttribute("aria-selected",String(!isLibrary));
   els.libraryPanel.hidden=!isLibrary;els.pagesPanel.hidden=isLibrary;
-  if(!isLibrary){const current=els.thumbnails.querySelector(".active");if(current)current.scrollIntoView({block:"nearest"});}
+  if(!isLibrary){renderThumbs();const current=els.thumbnails.querySelector(".active");if(current)current.scrollIntoView({block:"nearest"});}
 }
 function progress(){const approved=book.pages.filter(p=>status(p)==="approved").length,revision=book.pages.filter(p=>status(p)==="revision").length,total=book.pages.length;els.progressCount.textContent=approved+" / "+total;els.progressFill.style.width=(approved/total*100)+"%";els.approvedCount.textContent=approved+" individually approved";els.revisionCount.textContent=revision+" changes";els.pageApprovalSummary.textContent=approvalSummary(book);}
 function groups(){if(mode==="single")return book.pages.map((_,i)=>[i]);const n=book.pages.length-2;const result=[[0]];if(n>=1)result.push([1]);for(let i=2;i<=n;i+=2)result.push(i+1<=n?[i,i+1]:[i]);result.push([n+1]);return result}
@@ -163,8 +172,8 @@ function createPage(p,i,spreadCount){const node=document.createElement("article"
  node.append(printImage(book,i,proof));
 }else if(p.type==="cover"){const c=document.createElement("div");c.className="page-cover-art";artStyle(c,p.art);node.append(c);}else if(isInterior(p)){node.style.setProperty("--paper",p.paper);const title=document.createElement("div");title.className="animal-word"+(p.label.length>15?" long":"");title.textContent=p.label.toUpperCase();const art=document.createElement("div");art.className="page-art";if(p.art){artStyle(art,p.art);art.setAttribute("role","img");art.setAttribute("aria-label","Concept illustration of "+p.label);}else{art.classList.add("art-missing");const text=document.createElement("div");text.innerHTML="<strong>Artwork pending</strong><small>Illustration will be added for review.</small>";art.append(text);}const num=document.createElement("span");num.className="page-num";num.textContent=p.number;node.append(title,art,num);}else{const title=document.createElement("div");title.className="back-title";title.textContent=book.backCopy?.heading||book.title;const blurb=document.createElement("p");blurb.textContent=book.backCopy?.description||book.subtitle||"";const brand=document.createElement("div");brand.className="brand-line";brand.textContent=book.title.toUpperCase();node.append(title,blurb,brand);}
 node.addEventListener("click",()=>{if(Date.now()<(window.__suppressUntil||0))return;if(spreadCount>1&&i!==index){go(i,false);}else{step(1);}});node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();if(spreadCount>1&&i!==index)go(i,false);else step(1);}});return node;}
-function render(animate){const p=book.pages[index],g=activeGroup(),gs=groups(),gi=gs.findIndex(a=>a.includes(index)),isFirst=gi===0,isLast=gi===gs.length-1;els.chapter.textContent=[p.chapter,p.range].filter(Boolean).join(" · ").toUpperCase();els.currentTitle.textContent=p.type==="cover"?book.title:p.label;els.bookStage.className="book-stage"+(g.length>1?" spread":"")+(animate?" turn-in":"");els.bookStage.replaceChildren(...g.map(i=>createPage(book.pages[i],i,g.length)));els.pagePosition.textContent=g.length===2?"Pages "+book.pages[g[0]].number+"–"+book.pages[g[1]].number+" of "+book.interiorCount:isInterior(p)?"Page "+p.number+" of "+book.interiorCount:p.label;els.scrubber.max=book.pages.length-1;els.scrubber.value=index;els.prev.disabled=els.prevBottom.disabled=els.first.disabled=isFirst;els.next.disabled=els.nextBottom.disabled=els.last.disabled=isLast;els.approveNext.disabled=false;els.approveNext.innerHTML=index===book.pages.length-1?"Approve back cover <span>✓</span>":"Approve &amp; next <span>→</span>";els.singleBtn.classList.toggle("active",mode==="single");els.spreadBtn.classList.toggle("active",mode==="spread");els.singleBtn.setAttribute("aria-pressed",mode==="single");els.spreadBtn.setAttribute("aria-pressed",mode==="spread");renderReview();renderThumbs();progress();const current=els.thumbnails.querySelector(".active");if(current&&sidebarMode==="pages"&&window.innerWidth>850)current.scrollIntoView({block:"nearest"});}
-function renderReview(){const p=book.pages[index],r=record(p);els.reviewTitle.textContent=isInterior(p)?p.label+" · Page "+p.number:p.label;els.reviewStatus.className="status "+(!revised()&&status(p)==="pending"&&book.design?.status==="approved"?"approved":status(p));els.reviewStatus.replaceChildren(document.createElement("i"),document.createTextNode(" "+pageStatusLabel(p)));els.reviewBookApproval.textContent=approvalSummary(book);els.notes.value=r.notes||"";els.artStatus.textContent=portrait()?[book.size,"Color paperback",p.range,"Screen proof"].filter(Boolean).join(" · "):revised()?(proof+"″ square · "+(isInterior(p)?book.printProof.dpi+" ppi in print":"Revised cover")+" · Screen preview"):p.type==="back"?"Draft back-cover text · final artwork pending":p.art?"Concept illustration · not print-ready":"Artwork pending · text layout only";els.saveState.textContent=storageWorks?"Saved in this browser":"Export reviews to save";els.resetBtn.disabled=status(p)==="pending";}
+function render(animate){const p=book.pages[index],g=activeGroup(),gs=groups(),gi=gs.findIndex(a=>a.includes(index)),isFirst=gi===0,isLast=gi===gs.length-1;els.chapter.textContent=[p.chapter,pageDetail(p)].filter(Boolean).join(" · ").toUpperCase();els.currentTitle.textContent=p.type==="cover"?book.title:p.label;els.bookStage.className="book-stage"+(g.length>1?" spread":"")+(animate?" turn-in":"");els.bookStage.replaceChildren(...g.map(i=>createPage(book.pages[i],i,g.length)));els.pagePosition.textContent=g.length===2?"Pages "+book.pages[g[0]].number+"–"+book.pages[g[1]].number+" of "+book.interiorCount:isInterior(p)?"Page "+p.number+" of "+book.interiorCount:p.label;els.scrubber.max=book.pages.length-1;els.scrubber.value=index;els.prev.disabled=els.prevBottom.disabled=els.first.disabled=isFirst;els.next.disabled=els.nextBottom.disabled=els.last.disabled=isLast;els.approveNext.disabled=false;els.approveNext.innerHTML=index===book.pages.length-1?"Approve back cover <span>✓</span>":"Approve &amp; next <span>→</span>";els.singleBtn.classList.toggle("active",mode==="single");els.spreadBtn.classList.toggle("active",mode==="spread");els.singleBtn.setAttribute("aria-pressed",mode==="single");els.spreadBtn.setAttribute("aria-pressed",mode==="spread");renderReview();renderThumbs();progress();const current=els.thumbnails.querySelector(".active");if(current&&sidebarMode==="pages"&&window.innerWidth>850)current.scrollIntoView({block:"nearest"});}
+function renderReview(){const p=book.pages[index],r=record(p);els.reviewTitle.textContent=isInterior(p)?p.label+" · Page "+p.number:p.label;els.reviewStatus.className="status "+(!revised()&&status(p)==="pending"&&book.design?.status==="approved"?"approved":status(p));els.reviewStatus.replaceChildren(document.createElement("i"),document.createTextNode(" "+pageStatusLabel(p)));els.reviewBookApproval.textContent=approvalSummary(book);els.notes.value=r.notes||"";els.artStatus.textContent=portrait()?[book.size,"Color paperback",pageDetail(p),"Screen proof"].filter(Boolean).join(" · "):revised()?(proof+"″ square · "+(isInterior(p)?book.printProof.dpi+" ppi in print":"Revised cover")+" · Screen preview"):p.type==="back"?"Draft back-cover text · final artwork pending":p.art?"Concept illustration · not print-ready":"Artwork pending · text layout only";els.saveState.textContent=storageWorks?"Saved in this browser":"Export reviews to save";els.resetBtn.disabled=status(p)==="pending";}
 function setDecision(value,advance=false){setRecord({status:value,notes:els.notes.value});if(advance&&index<book.pages.length-1)go(index+1);else{renderReview();renderThumbs();progress();}showToast(value==="approved"?"Page approval saved":value==="revision"?"Marked for changes":"Decision reset");}
 function showToast(msg){clearTimeout(toastTimer);els.toast.hidden=false;els.toast.textContent=msg;toastTimer=setTimeout(()=>els.toast.hidden=true,2300)}
 function openSidebar(){els.sidebar.classList.add("open");els.shade.hidden=false;els.mobilePages.setAttribute("aria-expanded","true")}
@@ -191,7 +200,7 @@ function setZoom(width,reset=false){
 }
 function showZoomedPage(){
   const p=book.pages[index];
-  $("zoomTitle").textContent=isInterior(p)?[loc(p),p.label,p.range].filter(Boolean).join(" · "):p.label;
+  $("zoomTitle").textContent=isInterior(p)?[loc(p),p.label,pageDetail(p)].filter(Boolean).join(" · "):p.label;
   $("zoomNext").disabled=index===book.pages.length-1;
   $("zoomPrev").disabled=index===0;
   pane.replaceChildren(printImage(book,index,proof));

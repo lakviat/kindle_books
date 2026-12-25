@@ -30,7 +30,7 @@ function matchesWorkflow(book,filter){
   const [group,status]=filter.split(":");
   return group==="design"?(book.design?.status||"pending")===status:(book.production?.status||"not_started")===status;
 }
-function editionSearchFields(e){return [e.format,e.asin,e.isbn,e.isbnSource,e.trimSize,e.price,e.status,PUBLICATION_STATUS[e.status]?.label];}
+function editionSearchFields(e){return [e.format,e.asin,e.isbn,e.isbnSource,e.trimSize,e.price,e.status,e.status?.replaceAll("_"," "),e.submittedAt?"Submitted to KDP":null,PUBLICATION_STATUS[e.status]?.label];}
 function editionsFor(book){return book.publication?.editions?.length?book.publication.editions:[{format:"Paperback",status:"not_submitted"}];}
 function publicationStatus(book){const editions=editionsFor(book);return EDITION_PRIORITY.find(s=>editions.some(e=>e.status===s))||"not_submitted";}
 function matchesEdition(edition, filter){

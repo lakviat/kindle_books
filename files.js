@@ -38,5 +38,25 @@ const PRINT_FILES = {
       "sha256": "9d087d8aca3bdca452d43f9e17271804831654c3a2f998211a96a95d2fc64b48",
       "crc": 755396869
     }
+  ],
+  "midnight-cookie-express": [
+    {
+      "kind": "interior",
+      "name": "Midnight_Cookie_Express_Interior.pdf",
+      "base": "downloads/003/interior",
+      "bytes": 16865656,
+      "parts": 9,
+      "sha256": "cf121fdc6c9aa59dc67adc88df591b0a83b012ef612c7bc99159ca14524de0e0",
+      "crc": 3771691120
+    },
+    {
+      "kind": "cover",
+      "name": "Midnight_Cookie_Express_Cover.pdf",
+      "base": "downloads/003/cover",
+      "bytes": 3408372,
+      "parts": 2,
+      "sha256": "569c85d5a81837b06be469d9278052f679c3de2dfc7be5a2cea19acecf9566cd",
+      "crc": 3583998176
+    }
   ]
 };

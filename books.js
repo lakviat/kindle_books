@@ -133,8 +133,8 @@ const BOOKS=[{
   production:{status:"print_files_ready"},
   printProof:{version:"r2",captionVersion:"sounds1",coverVersion:"nora1",directory:"assets/animals-r2",sizes:["8.5","6"],dpi:302},
   publication:{
-    editions:[{format:"Paperback",status:"submitted",submittedAt:"2026-12-24",price:"$19.99 US",trimSize:"8.5 × 8.5 in",isbnSource:"Free KDP ISBN",isbn:"9798156532650"},{format:"Hardcover",status:"not_started"},{format:"Kindle eBook",status:"not_started"}],
-    nextStep:"Submitted to Amazon KDP on December 24, 2026. Awaiting a decision. Add the Amazon link once the book goes live."
+    editions:[{format:"Paperback",status:"in_review",submittedAt:"2026-12-24",price:"$19.99 US",trimSize:"8.5 × 8.5 in",isbnSource:"Free KDP ISBN",isbn:"9798156532650"},{format:"Hardcover",status:"not_started"},{format:"Kindle eBook",status:"not_started"}],
+    nextStep:"KDP is reviewing this paperback. Add the Amazon link when the Bookshelf shows Live."
   },
   pages:[
     {id:"front-cover",type:"cover",label:"Front cover",chapter:"Front cover",art:{src:"assets/concept.webp",cover:true}},

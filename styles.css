@@ -101,9 +101,10 @@ img.proof-render.compact-print{object-position:100% center}
  }
 }
 
-/* Let the first two books share a single scrolling library before the status panel. */
-.catalog-list {flex:1 0 auto;max-height:max(310px,50vh)}
-.catalog-cover.portrait-cover,.portrait-proof .thumb .thumb-img,.portrait-proof .book-page {aspect-ratio:17/22}
+/* Keep the three covers visible together and scroll longer catalogs. */
+.catalog-panel .catalog-list {max-height:clamp(352px,44dvh,460px)}
+.compact-portrait .reader,.compact-portrait .page-nav,.compact-portrait #pageZoom,.catalog-cover.compact-cover {--proof-ratio:2/3}
+.catalog-cover.portrait-cover,.portrait-proof .thumb .thumb-img,.portrait-proof .book-page {aspect-ratio:var(--proof-ratio,17/22)}
 .catalog-cover.portrait-cover img,.portrait-proof .thumb img,.portrait-proof .book-page img {object-fit:contain}
 .portrait-proof .book-stage {width:min(100%,620px)}
 .portrait-proof .book-stage.spread {width:min(100%,1150px)}
@@ -115,11 +116,11 @@ img.proof-render.compact-print{object-position:100% center}
 .enlarge:not([hidden]) {display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:8px 12px;background:#fffefa;border:1px solid #b7c8bb;border-radius:22px;color:var(--accent-dark);font-weight:700;font-size:12px}
 .enlarge:hover {background:#e3eee3}
 @media(min-width:851px) {
- .portrait-proof .book-stage {width:min(100%,max(190px,calc((100dvh - 375px) * 17/22)))}
- .portrait-proof .book-stage.spread {width:min(100%,max(380px,calc((100dvh - 375px) * 34/22)))}
+ .portrait-proof .book-stage {width:min(100%,max(190px,calc((100dvh - 375px) * var(--proof-ratio,17/22))))}
+ .portrait-proof .book-stage.spread {width:min(100%,max(380px,calc((100dvh - 375px) * 2 * var(--proof-ratio,17/22))))}
  @supports (height:1cqh) {
-  .portrait-proof .book-stage {width:min(100%,calc(100cqh * 17/22),870px)}
-  .portrait-proof .book-stage.spread {width:min(100%,calc(100cqh * 34/22),1500px)}
+  .portrait-proof .book-stage {width:min(100%,calc(100cqh * var(--proof-ratio,17/22)),870px)}
+  .portrait-proof .book-stage.spread {width:min(100%,calc(100cqh * 2 * var(--proof-ratio,17/22)),1500px)}
  }
 }
 @media(min-width:851px) and (max-width:1060px) {
@@ -127,8 +128,8 @@ img.proof-render.compact-print{object-position:100% center}
 }
 @media(max-width:850px) {
  .portrait-proof .reader-canvas {flex:none}
- .portrait-proof .book-stage {width:min(100%,max(235px,calc((100dvh - 320px) * 17/22)))}
- .portrait-proof .book-stage.spread {width:min(100%,max(470px,calc((100dvh - 320px) * 34/22)))}
+ .portrait-proof .book-stage {width:min(100%,max(235px,calc((100dvh - 320px) * var(--proof-ratio,17/22))))}
+ .portrait-proof .book-stage.spread {width:min(100%,max(470px,calc((100dvh - 320px) * 2 * var(--proof-ratio,17/22))))}
  .portrait-proof .reader-toolbar {gap:8px}
  .portrait-proof .review-heading h2 {flex-basis:40%}
  .portrait-proof .arrow {width:30px;height:36px;border-radius:12px}
@@ -152,7 +153,7 @@ body:has(#pageZoom[open]) {overflow:hidden}
 #zoomClose span {font-size:22px;line-height:1}
 #zoomWindow {overscroll-behavior:contain;overflow:auto;cursor:grab;scrollbar-gutter:stable;background:var(--surface);outline-offset:-3px}
 #zoomWindow:active {cursor:grabbing}
-#zoomWindow img {position:static;display:block;aspect-ratio:17/22;object-fit:contain;height:auto;max-width:none;width:100%;user-select:none}
+#zoomWindow img {position:static;display:block;aspect-ratio:var(--proof-ratio,17/22);object-fit:contain;height:auto;max-width:none;width:100%;user-select:none}
 .zoom-options {background:#e8eee4;display:flex;padding:2px;border-radius:10px;gap:2px}
 .zoom-options button {min-width:43px;border-radius:8px;color:#25483c;font-size:21px}
 .zoom-options button:hover:not(:disabled) {background:#fffefa}

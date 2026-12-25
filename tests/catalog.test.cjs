@@ -2,7 +2,9 @@ const assert=require("node:assert/strict");
 const {BOOKS}=require("../books.js");
 const fs=require("node:fs");
 const path=require("node:path");
-require("node:vm").runInNewContext(fs.readFileSync(path.join(__dirname,"..","whys.js"),"utf-8"),{BOOKS});
+for(const script of ["whys.js","express.js"]){
+ require("node:vm").runInNewContext(fs.readFileSync(path.join(__dirname,"..",script),"utf-8"),{BOOKS});
+}
 for(const book of BOOKS){
  assert.equal(book.pages[0].type,"cover");
  assert.equal(book.pages.at(-1).type,"back");
@@ -61,12 +63,13 @@ assert.equal(filterBooks(BOOKS,"Nora Books","all").includes(approvedBook),true);
 assert.equal(filterBooks(BOOKS,"free kdp isbn","submitted").includes(approvedBook),true);
 assert.equal(designStatus(approvedBook).label,"Design approved");
 assert.equal(productionStatus(approvedBook).label,"Print files ready");
-assert.equal(publicationStatus(approvedBook),"submitted");
+assert.equal(publicationStatus(approvedBook),"in_review");
+assert.equal(matchesPublication(approvedBook,"in_review"),true);
 assert.equal(matchesPublication(approvedBook,"draft"),false,"Submitted paperback is past draft status");
 assert.equal(matchesPublication(approvedBook,"submitted"),true);
 assert.equal(matchesPublication(approvedBook,"history"),true);
 assert.equal(matchesPublication(approvedBook,"published"),false);
-for(const text of ["Design approved","Print files ready","Submitted to KDP"]){
+for(const text of ["Design approved","Print files ready","Submitted to KDP","In review","In KDP review"]){
  assert.ok(filterBooks(BOOKS,text,"all").includes(approvedBook));
 }
 for(const filter of ["design:approved","production:print_files_ready","submitted"]){
@@ -105,3 +108,27 @@ whys.pages.forEach((_,i)=>assert.ok(fs.existsSync(path.join(__dirname,"..",whys.
 assert.equal(publicationStatus(whys),"not_submitted");
 assert.equal(designStatus(whys).label,"Design review pending");
 console.log("PASS 1,000 questions, full page set and design review status");
+
+const express=BOOKS.find(b=>b.id==="midnight-cookie-express");
+assert.equal(BOOKS[2],express);
+assert.equal(express.title,"The Midnight Cookie Express");
+assert.equal(express.author,"Nora Books");
+assert.equal(express.interiorCount,80);
+assert.equal(express.printProof.sizes[0],"6x9");
+assert.equal(express.printProof.extension,"webp");
+assert.ok(express.printProof.portrait);
+assert.equal(designStatus(express).label,"Design review pending");
+assert.equal(productionStatus(express).label,"New proofs for review");
+assert.equal(publicationStatus(express),"not_submitted");
+assert.match(editionsFor(express).find(e=>e.format==="Paperback").price,/^\$14\.99\b/);
+const puzzles=express.pages.filter(p=>p.puzzleNumber);
+assert.equal(puzzles.length,60);
+puzzles.forEach((p,i)=>{
+ assert.equal(p.puzzleNumber,i+1);
+ assert.ok(p.label&&p.searchText&&p.chapter,"Missing puzzle metadata for "+p.puzzleNumber);
+});
+for(const i of express.pages.keys()){
+ const file=path.join(__dirname,"..",express.printProof.directory,String(i).padStart(3,"0")+".webp");
+ assert.ok(fs.statSync(file).size>1000,file);
+}
+console.log("PASS 60 numbered puzzles, 80 pages, 2 covers and proposed paperback details");
