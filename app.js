@@ -14,10 +14,12 @@ function reviewKey(b=book,size=proof){
 function printImage(b,i,size,thumb=false){
   const img=new Image();
   img.className="proof-render"+(size==="6"?" compact-print":"");
-  img.alt=thumb?"":b.pages[i].label;
+  const page=b.pages[i];
+  img.alt=thumb?"":[page.label,page.sound].filter(Boolean).join(". ");
   img.draggable=false;
   img.loading=thumb?"lazy":"eager";
-  img.src=b.printProof.directory+"/"+String(i).padStart(3,"0")+".jpg";
+  const revision=page.sound?"?v="+encodeURIComponent(b.printProof.captionVersion):"";
+  img.src=b.printProof.directory+"/"+String(i).padStart(3,"0")+".jpg"+revision;
   return img;
 }
 function selectLayout(size){
@@ -36,6 +38,7 @@ function setRecord(patch){const p=book.pages[index];reviews[reviewKey()]??={};re
 function status(p){return record(p).status||"pending"}
 function pageStatusLabel(p){return !revised()&&status(p)==="pending"&&book.design?.status==="approved"?"Covered by book design approval":states[status(p)];}
 function approvalSummary(book){
+  if(revised()&&book.printProof.captionVersion)return "Try the sounds and movements together. Each layout keeps its own review notes.";
   if(revised())return "New artwork for review. Notes and decisions are saved separately for each layout.";
   if(book.design?.status!=="approved")return "Whole-book design has not yet been approved.";
   const date=book.design.approvedAt;

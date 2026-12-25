@@ -65,6 +65,15 @@ assert.ok(!filterBooks(BOOKS,"","draft").includes(approvedBook));
 console.log("PASS: shared book design approval, print production, and KDP submission are independent and searchable.");
 
 const proof=approvedBook.printProof;
+assert.ok(proof.captionVersion);
+assert.equal(approvedBook.pages.filter(p=>p.sound).length,100);
+for(const p of approvedBook.pages.slice(1,-1)){
+ assert.ok(p.sound&&p.sound.length<=25&&p.sound.trim()===p.sound,p.label+" read-aloud line");
+}
+for(const [name,line] of [["Cat","Meow, meow!"],["Cheetah","Chirp, chirp!"],["Tree Frog","Chack, chack!"],["Octopus","Curl all eight arms!"],["Barn Owl","Screeeech!"],["Garden Snail","Glide quietly."]]){
+ assert.equal(approvedBook.pages.find(p=>p.label===name).sound,line);
+}
+console.log("PASS: short read-aloud cues for all 100 animal pages, including quiet movements.");
 assert.deepEqual(proof.sizes,["8.5","6"]);
 assert.ok(proof.dpi>=300);
 for (const i of approvedBook.pages.keys()){

@@ -39,16 +39,18 @@ for (const [width,height,scale] of [[390,844,.8],[1440,900,.53],[360,720,.8],[10
    check(get("#pagePosition").textContent==="Front cover","Wrong starting page");
    await page();get("#next").click(); await page();
    check(get("#currentTitle").textContent==="Cat","Next page");
+   check(get("#bookStage img").alt==="Cat. Meow, meow!","Missing read-aloud line");
    get('[data-proof="original"]').click();
    check(get(".animal-word").textContent==="CAT","Original artwork");
    get('[data-proof="6"]').click();await page();
    check(get("#bookStage .compact-print"),"Compact rendering");
+   check(get("#bookStage img").alt==="Cat. Meow, meow!","Missing compact read-aloud line");
    get('[data-proof="8.5"]').click();await page();
    check(get("#currentTitle").textContent==="Cat"&&!get("#bookStage .compact-print"),"Page changed");
-   out.dataset.result="pass";out.textContent="Passed · cover, next page, layout switch and margins";
+   out.dataset.result="pass";out.textContent="Passed · cover, next page, sound captions, layout switch and margins";
   }catch(e){out.dataset.result="fail";out.textContent="Check required · "+e.message}
  };
- frame.src="../index.html?proof=3";box.append(frame);document.getElementById("checks").append(item);
+ frame.src="../index.html?proof=sounds1";box.append(frame);document.getElementById("checks").append(item);
 }
 </script>
 </html>

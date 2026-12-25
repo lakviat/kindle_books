@@ -13,6 +13,7 @@ python3 -m http.server 8000
 Visit http://localhost:8000. The site uses plain HTML, CSS, and JavaScript; no build step or external runtime dependencies.
 
 - Turn pages with one click, arrow buttons, keyboard, or touch swipe.
+- Read the animal name, then try the sound or movement beneath the picture. The words are playful approximations. Both square print previews include these lines and the original concept stays unchanged.
 - Switch between individual pages and actual facing-page groupings. Use Reader view to hide the review sidebars.
 - Browse the left-hand Library tab by title, status, or edition. Each book shows its actual front-cover proof. Selecting a book opens its front cover. Switch to Pages for the review thumbnails, page search, filters, and cover shortcuts.
 - Publishing status is maintained separately per edition (paperback, hardcover, Kindle eBook) and is shared by all visitors. The dashboard counts unique books and separates active submissions from live titles. It is not connected to Amazon; do not mark an edition submitted or published until KDP confirms it.
@@ -28,7 +29,7 @@ The version-controlled `design`, `production`, and `publication.editions` manife
 ```js
 design: { status: "approved", approvedAt: "2026-12-24" },
 production: { status: "proof_review" },
-  printProof: { version: "r2", directory: "assets/animals-r2", sizes: ["8.5","6"], dpi: 302 },
+  printProof: { version: "r2", captionVersion: "sounds1", directory: "assets/animals-r2", sizes: ["8.5","6"], dpi: 302 },
 publication: {
   editions: [
     { format: "Paperback", status: "not_submitted", price: "$19.99 proposed" },
