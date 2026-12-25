@@ -88,3 +88,15 @@ img.proof-render.compact-print{object-position:100% center}
  .proof-selector>span{display:none}
  .proof-options button{padding:7px 12px}
 }
+/* Size the proof against the actual space between the toolbar and the navigation. */
+@media(min-width:851px){
+ .reader:has(.proof-selector:not([hidden])) .book-stage{width:min(100%,640px,max(180px,calc(100dvh - 421px)))}
+ .reader:has(.proof-selector:not([hidden])) .book-stage.spread{width:min(100%,1240px,max(360px,2 * (100dvh - 421px)))}
+ @supports (height:1cqh){
+  .reader-canvas{container-type:size}
+  .reader:has(.proof-selector:not([hidden])) .book-stage,
+  .reader-focus-mode .reader:has(.proof-selector:not([hidden])) .book-stage{width:min(100%,100cqh,860px)}
+  .reader:has(.proof-selector:not([hidden])) .book-stage.spread,
+  .reader-focus-mode .reader:has(.proof-selector:not([hidden])) .book-stage.spread{width:min(100%,200cqh,1480px)}
+ }
+}
