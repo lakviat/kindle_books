@@ -18,3 +18,8 @@
 #transferBar{display:block;width:100%;height:9px;accent-color:#315c4d}
 .dl-notice{margin-top:8px}
 @media(max-width:850px){.dl-item{min-height:43px;font-size:12px}}
+a.dl-item{color:var(--ink);text-decoration:none}
+a.dl-primary{color:white}
+#bookDownloads a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.dl-preview{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:9px 0 0;color:#496659;font-size:11px;line-height:1.5}
+.dl-preview a{color:#174937;font-weight:650;text-underline-offset:3px;padding:4px 0}

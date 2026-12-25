@@ -105,7 +105,7 @@ assert.equal(prompts.length,1000);
 assert.equal(new Set(prompts.map(v=>v.split("?")[0].replace(/^\d+\. /,""))).size,1000);
 prompts.forEach((s,i)=>assert.ok(s.startsWith((i+1)+". ")&&s.includes("? ")));
 whys.pages.forEach((_,i)=>assert.ok(fs.existsSync(path.join(__dirname,"..",whys.printProof.directory,String(i).padStart(3,"0")+".webp"))));
-assert.equal(publicationStatus(whys),"not_submitted");
+assert.equal(publicationStatus(whys),"in_review");
 assert.equal(designStatus(whys).label,"Design review pending");
 console.log("PASS 1,000 questions, full page set and design review status");
 

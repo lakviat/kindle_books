@@ -1,7 +1,7 @@
 "use strict";
 // The web reader loads small preview images. Only explicit downloads fetch the original print files.
 const printDownloads = (()=>{
-  const mb = bytes => (bytes/1048576).toFixed(1)+" MB";
+  const mb = bytes => (bytes/1000000).toFixed(1)+" MB";
   const sum = files => files.reduce((total,f)=>total+f.bytes,0);
   const all = Object.values(PRINT_FILES).flat();
   let selected, active, ready, readyName, expiry;
@@ -95,6 +95,14 @@ const printDownloads = (()=>{
     }finally{active=null;show(selected,msg)}
     if(ready)document.getElementById("savePrintFile").click();
   }
+  // Native links keep the save gesture on mobile and allow HTTP range requests.
+  // Older titles and the full collection can still use the verified part reader.
+  function directURL(items,name){
+    if(!items.length || items.length>2 || !items.every(f=>f.direct))return "";
+    const dir=items[0].base.split("/").slice(0,-1).join("/");
+    if(!items.every(f=>f.base===dir+"/"+f.kind))return "";
+    return dir+"/"+encodeURIComponent(name)+"?v="+items.map(f=>f.sha256.slice(0,12)).join("-");
+  }
   function show(b,msg=""){
     selected=b;
     const host=document.getElementById("bookDownloads");
@@ -105,16 +113,35 @@ const printDownloads = (()=>{
     const kind=b.design?.status==="approved"?"Approved edition":"Review proof";
     const sub=el("p","dl-meta",kind+" · "+b.size);
     host.append(title,sub,el("strong","dl-title",b.title));
+    const direct=files.every(f=>f.direct);
+    if(direct)host.append(el("p","dl-meta","Download the two PDFs separately for KDP. No ZIP required."));
     function row(label,items,name,style=""){
-      const btn=el("button","dl-item "+style);btn.type="button";
+      const url=items===all?"":directURL(items,name);
+      const btn=el(url?"a":"button","dl-item "+style);
+      if(url){
+        btn.href=url;
+        btn.download=name;
+      }else{
+        btn.type="button";
+        btn.disabled=!!active;
+        btn.onclick=()=>run(items,label,name);
+      }
       btn.append(el("span","",label),el("small","",mb(sum(items))),el("span","dl-arrow","↓"));
-      btn.disabled=!!active;
       btn.setAttribute("aria-label","Download "+label+" for "+(items===all?"all books":b.title)+", "+mb(sum(items)));
-      btn.onclick=()=>run(items,label,name);
       host.append(btn);
     }
-    for(const f of files)row(f.kind==="interior"?"Interior PDF":"Cover PDF",[f],f.name);
-    row("Both PDFs · ZIP",files,files[0].name.replace(/_Interior.*$/,"_Print_Files.zip"),"dl-primary");
+    for(const f of files)row(f.kind==="interior"?"Interior PDF":"Cover PDF",[f],f.name,direct?"dl-primary":"");
+    row("Both PDFs · ZIP",files,files[0].name.replace(/_Interior.*$/,"_Print_Files.zip"),direct?"":"dl-primary");
+    if(direct){
+      const preview=el("p","dl-preview","Open in browser");
+      for(const f of files){
+        const a=el("a","",f.kind==="interior"?"Interior":"Cover");
+        a.href=directURL([f],f.name);a.target="_blank";a.rel="noopener";
+        a.setAttribute("aria-label","Open "+f.kind+" PDF for "+b.title+" in a new tab");
+        preview.append(a);
+      }
+      host.append(preview);
+    }
     if(all.length>files.length && sum(all)<=500000000)row("All books · ZIP",all,"Nora_Books_Library.zip","dl-all");
     if(active){
       const note=el("p","dl-notice");note.id="transferStatus";note.setAttribute("role","status");
@@ -129,5 +156,5 @@ const printDownloads = (()=>{
       const notice=el("p","dl-notice",msg);notice.setAttribute("role","status");host.append(notice);
     }
   }
-  return {show,pdf,zip};
+  return {show,pdf,zip,directURL};
 })();

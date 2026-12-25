@@ -47,7 +47,8 @@ const PRINT_FILES = {
       "bytes": 16865709,
       "parts": 9,
       "sha256": "e030cf5828cef11585fc3decc9dbc0fc70818360864e5ed65c5bca270065d35e",
-      "crc": 3916555392
+      "crc": 3916555392,
+      "direct": true
     },
     {
       "kind": "cover",
@@ -56,7 +57,8 @@ const PRINT_FILES = {
       "bytes": 3408372,
       "parts": 2,
       "sha256": "569c85d5a81837b06be469d9278052f679c3de2dfc7be5a2cea19acecf9566cd",
-      "crc": 3583998176
+      "crc": 3583998176,
+      "direct": true
     }
   ]
 };

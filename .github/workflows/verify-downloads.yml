@@ -1,0 +1,46 @@
+name: Verify print downloads
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'downloads/**'
+      - 'downloads.js'
+      - 'files.js'
+      - 'tools/pack-downloads.py'
+      - 'tests/**'
+      - '.github/workflows/verify-downloads.yml'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check catalog, PDF parts and static downloads
+        if: github.event_name != 'workflow_run'
+        run: |
+          node tests/catalog.test.cjs
+          node tests/downloads.test.cjs
+          node tests/direct-links.test.cjs
+          python3 tests/direct-downloads.py
+      - name: Save each file in Chrome on a desktop and a mobile viewport
+        if: github.event_name != 'workflow_run'
+        run: |
+          npm install --no-audit --no-fund --ignore-scripts --prefix "$RUNNER_TEMP/ui" playwright-core@1.57.0
+          python3 -m http.server 8092 --bind 127.0.0.1 > "$RUNNER_TEMP/reader.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8092/ > /dev/null
+          NODE_PATH="$RUNNER_TEMP/ui/node_modules" node tests/save-print-files.cjs
+      - name: Download and verify the published PDFs and ZIP
+        if: github.event_name != 'push'
+        run: python3 tests/direct-downloads.py --live

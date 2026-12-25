@@ -1,2 +1,4 @@
 downloads/**/part-* binary
 assets/**/*.webp binary
+downloads/**/*.pdf binary
+downloads/**/*.zip binary
