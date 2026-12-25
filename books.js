@@ -26,9 +26,11 @@ const animals = animalGroups.flatMap(g=>g.names.map((name,i)=>{
 const BOOKS=[{
   id:"my-first-100-animals-v1",title:"My First 100 Animals",subtitle:"Look, Learn & Discover",size:"8.5 × 8.5 in",interiorCount:100, language:"English", ageRange:"3–5 years (proposed)",
   backCopy:{heading:"A whole world of animals awaits!",description:"Meet 100 animals from familiar pets to amazing ocean creatures. Explore their names and colorful illustrations, one animal at a time."},
+  design:{status:"approved",approvedAt:"2026-12-24"},
+  production:{status:"preparing_print_files"},
   publication:{
-    editions:[{format:"Paperback",status:"draft",price:"$19.99 proposed"},{format:"Hardcover",status:"not_started"},{format:"Kindle eBook",status:"not_started"}],
-    nextStep:"Print-quality artwork and final print files required before KDP submission."
+    editions:[{format:"Paperback",status:"not_submitted",price:"$19.99 proposed"},{format:"Hardcover",status:"not_started"},{format:"Kindle eBook",status:"not_started"}],
+    nextStep:"Prepare and verify print-resolution interior and cover files before KDP submission. No KDP draft or submission confirmed."
   },
   pages:[
     {id:"front-cover",type:"cover",label:"Front cover",chapter:"Front cover",art:{src:"assets/concept.webp",cover:true}},

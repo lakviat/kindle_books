@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f7f5ef">
 <title>Kindle Books Studio — Book Review</title>
-<link rel="stylesheet" href="styles.css?v=2">
-<script src="books.js?v=2" defer></script>
-<script src="publishing.js" defer></script>
-<script src="app.js?v=2" defer></script>
+<link rel="stylesheet" href="styles.css?v=3">
+<script src="books.js?v=3" defer></script>
+<script src="publishing.js?v=3" defer></script>
+<script src="app.js?v=3" defer></script>
 </head>
 <body>
 <header class="header">
@@ -20,15 +20,15 @@
     <div class="sidebar-tabs" role="tablist" aria-label="Workspace navigation"><button id="libraryTab" role="tab" aria-selected="true" aria-controls="libraryPanel" class="active">Library</button><button id="pagesTab" role="tab" aria-selected="false" aria-controls="pagesPanel">Pages</button></div>
     <section id="libraryPanel" class="sidebar-panel catalog-panel" role="tabpanel" aria-labelledby="libraryTab">
       <div class="catalog-head"><div class="row"><h2>Publishing library</h2><span id="libraryCount" class="mono"></span></div><div class="catalog-metrics" aria-label="Publishing summary"><button type="button" data-catalog-filter="all" aria-pressed="true"><strong id="countTracked">0</strong><small>Books</small></button><button type="button" data-catalog-filter="submitted"><strong id="countSubmitted">0</strong><small>In review</small></button><button type="button" data-catalog-filter="published"><strong id="countPublished">0</strong><small>Live</small></button></div></div>
-      <div class="catalog-controls"><label class="search-box"><span aria-hidden="true">⌕</span><input id="bookSearch" placeholder="Find a book…" aria-label="Search books"></label><label class="sr" for="bookStatusFilter">Filter by publishing status</label><select id="bookStatusFilter"><option value="all">All publishing statuses</option><option value="history">All past and current submissions</option><option value="draft">Draft / not submitted</option><option value="ready">Ready to submit</option><option value="submitted">Submitted / in review</option><option value="changes_requested">Changes requested</option><option value="published">Published / live</option><option value="archived">Archived</option></select></div>
+      <div class="catalog-controls"><label class="search-box"><span aria-hidden="true">⌕</span><input id="bookSearch" placeholder="Find a book…" aria-label="Search books"></label><label class="sr" for="bookStatusFilter">Filter by publishing status</label><select id="bookStatusFilter"><option value="all">All publishing statuses</option><option value="history">All past and current submissions</option><option value="design:approved">Design approved</option><option value="design:pending">Design review pending</option><option value="production:preparing_print_files">Preparing print files</option><option value="production:print_files_ready">Print files ready</option><option value="not_submitted">Not submitted</option><option value="draft">KDP draft</option><option value="ready">Ready to submit</option><option value="submitted">Submitted / in review</option><option value="changes_requested">Changes requested</option><option value="published">Published / live</option><option value="archived">Archived</option></select></div>
       <nav id="catalogList" class="catalog-list" aria-label="Books"></nav>
       <section id="publishingDetails" class="publishing-details" aria-label="Selected book publishing status"></section>
       <p class="catalog-source">Statuses are updated manually after checking Amazon KDP.</p>
     </section>
     <section id="pagesPanel" class="sidebar-panel" role="tabpanel" aria-labelledby="pagesTab" hidden>
       <div class="library"><div class="eyebrow">SELECTED BOOK</div><strong id="selectedBookTitle"></strong><div class="book-meta" id="bookMeta"></div></div>
-      <div class="side-progress"><div class="row"><strong>Review progress</strong><span id="progressCount" class="mono">0 / 102</span></div><div class="progress-track"><div id="progressFill"></div></div><div class="progress-labels"><span id="approvedCount">0 approved</span><span id="revisionCount">0 changes</span></div></div>
-      <div class="side-controls"><div class="row"><strong>Pages</strong><button id="coverBtn" class="text-btn">Go to cover</button></div><label class="sr" for="filter">Filter pages</label><select id="filter"><option value="all">All pages</option><option value="pending">Awaiting review</option><option value="approved">Approved</option><option value="revision">Needs changes</option></select><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" placeholder="Find a page or animal…" aria-label="Find a page or animal"></label></div>
+      <div class="side-progress"><div class="row"><strong>Page-specific decisions</strong><span id="progressCount" class="mono">0 / 102</span></div><div class="progress-track"><div id="progressFill"></div></div><div class="progress-labels"><span id="approvedCount">0 approved</span><span id="revisionCount">0 changes</span></div><p id="pageApprovalSummary" class="page-approval-summary"></p></div>
+      <div class="side-controls"><div class="row"><strong>Pages</strong><button id="coverBtn" class="text-btn">Go to cover</button></div><label class="sr" for="filter">Filter pages</label><select id="filter"><option value="all">All pages</option><option value="pending">No separate page decision</option><option value="approved">Approved</option><option value="revision">Needs changes</option></select><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" placeholder="Find a page or animal…" aria-label="Find a page or animal"></label></div>
       <nav class="page-nav" id="thumbnails" aria-label="Pages"></nav>
     </section>
   </aside>
@@ -42,8 +42,8 @@
     <div class="reader-footer"><div id="pagePosition" class="page-position" aria-live="polite">Front cover</div><div class="scrubber-row"><button id="first" class="icon-button" aria-label="Go to front cover">|‹</button><input id="scrubber" type="range" min="0" max="101" value="0" aria-label="Jump to page"><button id="last" class="icon-button" aria-label="Go to back cover">›|</button></div><div class="nav-buttons"><button class="secondary" id="prevBottom">← Previous</button><button class="primary" id="nextBottom">Next page →</button></div><div class="hint">Click the page, use the arrows, or swipe to turn. Every session starts at the cover.</div></div>
   </section>
   <aside class="review" aria-label="Page review">
-    <div class="review-heading"><div class="eyebrow">REVIEW</div><h2 id="reviewTitle">Front cover</h2><div id="reviewStatus" class="status pending"><i></i> Awaiting review</div></div>
-    <div class="review-body"><div id="artStatus" class="art-info">Illustration preview · not print-ready</div><div class="decision-buttons"><button class="approve" id="approveBtn"><span aria-hidden="true">✓</span> Approve design</button><button class="revise" id="reviseBtn"><span aria-hidden="true">✎</span> Request changes</button><button id="resetBtn" class="text-btn reset">Reset decision</button></div>
+    <div class="review-heading"><div class="eyebrow">REVIEW</div><h2 id="reviewTitle">Front cover</h2><div id="reviewStatus" class="status pending"><i></i> No separate page decision</div><p id="reviewBookApproval" class="page-approval-summary"></p></div>
+    <div class="review-body"><div id="artStatus" class="art-info">Illustration preview · not print-ready</div><div class="decision-buttons"><button class="approve" id="approveBtn"><span aria-hidden="true">✓</span> Approve page</button><button class="revise" id="reviseBtn"><span aria-hidden="true">✎</span> Request changes</button><button id="resetBtn" class="text-btn reset">Reset decision</button></div>
       <label class="notes-label" for="notes">Revision notes</label><textarea id="notes" rows="6" placeholder="What should we change on this page?"></textarea><span class="save-state" id="saveState">Saved in this browser</span>
       <button id="approveNext" class="primary review-next">Approve &amp; next <span aria-hidden="true">→</span></button>
     </div>

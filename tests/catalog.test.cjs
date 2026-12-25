@@ -14,7 +14,7 @@ for(const book of BOOKS){
 }
 console.log("PASS: front cover, 100 numbered interiors, back cover, stable IDs, and assets.");
 
-const {PUBLICATION_STATUS,editionsFor,publicationStatus,matchingEdition,matchesPublication,filterBooks,publishingMetrics}=require("../publishing.js");
+const {PUBLICATION_STATUS,designStatus,productionStatus,editionsFor,publicationStatus,matchingEdition,matchesPublication,filterBooks,publishingMetrics}=require("../publishing.js");
 assert.equal(new Set(BOOKS.map(b=>b.id)).size,BOOKS.length,"Book IDs must be unique");
 for(const b of BOOKS){
  const editions=editionsFor(b);
@@ -44,3 +44,22 @@ assert.deepEqual(publishingMetrics(fakeCatalog),{total:100,submitted:30,publishe
 assert.equal(filterBooks(fakeCatalog,"test book 12","submitted").length,1);
 assert.equal(filterBooks(fakeCatalog,"","draft").length,60);
 console.log("PASS: truthful edition status, status filters, and a 100-book catalog.");
+
+const approvedBook=BOOKS.find(b=>b.id==="my-first-100-animals-v1");
+assert.equal(approvedBook.design.approvedAt,"2026-12-24");
+assert.equal(designStatus(approvedBook).label,"Design approved");
+assert.equal(productionStatus(approvedBook).label,"Preparing print files");
+assert.equal(publicationStatus(approvedBook),"not_submitted");
+assert.equal(matchesPublication(approvedBook,"draft"),false,"No confirmed KDP draft");
+assert.equal(matchesPublication(approvedBook,"submitted"),false);
+assert.equal(matchesPublication(approvedBook,"history"),false);
+assert.equal(matchesPublication(approvedBook,"published"),false);
+for(const text of ["Design approved","Preparing print files","Not submitted"]){
+ assert.ok(filterBooks(BOOKS,text,"all").includes(approvedBook));
+}
+for(const filter of ["design:approved","production:preparing_print_files","not_submitted"]){
+ assert.ok(filterBooks(BOOKS,"",filter).includes(approvedBook));
+}
+assert.ok(!filterBooks(BOOKS,"","design:pending").includes(approvedBook));
+assert.ok(!filterBooks(BOOKS,"","draft").includes(approvedBook));
+console.log("PASS: shared book design approval, print production, and KDP submission are independent and searchable.");

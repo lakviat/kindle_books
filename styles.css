@@ -57,3 +57,13 @@
 @media(max-width:1100px) and (min-width:851px){.workspace{grid-template-columns:242px minmax(0,1fr) 235px}.reader-focus-mode .workspace{grid-template-columns:minmax(0,1fr)}.catalog-metrics button{padding:7px 5px}.catalog-metrics small{font-size:9px}.catalog-book{grid-template-columns:54px minmax(0,1fr);gap:8px}.catalog-cover{width:54px}}
 @media(max-width:850px){.sidebar{width:min(320px,90vw)}.catalog-head{padding-top:15px}.sidebar-tabs{padding-top:9px;padding-bottom:9px}.catalog-panel{overscroll-behavior:contain}}
 .reader-focus-mode .workspace{grid-template-columns:minmax(0,1fr)}
+
+/* Whole-book approval is shared; page decisions remain optional and browser-local. */
+.catalog-book-badges{display:flex;flex-wrap:wrap;gap:3px}
+.catalog-book-badges .publication-status{max-width:100%;width:max-content}
+.workflow-status{padding-top:9px}
+.workflow-row{margin:5px 0;align-items:flex-start;gap:5px}
+.workflow-row strong{font-size:10px;font-weight:700;padding-top:2px}
+.workflow-row .publication-status{max-width:65%;text-align:center}
+.edition-heading{margin-top:12px!important}
+.page-approval-summary{margin:9px 0 0;font-size:10px;color:var(--muted);line-height:1.4}
