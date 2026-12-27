@@ -1,292 +1,428 @@
 {
-  "title": "One Million Whys",
-  "subtitle": "32 Little Questions for Big Curious Minds",
+  "title": "I Have a Million Whys!",
+  "subtitle": "40 Amazing Science Questions for Curious Kids",
   "author": "Nora Books",
-  "age_range": "3–7 years",
-  "edition": "First edition · Review proof 1 · December 2026",
+  "age_range": "3–7",
   "topics": [
     {
       "id": "01-sky",
       "name": "The big blue",
-      "group": "Look up",
-      "color": "blue",
-      "question": "Why is the sky blue?",
-      "answer": "Sunlight holds many colors. When it meets the tiny molecules in air, blue light scatters more easily than red light. That blue light reaches our eyes from all around the sky.",
-      "bonus_question": "Why can a sunset look orange?",
-      "bonus_answer": "Near sunset, sunlight travels through more air to reach us. Much of the blue scatters away from that path. More orange and red light can reach our eyes.",
-      "notice": "Name three blue things in this picture. Outside, look at the sky, never at the Sun.",
+      "q": "Why is the sky blue?",
+      "a": "Sunlight looks white, but it carries a whole rainbow. The air scatters blue light more than red light. Blue comes to your eyes from all over the sky!",
+      "q2": "Why can a sunset look orange?",
+      "a2": "At sunset, sunlight takes a longer path through the air. Much of the blue scatters away. More red and orange light travels straight to your eyes.",
+      "play": "I spy two birds. Can you find them before I do?",
       "word": "Scatter",
-      "definition": "To spread in many directions.",
-      "caption": "A whole sky full of color.",
+      "meaning": "to spread in many directions",
       "sources": [
         "sky"
-      ]
+      ],
+      "p": 6
     },
     {
       "id": "02-clouds",
-      "name": "Clouds and raindrops",
-      "group": "Look up",
-      "color": "blue",
-      "question": "Why do clouds stay up?",
-      "answer": "A cloud is made of tiny water drops, tiny ice crystals, or both. They fall very slowly through air. Rising air can keep them aloft. They are small enough to drift above us!",
-      "bonus_question": "Why does rain fall?",
-      "bonus_answer": "Inside a cloud, water drops can join and grow. When drops become too large for rising air to hold up, gravity pulls them down as rain.",
-      "notice": "Watch clouds through a window. Point to one that reminds you of an animal.",
+      "name": "A cloud full of water",
+      "q": "Why do clouds stay up?",
+      "a": "Imagine a drop so tiny it takes a long, long time to fall. A cloud is full of drops like that, little bits of ice, or both. Rising air helps hold them up.",
+      "q2": "Why does rain fall?",
+      "a2": "Little drops bump together and make bigger drops. When the air can’t hold them up anymore, down they come. Pitter, patter, plop!",
+      "play": "Tap your knees like tiny raindrops. Here comes a downpour!",
       "word": "Gravity",
-      "definition": "A pull that draws things toward Earth.",
-      "caption": "Tiny drops. Great big clouds.",
+      "meaning": "the pull that brings rain down to Earth",
       "sources": [
         "clouds",
         "water"
-      ]
+      ],
+      "p": 8
     },
     {
       "id": "03-rainbow",
       "name": "A ribbon of colors",
-      "group": "Look up",
-      "color": "coral",
-      "question": "Why do rainbows appear?",
-      "answer": "Sunlight can enter raindrops, bend, bounce inside, and bend again as it leaves. The drops spread the light into colors. When the Sun is behind us and rain is ahead, a rainbow may appear.",
-      "bonus_question": "Why do the colors line up?",
-      "bonus_answer": "Different colors bend by different amounts in water. In the main rainbow, red is on the outer edge and violet is on the inner edge. The colors blend between them.",
-      "notice": "Trace the rainbow in the picture with your finger. Start at the red outer edge.",
-      "word": "Bend",
-      "definition": "To change direction.",
-      "caption": "Sunshine and raindrops make a bright team.",
+      "q": "Why do rainbows appear?",
+      "a": "A sunbeam slips into a raindrop. It bends, bounces inside and bends again on the way out. Lots of drops spread the sunlight into a bright arc of colors.",
+      "q2": "Why is red on the outside?",
+      "a2": "Each color bends a little differently. Red light bends less than violet light. In the brightest rainbow, red makes the outside stripe and violet makes the inside one.",
+      "play": "Can your finger slide down the red stripe without falling off?",
+      "word": "Arc",
+      "meaning": "a curve like part of a circle",
       "sources": [
         "rainbow"
-      ]
+      ],
+      "p": 10
     },
     {
       "id": "04-day-night",
-      "name": "Our turning world",
-      "group": "Look up",
-      "color": "teal",
-      "question": "Why does night come?",
-      "answer": "Earth turns all the time. When our part of Earth faces the Sun, we have day. As it turns away, we have night. One whole turn takes about a day.",
-      "bonus_question": "Why does the Moon shine?",
-      "bonus_answer": "The Moon does not make its own light like the Sun does. Sunlight lands on the Moon and reflects toward us. That reflected light is the moonlight we see.",
-      "notice": "Point to the bright side of Earth in the picture. Then point to the dark side.",
+      "name": "Our spinning home",
+      "q": "Why does night come?",
+      "a": "Earth is turning. Right now, one side faces the Sun. It’s daytime there. When your part of Earth turns away from the Sun, night comes to you.",
+      "q2": "Why does the Moon shine?",
+      "a2": "The Sun lights up the Moon, too. Some sunlight bounces off the Moon and travels all the way to us. That’s moonlight!",
+      "play": "Point to a place where it’s bedtime. Where could I eat breakfast?",
       "word": "Reflect",
-      "definition": "To bounce light back.",
-      "caption": "Day here. Night there. One turning planet.",
+      "meaning": "to bounce light back",
       "sources": [
         "day",
         "moonlight"
-      ]
+      ],
+      "p": 12
     },
     {
       "id": "05-moon",
-      "name": "Hello, Moon",
-      "group": "Look up",
-      "color": "blue",
-      "question": "Why does the Moon change shape?",
-      "answer": "The Moon stays round like a ball. The Sun lights half of it. As the Moon travels around Earth, we see different amounts of its sunlit half. These changing views are called phases.",
-      "bonus_question": "Why can we see it in daytime?",
-      "bonus_answer": "The Moon is sometimes above us during daylight. Its bright surface can stand out against the blue sky. We can see it when the sky is clear enough and it is in view.",
-      "notice": "With a grown-up, look for the Moon on different days. Describe its shape each time.",
+      "name": "A sliver of Moon",
+      "q": "Why does the Moon change shape?",
+      "a": "The Moon stays round like a ball. The Sun lights up half of it. As the Moon travels around Earth, we see more or less of that bright half.",
+      "q2": "Why can I see the Moon in the daytime?",
+      "a2": "The Moon can be up in the sky while the Sun is up, too. Sometimes the Moon is bright enough for us to spot it against the blue.",
+      "play": "Curl a finger like the Moon in this picture. Now make a full Moon with both hands.",
       "word": "Crescent",
-      "definition": "A thin, curved shape like this Moon.",
-      "caption": "One round Moon. Many different views.",
+      "meaning": "a thin, curved slice of a circle",
       "sources": [
         "phases",
         "daymoon"
-      ]
+      ],
+      "p": 14
+    },
+    {
+      "id": "stars",
+      "name": "Twinkle, twinkle",
+      "q": "Why do stars look so tiny?",
+      "a": "Think of an airplane high overhead. It looks small because it’s far away. Stars are huge, but they’re so much farther away that they look like pinpricks of light.",
+      "q2": "Why do stars twinkle?",
+      "a2": "Moving air bends the starlight this way and that. A little more light reaches your eyes, then a little less. That’s the twinkle you see.",
+      "play": "Open your hands wide, then close them. Can you make ten fingers twinkle?",
+      "word": "Twinkle",
+      "meaning": "to shine a little brighter, then a little dimmer",
+      "sources": [
+        "stars",
+        "twinkle"
+      ],
+      "p": 16
     },
     {
       "id": "06-shadows",
-      "name": "A shadow follows",
-      "group": "Look up",
-      "color": "gold",
-      "question": "Why do we have shadows?",
-      "answer": "Light travels in straight paths. Your body blocks some of that light. The darker patch behind you, where less light reaches the ground or a wall, is your shadow.",
-      "bonus_question": "Why do shadows change size?",
-      "bonus_answer": "The positions of the light, the object, and the surface matter. Outdoors, a low Sun makes long shadows. When the Sun is higher, the same object's shadow is usually shorter.",
-      "notice": "Find your shadow in a safe, sunny spot. Wave. Watch the shadow wave too!",
+      "name": "My copycat",
+      "q": "Why do I have a shadow?",
+      "a": "Light travels in straight lines. Your body gets in the way. The patch of ground where you block the light looks darker. There’s your shadow!",
+      "q2": "Why does my shadow stretch?",
+      "a2": "When the Sun is low, its light comes in sideways. Your shadow stretches far across the ground. When the Sun is high, your shadow tucks in close.",
+      "play": "Wave at your shadow. What will it do if you wiggle just one finger?",
       "word": "Block",
-      "definition": "To stop something from passing through.",
-      "caption": "A wave from you. A wave from your shadow.",
+      "meaning": "to get in the way of something",
       "sources": [
         "shadows"
-      ]
+      ],
+      "p": 18
     },
     {
       "id": "07-plants",
-      "name": "Roots to leaves",
-      "group": "Meet nature",
-      "color": "teal",
-      "question": "Why do plants need water?",
-      "answer": "Plants use water, air, and sunlight to make their own food. Water also carries nutrients from the roots and helps leaves and stems stay firm. A thirsty plant may droop.",
-      "bonus_question": "Why are many leaves green?",
-      "bonus_answer": "Many leaves contain chlorophyll, a green substance that helps catch light for making food. It absorbs some colors of light more strongly than green. The green light reaching our eyes makes the leaf look green.",
-      "notice": "Follow the plant in the picture from its roots to its highest leaf. Count the leaves.",
+      "name": "A thirsty plant",
+      "q": "Why do plants need water?",
+      "a": "Have you seen a thirsty plant droop? Water helps hold its stems and leaves up. Plants also use water, air and sunlight to make their own food.",
+      "q2": "Why are so many leaves green?",
+      "a2": "Leaves have a green helper called chlorophyll. It catches light to help make food. More green light bounces back to your eyes than red or blue light.",
+      "play": "Pretend you’re a droopy leaf. Here comes the rain! Can you stand tall again?",
       "word": "Roots",
-      "definition": "Plant parts that take in water from the soil.",
-      "caption": "A little water. A little light. A lot of growing.",
+      "meaning": "parts of a plant that take in water from the soil",
       "sources": [
         "plants",
         "green"
-      ]
+      ],
+      "p": 24
     },
     {
       "id": "08-flowers",
-      "name": "Flowers and visitors",
-      "group": "Meet nature",
-      "color": "coral",
-      "question": "Why are flowers colorful?",
-      "answer": "Many flowers have colors that help visiting animals find them. Bees, butterflies, and other visitors may carry pollen from flower to flower. That helps many plants make seeds.",
-      "bonus_question": "Why do bees visit flowers?",
-      "bonus_answer": "Bees collect sweet nectar for energy and pollen for food. As a bee moves between flowers, some pollen may rub off in a new place. The bee gets food, and the plant gets help.",
-      "notice": "Look at flowers from a distance with a grown-up. Count visitors without touching or disturbing them.",
+      "name": "An invitation for bees",
+      "q": "Why are flowers so colorful?",
+      "a": "Imagine you’re a bee looking for lunch. A bright flower is easy to spot! When a bee visits, it can carry dusty pollen to another flower. That helps the plant make seeds.",
+      "q2": "What does a bee eat?",
+      "a2": "Deep in many flowers is a sweet liquid called nectar. It gives bees energy to fly. Bees also collect pollen to feed their young.",
+      "play": "Bzzzz! Fly one finger to the flower. Where would you land?",
       "word": "Pollen",
-      "definition": "Tiny grains that help flowering plants make seeds.",
-      "caption": "A flower's bright invitation.",
+      "meaning": "tiny grains that help plants make seeds",
       "sources": [
         "pollination"
-      ]
+      ],
+      "p": 26
+    },
+    {
+      "id": "seeds",
+      "name": "Off on the breeze",
+      "q": "How do seeds ride the wind?",
+      "a": "Whoosh! A breeze lifts a light seed and carries it away from the plant. Some seeds even have little wings that spin as they fall.",
+      "q2": "Why is a dandelion so fluffy?",
+      "a2": "Each tuft of fine hairs works like a tiny parachute. It slows one seed on the way down. That gives the wind more time to carry it somewhere new.",
+      "play": "Pick one flying seed. Trace a windy path to the spot where it might land.",
+      "word": "Tuft",
+      "meaning": "a little bunch of hairs growing together",
+      "sources": [
+        "seeds",
+        "fluff"
+      ],
+      "p": 28
     },
     {
       "id": "09-butterflies",
-      "name": "A remarkable change",
-      "group": "Meet nature",
-      "color": "gold",
-      "question": "Why does a caterpillar become a butterfly?",
-      "answer": "A caterpillar is a young butterfly. Its body changes as part of its life cycle. Inside a chrysalis, it develops into an adult with wings. Adult butterflies can fly and find mates. Females can lay eggs.",
-      "bonus_question": "Why are butterfly wings colorful?",
-      "bonus_answer": "Tiny scales cover butterfly wings. Their colors come from pigments and from the way some scales reflect light. Colors can help a butterfly hide, warn hungry animals, or find a mate.",
-      "notice": "Point to the caterpillar, chrysalis, and butterfly. Describe what changes. Leave real butterflies undisturbed.",
+      "name": "A pair of new wings",
+      "q": "How does a caterpillar get wings?",
+      "a": "This striped caterpillar eats and grows. Then it forms a case called a chrysalis. Inside, its body changes. Out comes a butterfly with wings folded up tight!",
+      "q2": "Why are butterfly wings colorful?",
+      "a2": "Tiny scales cover the wings. Some scales have colors of their own. Others bend and bounce light to make colors shimmer. Bright colors can warn hungry birds away.",
+      "play": "Curl up small. Wait a moment. Now slowly open your wings!",
       "word": "Chrysalis",
-      "definition": "The stage in which a caterpillar becomes an adult butterfly.",
-      "caption": "Small crawler. Quiet chrysalis. Fluttering wings.",
+      "meaning": "the stage when a caterpillar changes into a butterfly",
       "sources": [
         "butterflies",
         "butterflyscales"
-      ]
+      ],
+      "p": 30
     },
     {
       "id": "10-birds",
-      "name": "Made for the air",
-      "group": "Meet nature",
-      "color": "blue",
-      "question": "Why can birds fly?",
-      "answer": "Most birds have wings that push on air as they flap. Air pushes back, helping lift the bird and move it forward. Strong muscles and light bodies help too. Some birds, like penguins, do not fly.",
-      "bonus_question": "Why do feathers keep birds warm?",
-      "bonus_answer": "Fluffy feathers trap air close to a bird's skin. That trapped air slows the escape of body heat. A cold bird may fluff its feathers to trap a thicker layer of air.",
-      "notice": "Pretend your arms are wings. Stretch them wide, then fold them neatly at your sides.",
+      "name": "Ready for takeoff",
+      "q": "How do birds fly?",
+      "a": "Down go the wings. They push air down, and the air pushes the bird up. A flap can send the bird forward, too. Some birds glide a long way between flaps.",
+      "q2": "Why do birds fluff up when it’s cold?",
+      "a2": "Fluffy feathers trap air close to a bird’s skin. That layer of air helps keep warmth in. Puffing up makes the cozy layer thicker.",
+      "play": "Stretch out your wings. Give me three flaps and a long, slow glide.",
       "word": "Lift",
-      "definition": "An upward push that helps hold a flying bird up.",
-      "caption": "Feathers for flying. Fluff for warmth.",
+      "meaning": "the upward push of air on a wing",
       "sources": [
         "flight",
         "feathers"
-      ]
+      ],
+      "p": 32
+    },
+    {
+      "id": "owl",
+      "name": "The quiet hunter",
+      "q": "Why is an owl so quiet in flight?",
+      "a": "An owl’s wing feathers are soft as velvet. Some have tiny fringes along the edges. Together they hush the sound of air rushing past the wings.",
+      "q2": "How can an owl hear a mouse in the dark?",
+      "a2": "Rustle, rustle. The feathers around this owl’s face guide sounds to its hidden ears. Even a mouse creeping through the grass can give itself away.",
+      "play": "Can you find the little mouse? Show me without making a sound.",
+      "word": "Fringe",
+      "meaning": "a row of soft, loose ends along an edge",
+      "sources": [
+        "owls"
+      ],
+      "p": 34
     },
     {
       "id": "11-fish",
-      "name": "Under the water",
-      "group": "Meet nature",
-      "color": "teal",
-      "question": "Why can fish breathe underwater?",
-      "answer": "Most fish have gills. As water flows over them, gills take in oxygen dissolved in the water. Oxygen then travels around the fish's body in its blood. Our lungs cannot do the same job underwater.",
-      "bonus_question": "Why do some fish swim in schools?",
-      "bonus_answer": "A school is a group of fish swimming together. Many eyes can help spot danger. Moving together can also make it harder for a hungry hunter to pick out just one fish.",
-      "notice": "Count the fish in this picture. Trace the direction they are swimming with your finger.",
+      "name": "A school with fins",
+      "q": "How do fish breathe underwater?",
+      "a": "Fish need oxygen, just as we do. Water flows over special parts called gills. The gills take oxygen from the water and pass it into the fish’s blood.",
+      "q2": "Why do some fish swim in a group?",
+      "a2": "A group of fish swimming together is called a school. All those eyes can spot danger. When the school turns together, a hungry hunter may lose track of one little fish.",
+      "play": "Swim your hands side by side. Can they both turn at the same time?",
       "word": "Gills",
-      "definition": "Body parts that take oxygen from water.",
-      "caption": "A little school with no desks at all.",
+      "meaning": "body parts that take oxygen from water",
       "sources": [
         "gills",
         "schools"
-      ]
+      ],
+      "p": 40
     },
     {
       "id": "12-shells",
       "name": "Shells and trails",
-      "group": "Meet nature",
-      "color": "gold",
-      "question": "Why do turtles have shells?",
-      "answer": "A turtle's shell helps protect its body. The shell is part of the turtle, connected to its ribs and backbone. It grows as the turtle grows. A turtle cannot leave its shell like a person leaving a house.",
-      "bonus_question": "Why does a snail leave a shiny trail?",
-      "bonus_answer": "A land snail makes mucus, a slippery slime that helps it move over surfaces and protects its soft body. Some of that mucus stays behind as a trail that can catch the light.",
-      "notice": "Find the turtle's shell and the snail's trail. Watch real animals without picking them up.",
-      "word": "Protect",
-      "definition": "To help keep something safe.",
-      "caption": "Two small animals, each with its own protection.",
+      "q": "Why does a turtle wear a shell?",
+      "a": "A turtle’s shell protects its body. It’s joined to the turtle’s ribs and backbone. The shell grows as the turtle grows. A turtle can never step out of it!",
+      "q2": "Why does a snail leave a shiny trail?",
+      "a2": "A snail makes slippery slime to help it glide along on one soft foot. A little slime stays behind and shines when the light hits it.",
+      "play": "Follow the spiral on the snail’s shell. Start in the middle and go round and round.",
+      "word": "Spiral",
+      "meaning": "a curve that winds around a center",
       "sources": [
         "turtles",
         "snails"
-      ]
+      ],
+      "p": 42
     },
     {
       "id": "13-bubbles",
-      "name": "A floating rainbow",
-      "group": "Try wondering",
-      "color": "coral",
-      "question": "Why are bubbles round?",
-      "answer": "A soap bubble has a thin, stretchy film around some air. The film pulls inward. A round ball shape holds that air with the least surface area. So a bubble floating freely is usually round.",
-      "bonus_question": "Why do bubbles show colors?",
-      "bonus_answer": "Light reflects from the front and back of the bubble's thin film. Those reflections combine in ways that make some colors look brighter. As the film changes thickness, the colors change too.",
-      "notice": "Find the biggest bubble in the picture. Now find the smallest. Name the colors you see.",
+      "name": "A rainbow in a bubble",
+      "q": "Why are bubbles round?",
+      "a": "A bubble is air wrapped in a thin, soapy skin. The skin pulls tight all around. A ball holds that air with the least bit of skin. That’s why a bubble floating free is round.",
+      "q2": "Why do the colors swirl?",
+      "a2": "Light bounces off both sides of the soapy skin. The two reflections meet and make some colors shine brighter. As the skin gets thinner in places, the colors shift.",
+      "play": "Find the biggest bubble. Pretend to touch it with your nose. Pop!",
       "word": "Film",
-      "definition": "A very thin layer of something.",
-      "caption": "A tiny floating ball of air.",
+      "meaning": "a very thin layer, like a bubble’s skin",
       "sources": [
         "bubbles"
-      ]
+      ],
+      "p": 44
     },
     {
       "id": "14-water",
-      "name": "Water keeps changing",
-      "group": "Try wondering",
-      "color": "blue",
-      "question": "Why does ice melt?",
-      "answer": "Ice is water that has frozen solid. When ice gets enough warmth from its surroundings, its tiny parts can move around more freely. The solid becomes liquid water. This change is called melting.",
-      "bonus_question": "Why do puddles disappear?",
-      "bonus_answer": "Some puddle water turns into an invisible gas called water vapor and mixes with the air. That is evaporation. Some water may also soak into the ground or flow away.",
-      "notice": "With a grown-up, look at a puddle from a dry spot. Check it again later.",
-      "word": "Evaporate",
-      "definition": "To change from a liquid into a gas.",
-      "caption": "Ice, water, vapor: water in different forms.",
+      "name": "A puddle on a plate",
+      "q": "Why does ice melt?",
+      "a": "Ice is frozen water. When it takes in enough warmth, its tiny parts can slip past one another again. The hard ice turns into water that flows.",
+      "q2": "Where does a puddle go?",
+      "a2": "Some water turns into an invisible gas called water vapor and mixes with the air. A puddle outside can also soak into the ground or trickle away.",
+      "play": "If I come back later, will the cubes be bigger or smaller? What about the puddle?",
+      "word": "Melt",
+      "meaning": "to turn from a solid into a liquid",
       "sources": [
         "water",
         "evaporation"
-      ]
+      ],
+      "p": 46
     },
     {
       "id": "15-sound",
-      "name": "Listen closely",
-      "group": "Try wondering",
-      "color": "gold",
-      "question": "Why do things make sounds?",
-      "answer": "Sounds start when something vibrates, or moves back and forth. A drum's top vibrates when it is tapped. It makes nearby air vibrate too. Those vibrations travel to our ears as sound waves.",
-      "bonus_question": "Why do we hear echoes?",
-      "bonus_answer": "Sound can bounce off surfaces, such as a distant wall or a cliff. If the sound takes long enough to come back to our ears, we hear it again as an echo.",
-      "notice": "Hum softly. Rest your fingers gently on the front of your throat and feel the vibration.",
+      "name": "A tap and a buzz",
+      "q": "How does a drum make sound?",
+      "a": "Tap! The top of the drum wiggles back and forth very fast. It makes the air wiggle, too. The wiggles travel through the air to your ears as sound waves.",
+      "q2": "Why do I hear an echo?",
+      "a2": "Sound can bounce off a wall or a cliff. If it travels far enough before coming back, you hear the sound a second time. Hello … hello!",
+      "play": "Hum softly with a hand on your throat. Can you feel a little buzz?",
       "word": "Vibrate",
-      "definition": "To move back and forth.",
-      "caption": "A little tap can start a traveling sound.",
+      "meaning": "to move back and forth quickly",
       "sources": [
         "sound",
         "echoes"
-      ]
+      ],
+      "p": 48
+    },
+    {
+      "id": "magnet",
+      "name": "A pull you can’t see",
+      "q": "Why does a magnet pick up a paper clip?",
+      "a": "Click! This paper clip is made of steel with iron in it. A magnet pulls on iron. It can even start pulling before the clip and the magnet touch.",
+      "q2": "Why does the wooden block stay put?",
+      "a2": "A magnet gives iron a strong tug. Plain wood feels almost no pull at all. The magnet can lift the steel clip, but the block stays on the table.",
+      "play": "Let’s play with the picture only. Count the clips that are still on the table.",
+      "word": "Attract",
+      "meaning": "to pull something closer",
+      "sources": [
+        "magnets",
+        "wood"
+      ],
+      "p": 50
     },
     {
       "id": "16-move",
       "name": "Roll and float",
-      "group": "Try wondering",
-      "color": "teal",
-      "question": "Why do wheels roll so smoothly?",
-      "answer": "A round wheel has no corners to bump over. Its edge stays the same distance from its center. On a flat surface, the center can move along at a steady height as the wheel turns.",
-      "bonus_question": "Why can a boat float?",
-      "bonus_answer": "A boat pushes water aside. The water pushes upward on it. A wide, hollow shape can move enough water for that upward push to balance the boat's weight, keeping it afloat.",
-      "notice": "Find a wheel in the picture. Draw a circle in the air with your finger.",
-      "word": "Float",
-      "definition": "To stay supported at the surface of a liquid.",
-      "caption": "Round wheels roll. Wide hulls float.",
+      "q": "Why do wheels roll so smoothly?",
+      "a": "A round wheel has no corners to bump over. Every part of its rim is just as far from the center. On flat ground the wagon rolls along without bouncing up and down.",
+      "q2": "How does a boat stay afloat?",
+      "a2": "A boat pushes water out of the way. The water pushes up on the boat. When that upward push balances the boat’s weight, the boat floats.",
+      "play": "Draw a square in the air. Now draw a circle. Which would you pick for a wheel?",
+      "word": "Rim",
+      "meaning": "the outside edge of a wheel",
       "sources": [
         "wheels",
         "buoyancy"
-      ]
+      ],
+      "p": 52
     }
+  ],
+  "experiments": [
+    [
+      "labshadow",
+      "Shadow play",
+      "Can you make a giant hand without growing bigger?",
+      "A flashlight, a wall and a grown-up",
+      [
+        "Have a grown-up hold a flashlight still and aim it at a plain wall, away from eyes.",
+        "Spread your fingers in the beam near the wall. Wave to your shadow!",
+        "Move your hand closer to the light. Then move it back toward the wall. When is your shadow biggest?"
+      ],
+      "The light spreads out as it travels. A hand near the flashlight blocks a wider patch of light on the wall. Hello, giant hand!",
+      "#534183",
+      "#EBE6FF",
+      [
+        462,
+        472
+      ]
+    ],
+    [
+      "labpaper",
+      "Paper race",
+      "Two sheets of paper. One big scrunch! Which will land first?",
+      "Two matching sheets of paper and a grown-up",
+      [
+        "Leave one sheet flat. Scrunch the other into a ball. Did you use the same amount of paper for each?",
+        "Ask a grown-up to hold them side by side at the same height, with the flat sheet like a tray.",
+        "Count down together. Three, two, one, drop! Let go of both at once. Try the race again."
+      ],
+      "Air pushes back as things fall. The wide, flat sheet meets more of that push. It often flutters down long after the ball lands.",
+      "#00655D",
+      "#D8F4E7",
+      [
+        -515,
+        484
+      ]
+    ],
+    [
+      "labice",
+      "Ice watch",
+      "What will grow as the ice gets smaller?",
+      "One ice cube, a plate and a grown-up",
+      [
+        "Ask a grown-up to put an ice cube on a plate on a steady table. Look at the edges. Are they sharp or round?",
+        "Sing a song together. Look again. Can you see a little water around the ice?",
+        "Check back until the ice is gone. What’s left on the plate? Have a grown-up dry any spills."
+      ],
+      "Warmth moves from the plate and the air into the ice. The ice turns to liquid water. As the cube shrinks, the puddle grows.",
+      "#135484",
+      "#D9F0FB",
+      [
+        69,
+        462
+      ]
+    ]
+  ],
+  "quiz": [
+    [
+      "04-day-night",
+      "Which one makes the daylight we see?",
+      "Earth or the Sun?",
+      "The Sun",
+      "The Sun lights up one side of Earth at a time.",
+      13
+    ],
+    [
+      "seeds",
+      "What slows a falling dandelion seed?",
+      "A tuft of fluff or a tiny bell?",
+      "A tuft of fluff",
+      "It works like a little parachute.",
+      29
+    ],
+    [
+      "12-shells",
+      "Can a turtle crawl right out of its shell?",
+      "Yes or no?",
+      "No",
+      "Its ribs and backbone are joined to its shell.",
+      43
+    ],
+    [
+      "15-sound",
+      "When you hear an echo, what bounced back?",
+      "Light or sound?",
+      "Sound",
+      "Sound can bounce off a wall and reach you again.",
+      49
+    ],
+    [
+      "10-birds",
+      "What do fluffy feathers trap to keep a bird warm?",
+      "Air or water?",
+      "Air",
+      "A layer of air helps hold in warmth.",
+      33
+    ],
+    [
+      "magnet",
+      "Which will stick to this magnet?",
+      "A wooden block or a steel clip?",
+      "The steel clip",
+      "The magnet pulls on the iron in the clip.",
+      51
+    ]
   ]
 }

@@ -1,132 +1,113 @@
-# Science and publishing notes
+# Science references
 
-Checked: 2026-12-25
+The original illustrations are stylized. Relative sizes and distances can differ from those in nature.
 
-Original explanations, checked against the following educational references. Illustrations are stylized, not scientific scale diagrams. No source text or artwork is reproduced.
+## The big blue (pages 6–7)
 
-## Questions 1 and 2 - The big blue
+- [NASA Space Place - Why Is the Sky Blue?](https://spaceplace.nasa.gov/blue-sky/en/) — Air scatters shorter visible wavelengths strongly; a longer atmospheric path shifts direct sunset light toward red/orange.
 
-Why is the sky blue? / Why can a sunset look orange?
+## A cloud full of water (pages 8–9)
 
-- [NASA Space Place - Why Is the Sky Blue?](https://spaceplace.nasa.gov/blue-sky/en/): Air scatters shorter visible wavelengths strongly; a longer atmospheric path shifts direct sunset light toward red/orange.
+- [Smithsonian - How do clouds float?](https://howthingsfly.si.edu/ask-an-explainer/how-do-clouds-float-0) — Small droplets fall slowly; air currents help suspend them. Larger drops can fall as rain.
 
-## Questions 3 and 4 - Clouds and raindrops
+- [USGS - The Water Cycle](https://www.usgs.gov/special-topics/water-science-school/science/water-cycle) — Precipitation, melting, and transitions between water's solid, liquid, and gas states.
 
-Why do clouds stay up? / Why does rain fall?
+## A ribbon of colors (pages 10–11)
 
-- [Smithsonian - How do clouds float?](https://howthingsfly.si.edu/ask-an-explainer/how-do-clouds-float-0): Small droplets fall slowly; air currents help suspend them. Larger drops can fall as rain.
-- [USGS - The Water Cycle](https://www.usgs.gov/special-topics/water-science-school/science/water-cycle): Precipitation, melting, and transitions between water's solid, liquid, and gas states.
+- [NOAA NESDIS - What Causes a Rainbow?](https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow) — Refraction, internal reflection, wavelength-dependent bending, observer geometry and primary rainbow color order.
 
-## Questions 5 and 6 - A ribbon of colors
+## Our spinning home (pages 12–13)
 
-Why do rainbows appear? / Why do the colors line up?
+- [NASA - What Is Earth?](https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/) — Rotation produces the normal day/night cycle; simplified to about one day per turn.
 
-- [NOAA NESDIS - What Causes a Rainbow?](https://www.nesdis.noaa.gov/about/k-12-education/optical-phenomena/what-causes-rainbow): Refraction, internal reflection, wavelength-dependent bending, observer geometry and primary rainbow color order.
+- [NASA Science - Moonlight](https://science.nasa.gov/moon/moonlight/) — Moonlight is reflected sunlight, not light made by the Moon.
 
-## Questions 7 and 8 - Our turning world
+## A sliver of Moon (pages 14–15)
 
-Why does night come? / Why does the Moon shine?
+- [NASA Science - Moon Phases](https://science.nasa.gov/moon/moon-phases/) — Phases are changing views of the sunlit half as the Moon orbits Earth, not Earth's shadow.
 
-- [NASA - What Is Earth?](https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/): Rotation produces the normal day/night cycle; simplified to about one day per turn.
-- [NASA Science - Moonlight](https://science.nasa.gov/moon/moonlight/): Moonlight is reflected sunlight, not light made by the Moon.
+- [NASA - Why Can You See the Moon During the Day?](https://www.nasa.gov/solar-system/why-can-you-see-the-moon-during-the-day-we-asked-a-nasa-scientist-episode-19/) — The Moon can be above the horizon in daytime and bright enough to see against the sky.
 
-## Questions 9 and 10 - Hello, Moon
+## Twinkle, twinkle (pages 16–17)
 
-Why does the Moon change shape? / Why can we see it in daytime?
+- [NASA Goddard - Afterschool Universe, Session 6](https://imagine.gsfc.nasa.gov/educators/programs/au/docs/sessions/Session_6.pdf#page=5) — Stars look like tiny points of light because they are very far away.
 
-- [NASA Science - Moon Phases](https://science.nasa.gov/moon/moon-phases/): Phases are changing views of the sunlit half as the Moon orbits Earth, not Earth's shadow.
-- [NASA - Why Can You See the Moon During the Day?](https://www.nasa.gov/solar-system/why-can-you-see-the-moon-during-the-day-we-asked-a-nasa-scientist-episode-19/): The Moon can be above the horizon in daytime and bright enough to see against the sky.
+- [NASA StarChild - Why do stars twinkle?](https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question26.html) — Moving layers of air bend starlight by changing amounts. The amount of light reaching the observer fluctuates.
 
-## Questions 11 and 12 - A shadow follows
+## My copycat (pages 18–19)
 
-Why do we have shadows? / Why do shadows change size?
+- [NASA Sun-Earth Day - Changing Shadows](https://sunearthday.nasa.gov/2007/materials/changing_shadows.pdf) — Changing solar angle changes the length and direction of outdoor shadows; low Sun produces long shadows.
 
-- [NASA Sun-Earth Day - Changing Shadows](https://sunearthday.nasa.gov/2007/materials/changing_shadows.pdf): Changing solar angle changes the length and direction of outdoor shadows; low Sun produces long shadows.
+## A thirsty plant (pages 24–25)
 
-## Questions 13 and 14 - Roots to leaves
+- [West Virginia University Extension - How Plants Use Water](https://extension.wvu.edu/lawn-gardening-pests/news/2021/03/01/how-plants-use-water) — Water is used in photosynthesis, dissolved nutrient transport and turgor support.
 
-Why do plants need water? / Why are many leaves green?
+- [Kew - Why do leaves change colour in autumn?](https://www.kew.org/read-and-watch/why-do-leaves-change-colour) — Chlorophyll is the dominant green pigment in many leaves. Green is less strongly absorbed than blue/red, not wholly unabsorbed.
 
-- [West Virginia University Extension - How Plants Use Water](https://extension.wvu.edu/lawn-gardening-pests/news/2021/03/01/how-plants-use-water): Water is used in photosynthesis, dissolved nutrient transport and turgor support.
-- [Kew - Why do leaves change colour in autumn?](https://www.kew.org/read-and-watch/why-do-leaves-change-colour): Chlorophyll is the dominant green pigment in many leaves. Green is less strongly absorbed than blue/red, not wholly unabsorbed.
+## An invitation for bees (pages 26–27)
 
-## Questions 15 and 16 - Flowers and visitors
+- [USDA Forest Service - Why do pollinators visit flowers?](https://www.fs.usda.gov/wildflowers/pollinators/documents/simpletruthbrochure.pdf) — Flower signals attract visitors; nectar and pollen are food rewards; transferred pollen helps fertilization and seed formation.
 
-Why are flowers colorful? / Why do bees visit flowers?
+## Off on the breeze (pages 28–29)
 
-- [USDA Forest Service - Why do pollinators visit flowers?](https://www.fs.usda.gov/wildflowers/pollinators/documents/simpletruthbrochure.pdf): Flower signals attract visitors; nectar and pollen are food rewards; transferred pollen helps fertilization and seed formation.
+- [Smithsonian Gardens - Spreading Their Seeds](https://gardens.si.edu/exhibitions/traveling/habitat/spreading-their-seeds/) — Wind carries lightweight seeds away from the parent plant. Some, including maples, have wings that spin as they fall.
 
-## Questions 17 and 18 - A remarkable change
+- [Washington State University, Ask Dr. Universe - How do parachutes work?](https://askdruniverse.wsu.edu/2020/05/29/how-do-parachutes-work/) — Fine hairs on a dandelion seed act like a parachute. Air resistance slows the descent and allows more time for wind dispersal.
 
-Why does a caterpillar become a butterfly? / Why are butterfly wings colorful?
+## A pair of new wings (pages 30–31)
 
-- [Smithsonian Gardens - About Butterflies](https://gardens.si.edu/learn/for-educators/cultivating-habitat/butterfly-gardening/about-butterflies/): Caterpillar, pupa/chrysalis and adult are life stages of one animal; the chrysalis is not a silk cocoon.
-- [Smithsonian - Butterflies](https://www.si.edu/spotlight/buginfo/butterfly?page=1): Wings carry tiny scales; coloration has pigment and structural causes and can support camouflage, warning and mate signaling.
+- [Smithsonian Gardens - About Butterflies](https://gardens.si.edu/learn/for-educators/cultivating-habitat/butterfly-gardening/about-butterflies/) — Caterpillar, pupa/chrysalis and adult are life stages of one animal; the chrysalis is not a silk cocoon.
 
-## Questions 19 and 20 - Made for the air
+- [Smithsonian - Butterflies](https://www.si.edu/spotlight/buginfo/butterfly?page=1) — Wings carry tiny scales; coloration has pigment and structural causes and can support camouflage, warning and mate signaling.
 
-Why can birds fly? / Why do feathers keep birds warm?
+## Ready for takeoff (pages 32–33)
 
-- [Smithsonian How Things Fly - How do birds fly?](https://howthingsfly.si.edu/ask-an-explainer/how-do-birds-fly): Wings and moving air generate lift; flapping also provides thrust. Not all birds fly.
-- [Cornell Lab of Ornithology - How Feathers Are Built](https://academy.allaboutbirds.org/features/all-about-feathers/how-feathers-are-built.php): Flight feathers form aerodynamic surfaces; fluffy feathers trap air for insulation.
+- [Smithsonian How Things Fly - How do birds fly?](https://howthingsfly.si.edu/ask-an-explainer/how-do-birds-fly) — Wings and moving air generate lift; flapping also provides thrust. Not all birds fly.
 
-## Questions 21 and 22 - Under the water
+- [Cornell Lab of Ornithology - How Feathers Are Built](https://academy.allaboutbirds.org/features/all-about-feathers/how-feathers-are-built.php) — Flight feathers form aerodynamic surfaces; fluffy feathers trap air for insulation.
 
-Why can fish breathe underwater? / Why do some fish swim in schools?
+## The quiet hunter (pages 34–35)
 
-- [Smithsonian Q?rius - About Bony Fishes: Respiration](https://qrius.si.edu/taxonomy/term/12176?page=1): Gills exchange dissolved oxygen with water; blood carries oxygen through the body.
-- [NOAA repository - Marine schooling and aggregation](https://repository.library.noaa.gov/view/noaa/36095/noaa_36095_DS1.pdf): Schooling can improve detection and protection; wording says some fish and can, not universal protection.
+- [Cornell Lab of Ornithology - The Wonderful World of Owls](https://dl.allaboutbirds.org/hubfs/Bird%20Academy/WonderfulWorldOwlsPoster_July%202024.pdf#page=1) — Velvety surfaces and fringes on wing feathers reduce flight noise. Facial feathers direct sounds to hidden ear openings, helping the owl locate prey.
 
-## Questions 23 and 24 - Shells and trails
+## A school with fins (pages 40–41)
 
-Why do turtles have shells? / Why does a snail leave a shiny trail?
+- [Smithsonian Q?rius - About Bony Fishes: Respiration](https://qrius.si.edu/taxonomy/term/12176?page=1) — Gills exchange dissolved oxygen with water; blood carries oxygen through the body.
 
-- [San Diego Zoo - Turtle and Tortoise](https://animals.sandiegozoo.org/animals/turtle-and-tortoise): A shell is part of the skeleton, attached to backbone and ribs; a turtle cannot leave it.
-- [Natural History Museum - For the love of snails and slugs](https://www.nhm.ac.uk/discover/snails-and-slugs.html): Mucus supports movement and protects the soft body; land snails can leave shiny trails.
+- [NOAA repository - Marine schooling and aggregation](https://repository.library.noaa.gov/view/noaa/36095/noaa_36095_DS1.pdf) — Schooling can improve detection and protection; wording says some fish and can, not universal protection.
 
-## Questions 25 and 26 - A floating rainbow
+## Shells and trails (pages 42–43)
 
-Why are bubbles round? / Why do bubbles show colors?
+- [San Diego Zoo - Turtle and Tortoise](https://animals.sandiegozoo.org/animals/turtle-and-tortoise) — A shell is part of the skeleton, attached to backbone and ribs; a turtle cannot leave it.
 
-- [Exploratorium - Bubble Tray](https://www.exploratorium.edu/snacks/bubble-tray): Surface tension minimizes area for trapped air; thin-film reflections interfere to produce colors.
+- [Natural History Museum - For the love of snails and slugs](https://www.nhm.ac.uk/discover/snails-and-slugs.html) — Mucus supports movement and protects the soft body; land snails can leave shiny trails.
 
-## Questions 27 and 28 - Water keeps changing
+## A rainbow in a bubble (pages 44–45)
 
-Why does ice melt? / Why do puddles disappear?
+- [Exploratorium - Bubble Tray](https://www.exploratorium.edu/snacks/bubble-tray) — Surface tension minimizes area for trapped air; thin-film reflections interfere to produce colors.
 
-- [USGS - The Water Cycle](https://www.usgs.gov/special-topics/water-science-school/science/water-cycle): Precipitation, melting, and transitions between water's solid, liquid, and gas states.
-- [USGS - Evaporation and the Water Cycle](https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle): Liquid water becomes invisible water vapor. A puddle can also drain or infiltrate the ground.
+## A puddle on a plate (pages 46–47)
 
-## Questions 29 and 30 - Listen closely
+- [USGS - The Water Cycle](https://www.usgs.gov/special-topics/water-science-school/science/water-cycle) — Precipitation, melting, and transitions between water's solid, liquid, and gas states.
 
-Why do things make sounds? / Why do we hear echoes?
+- [USGS - Evaporation and the Water Cycle](https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle) — Liquid water becomes invisible water vapor. A puddle can also drain or infiltrate the ground.
 
-- [Musical Instrument Museum - The Connection Between Music and Science](https://mim.org/news/the-connection-between-music-and-science/): Vibrating surfaces produce pressure waves through air; no music is reproduced in this book.
-- [Exploratorium - Echo Tube](https://annex.exploratorium.edu/texnet/exhibits/sound/echo_tube/): Reflected sound with enough delay is heard again as an echo.
+## A tap and a buzz (pages 48–49)
 
-## Questions 31 and 32 - Roll and float
+- [Musical Instrument Museum - The Connection Between Music and Science](https://mim.org/news/the-connection-between-music-and-science/) — Vibrating surfaces produce pressure waves through air; no music is reproduced in this book.
 
-Why do wheels roll so smoothly? / Why can a boat float?
+- [Exploratorium - Echo Tube](https://annex.exploratorium.edu/texnet/exhibits/sound/echo_tube/) — Reflected sound with enough delay is heard again as an echo.
 
-- [SchoolNova mathematics - Circles and wheels](https://schoolnova.org/sites/default/files/classes/6fb5jj90sb/ay2025/math5a/Math5-18_.pdf): Constant radius keeps the center at constant height while a circular wheel rolls along a flat plane. Basic geometry also checked directly.
-- [Questacon - Boats: Science Time](https://www.questacon.edu.au/sites/default/files/Boats%20-%20Science%20Time%20Topic%20Sheet.pdf): Floating depends on displaced water and upward force balancing weight, not simply being made of a light material.
+## A pull you can’t see (pages 50–51)
 
-## Publishing references
+- [American Chemical Society - Metals and Magnetism](https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/metals-magnetism.html) — An ordinary steel paper clip contains iron and is attracted to a magnet. Materials vary in their response to magnets.
 
-- [KDP Paperback Printing Cost](https://kdp.amazon.com/en_US/help/topic/G201834340)
-- [KDP Paperback Royalties](https://kdp.amazon.com/en_US/help/topic/G201834330)
-- [KDP Trim Size, Bleed, and Margins](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6/)
-- [KDP Create a Paperback Cover](https://kdp.amazon.com/en_US/help/topic/G201953020)
-- [KDP Content Guidelines, including AI disclosure](https://kdp.amazon.com/en_US/help/topic/G200672390)
-- [KDP Metadata Guidelines](https://kdp.amazon.com/en_US/help/topic/G201097560)
-- [KDP Color Ink Options](https://kdp.amazon.com/en_US/help/topic/GX56BFPW4BKNPGFW)
+- [South Carolina STEM Education Month - Duke Energy Science Night activity guides](https://www.scstemmonth.org/uploads/1/8/8/7/18873120/4_-_2025_activity_guides_english.pdf#page=16) — Magnetic forces can act across a gap. A typical magnet can lift a steel paper clip and leaves a plain wooden block in place.
 
-## Market reference
+## Roll and float (pages 52–53)
 
-Broad reference for an age-appropriate question-and-answer book. No competitor text, images, branded characters, or distinctive page design used. Current Amazon sale price and sales rank were not verified.
+- [SchoolNova mathematics - Circles and wheels](https://schoolnova.org/sites/default/files/classes/6fb5jj90sb/ay2025/math5a/Math5-18_.pdf) — Constant radius keeps the center at constant height while a circular wheel rolls along a flat plane. Basic geometry also checked directly.
 
-[National Geographic Little Kids First Big Book of Why - publisher listing with Amazon purchase link](https://randomhousekids.com/books/9781426307935/)
+- [Questacon - Boats: Science Time](https://www.questacon.edu.au/sites/default/files/Boats%20-%20Science%20Time%20Topic%20Sheet.pdf) — Floating depends on displaced water and upward force balancing weight, not simply being made of a light material.
 
-## Production checks
-
-The PDF preflight covers page count, dimensions, embedded fonts, CMYK image resources, resolution, no annotations, and text bounds. KDP Print Previewer acceptance and a physical color proof remain separate checks before publishing.
+See sources.json for experiment, safety and publishing references.

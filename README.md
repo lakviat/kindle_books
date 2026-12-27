@@ -2,15 +2,15 @@
 
 A lightweight review application for illustrated KDP projects. Every book opens at its front cover. The reader supports square, 8½ × 11 inch, 8 × 10 inch and 6 × 9 inch proofs.
 
-## Book 004: One Million Whys
+## Book 004 · I Have a Million Whys!
 
 [Read the complete book](https://lakviat.github.io/kindle_books/?book=one-million-whys) · [Pricing, downloads and production notes](https://lakviat.github.io/kindle_books/production/004/review.html)
 
-**One Million Whys: 32 Little Questions for Big Curious Minds**, by Nora Books, is a complete original 40-page illustrated review proof for ages 3-7. It includes 32 questions across 16 topics, 17 original illustrations, parent guidance, noticing activities, and a source note. The title is figurative; the subtitle accurately states the question count.
+**I Have a Million Whys!** by Nora Books is a 64-page illustrated science read-aloud for ages 3–7. It includes 40 questions across 20 topics, three experiments, two picture hunts, a hidden star on each of the 31 spreads and a quiz. The original reader link opens this revised book.
 
-Proposed paperback: 8 × 10 inches, premium color on white paper, bleed, $14.99 US. Current standard Amazon.com economics estimate about $4.79 royalty per sale after printing, before ads, tax and other expenses. The production page explains the assumptions and cost allowance for the user's $300-$400 per 100-copy goal.
+The proposed $16.99 US paperback has an 8 × 10 inch trim with bleed and premium color on white paper. Estimated US royalty is $4.07 per copy after printing and before other expenses. The paperback has not been submitted to Amazon.
 
-Status: **design review pending; not submitted to KDP**. The repository includes separate interior and wraparound-cover PDFs, a 42-page screen review with covers, a front-cover JPEG, an integrity-checked print-files ZIP, 42 page previews, and reproducible production sources under [`production/004`](production/004/README.md). Automated checks cover content completeness, dimensions, fonts, CMYK images, resolution, safe text bounds and download integrity. KDP Previewer acceptance, ISBN/barcode assignment, generated-content disclosure and a physical proof remain publication steps.
+The [production directory](production/004/README.md) includes the searchable manuscript, references and print checks. Open the review page for the facing-page PDF, two individual print PDFs and the print-only ZIP. The site verifies the PDFs before saving them.
 
 ## Open locally
 

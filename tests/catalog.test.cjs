@@ -134,20 +134,24 @@ for(const i of express.pages.keys()){
 console.log("PASS 60 numbered puzzles, 80 pages, 2 covers and proposed paperback details");
 
 const million=BOOKS.find(b=>b.id==='one-million-whys');
-assert.equal(million.interiorCount,40);
+assert.equal(million.title,'I Have a Million Whys!');
+assert.equal(million.subtitle,'40 Amazing Science Questions for Curious Kids');
+assert.equal(million.interiorCount,64);
 assert.equal(million.printProof.sizes[0],'8x10');
 assert.equal(million.ageRange,'3–7 years');
 assert.equal(publicationStatus(million),'not_submitted');
 assert.equal(designStatus(million).label,'Design review pending');
-assert.equal(million.subtitle,'32 Little Questions for Big Curious Minds');
+assert.equal(million.publication.editions[0].price,'$16.99 US proposed');
 const manuscript=JSON.parse(fs.readFileSync(path.join(__dirname,'../production/004/book.json'),'utf8'));
-assert.equal(manuscript.topics.length,16);
-assert.equal(new Set(manuscript.topics.flatMap(t=>[t.question,t.bonus_question])).size,32);
-for(const [i,t] of manuscript.topics.entries()){
-  assert.equal(million.pages[6+i*2].label,t.question);
-  assert.ok(million.pages[7+i*2].searchText.includes(t.answer));
-  assert.ok(million.pages[7+i*2].searchText.includes(t.bonus_answer));
+assert.equal(manuscript.topics.length,20);
+assert.equal(new Set(manuscript.topics.flatMap(t=>[t.q,t.q2])).size,40);
+for(const t of manuscript.topics){
+  assert.equal(million.pages[t.p].label,t.q);
+  assert.equal(million.pages[t.p+1].label,t.q2);
+  for (const text of [t.a,t.a2,t.play]) assert.ok(million.pages[t.p+1].searchText.includes(text),text);
 }
+assert.equal(manuscript.experiments.length,3);
+assert.equal(manuscript.quiz.length,6);
 for(const i of million.pages.keys())assert.ok(fs.statSync(path.join(__dirname,'..',million.printProof.directory,String(i).padStart(3,'0')+'.webp')).size>1000);
 assert.ok(fs.existsSync(path.join(__dirname,'..',million.reviewBrief.href)));
-console.log('PASS Book 004: 32 unique questions, 40 pages, 42 previews, correct review status');
+console.log('PASS Book 004: 40 unique questions, 64 pages, 66 previews, correct review status');

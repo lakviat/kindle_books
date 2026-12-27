@@ -27,7 +27,18 @@
     "sound": {"title":"Musical Instrument Museum - The Connection Between Music and Science","url":"https://mim.org/news/the-connection-between-music-and-science/","check":"Vibrating surfaces produce pressure waves through air; no music is reproduced in this book."},
     "echoes": {"title":"Exploratorium - Echo Tube","url":"https://annex.exploratorium.edu/texnet/exhibits/sound/echo_tube/","check":"Reflected sound with enough delay is heard again as an echo."},
     "wheels": {"title":"SchoolNova mathematics - Circles and wheels","url":"https://schoolnova.org/sites/default/files/classes/6fb5jj90sb/ay2025/math5a/Math5-18_.pdf","check":"Constant radius keeps the center at constant height while a circular wheel rolls along a flat plane. Basic geometry also checked directly."},
-    "buoyancy": {"title":"Questacon - Boats: Science Time","url":"https://www.questacon.edu.au/sites/default/files/Boats%20-%20Science%20Time%20Topic%20Sheet.pdf","check":"Floating depends on displaced water and upward force balancing weight, not simply being made of a light material."}
+    "buoyancy": {"title":"Questacon - Boats: Science Time","url":"https://www.questacon.edu.au/sites/default/files/Boats%20-%20Science%20Time%20Topic%20Sheet.pdf","check":"Floating depends on displaced water and upward force balancing weight, not simply being made of a light material."},
+    "stars": {"title":"NASA Goddard - Afterschool Universe, Session 6","url":"https://imagine.gsfc.nasa.gov/educators/programs/au/docs/sessions/Session_6.pdf#page=5","check":"Stars look like tiny points of light because they are very far away."},
+    "twinkle": {"title":"NASA StarChild - Why do stars twinkle?","url":"https://starchild.gsfc.nasa.gov/docs/StarChild/questions/question26.html","check":"Moving layers of air bend starlight by changing amounts. The amount of light reaching the observer fluctuates."},
+    "seeds": {"title":"Smithsonian Gardens - Spreading Their Seeds","url":"https://gardens.si.edu/exhibitions/traveling/habitat/spreading-their-seeds/","check":"Wind carries lightweight seeds away from the parent plant. Some, including maples, have wings that spin as they fall."},
+    "fluff": {"title":"Washington State University, Ask Dr. Universe - How do parachutes work?","url":"https://askdruniverse.wsu.edu/2020/05/29/how-do-parachutes-work/","check":"Fine hairs on a dandelion seed act like a parachute. Air resistance slows the descent and allows more time for wind dispersal."},
+    "owls": {"title":"Cornell Lab of Ornithology - The Wonderful World of Owls","url":"https://dl.allaboutbirds.org/hubfs/Bird%20Academy/WonderfulWorldOwlsPoster_July%202024.pdf#page=1","check":"Velvety surfaces and fringes on wing feathers reduce flight noise. Facial feathers direct sounds to hidden ear openings, helping the owl locate prey."},
+    "magnets": {"title":"American Chemical Society - Metals and Magnetism","url":"https://www.acs.org/education/whatischemistry/adventures-in-chemistry/experiments/metals-magnetism.html","check":"An ordinary steel paper clip contains iron and is attracted to a magnet. Materials vary in their response to magnets."},
+    "wood": {"title":"South Carolina STEM Education Month - Duke Energy Science Night activity guides","url":"https://www.scstemmonth.org/uploads/1/8/8/7/18873120/4_-_2025_activity_guides_english.pdf#page=16","check":"Magnetic forces can act across a gap. A typical magnet can lift a steel paper clip and leaves a plain wooden block in place."},
+    "shadow_lab": {"title":"University of Kentucky - The Physics of Light","url":"https://www.pa.uky.edu/sciworks/courses/light/optic1.htm","check":"Shadow play, pages 20–21. With the light and wall fixed, an object closer to a small light source casts a larger shadow on the wall."},
+    "paper_lab": {"title":"UCLA Physics & Astronomy - Drop Two Balls","url":"https://demoweb.physics.ucla.edu/node/413","check":"Paper race, pages 36–37. A flat sheet dropped broadside usually encounters more air resistance than a crumpled sheet of equal mass."},
+    "ice_lab": {"title":"USGS Water Science School - Water cycle","url":"https://www.usgs.gov/water-science-school/water-cycle","check":"Ice watch, pages 54–55. Ice is the solid form of water. As it absorbs enough heat to melt, liquid water collects around the shrinking ice."},
+    "magnet_safety": {"title":"U.S. Consumer Product Safety Commission - Magnets","url":"https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets","check":"Swallowing magnets can cause serious injury. The magnet activity is a picture-only counting game that requires no physical magnets or clips."}
   },
   "publishing": [
     {"title":"KDP Paperback Printing Cost","url":"https://kdp.amazon.com/en_US/help/topic/G201834340"},
@@ -37,6 +48,5 @@
     {"title":"KDP Content Guidelines, including AI disclosure","url":"https://kdp.amazon.com/en_US/help/topic/G200672390"},
     {"title":"KDP Metadata Guidelines","url":"https://kdp.amazon.com/en_US/help/topic/G201097560"},
     {"title":"KDP Color Ink Options","url":"https://kdp.amazon.com/en_US/help/topic/GX56BFPW4BKNPGFW"}
-  ],
-  "market_reference": {"title":"National Geographic Little Kids First Big Book of Why - publisher listing with Amazon purchase link","url":"https://randomhousekids.com/books/9781426307935/","use":"Broad reference for an age-appropriate question-and-answer book. No competitor text, images, branded characters, or distinctive page design used. Current Amazon sale price and sales rank were not verified."}
+  ]
 }

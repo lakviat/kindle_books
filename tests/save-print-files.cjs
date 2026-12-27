@@ -32,6 +32,28 @@ const prefix='Midnight_Cookie_Express_';
         assert.ok(actual.equals(await readFile(path.join(root,'downloads/003',file))),file+' differed');
         console.log('PASS',mobile?'mobile tap':'desktop click',file,actual.length,'bytes');
       }
+      // Click the revised title's reader controls and its publisher download page.
+      const report=JSON.parse(await readFile(path.join(root,'production/004/preflight.json'),'utf8'));
+      const expected=Object.fromEntries(report.files.map(f=>[f.name,f.sha256]));
+      async function saveChecked(button,name){
+        const [download]=await Promise.all([page.waitForEvent('download',{timeout:60000}),mobile?button.tap():button.click()]);
+        assert.equal(download.suggestedFilename(),name);
+        const dest=path.join(tmp,name);
+        await download.saveAs(dest);
+        const bytes=await readFile(dest);
+        const digest=require('node:crypto').createHash('sha256').update(bytes).digest('hex');
+        assert.equal(digest,expected[name]);
+        console.log('PASS',mobile?'mobile':'desktop',name,digest);
+      }
+      await page.goto('http://127.0.0.1:8092/?book=one-million-whys',{waitUntil:'domcontentloaded'});
+      await page.locator('#bookStage img[src*="million-r2/000.webp"]').waitFor();
+      if(mobile)await page.locator('#mobilePages').click();
+      await saveChecked(panel.locator('button[aria-label*="Interior PDF"]'),'Million_Whys_Interior.pdf');
+      await page.goto('http://127.0.0.1:8092/production/004/review.html');
+      assert.match(await page.locator('#remaining').innerText(),/407[.]00/);
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+      await saveChecked(page.locator('button[data-get="cover"]'),'Million_Whys_Cover.pdf');
+      await saveChecked(page.locator('button[data-get="review"]').first(),'Million_Whys_Review.pdf');
       assert.deepEqual(errors,[]);
       await page.close();
     }

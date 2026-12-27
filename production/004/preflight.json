@@ -1,58 +1,146 @@
 {
-  "checked": "2026-12-25",
-  "status": "passed",
-  "scope": "Automated print and content checks; visual review performed separately. Not KDP acceptance.",
+  "checked_utc": "2026-12-25T21:35:30+00:00",
+  "scope": "Local PDF checks only. Effective image ppi refers to placed print files, including resampled artwork. Visual review, KDP Print Previewer and a physical proof remain separate steps.",
+  "trim_inches": [
+    8,
+    10
+  ],
+  "bleed_inches": 0.125,
+  "spine_inches": 0.150208,
+  "paper": "Premium color on white",
   "files": [
     {
-      "name": "One_Million_Whys_Interior.pdf",
-      "pages": 40,
-      "page_inches": [
-        8.125,
-        10.25
+      "name": "Million_Whys_Interior.pdf",
+      "pages": 64,
+      "sheet_sizes_inches": [
+        [
+          8.125,
+          10.25
+        ]
       ],
-      "fonts_embedded": [
+      "bytes": 87176637,
+      "sha256": "991a2e2dc50fd41be1dd7002f2d842bd20414c956c8fa6f50454fa038727142b",
+      "fonts": [
         "FredokaBook-SemiBold",
         "NunitoBook-Bold",
         "NunitoBook-Regular"
       ],
-      "image_color_space": "DeviceCMYK",
-      "minimum_effective_image_ppi": 302.17,
-      "checked_text_spans": 503,
-      "sha256": "8a257860889c2d634e1f9e30f1846304587a1b3174c0a4c9e582a8c78c21947d",
-      "bytes": 43956047
+      "image_color_spaces": [
+        "DeviceCMYK"
+      ],
+      "image_placements": 61,
+      "minimum_effective_image_ppi": 300.2,
+      "checked_text_spans": 715,
+      "minimum_font_size_pt": 11.4
     },
     {
-      "name": "One_Million_Whys_Cover.pdf",
+      "name": "Million_Whys_Cover.pdf",
       "pages": 1,
-      "page_inches": [
-        16.343875,
-        10.25
+      "sheet_sizes_inches": [
+        [
+          16.400208,
+          10.25
+        ]
       ],
-      "fonts_embedded": [
+      "bytes": 13978861,
+      "sha256": "16ebec93d01e58a88e8bc13dc31f5b42789657f667eb6a58f9b91278b2206cb3",
+      "fonts": [
         "FredokaBook-SemiBold",
-        "NunitoBook-Bold",
-        "NunitoBook-Regular"
+        "NunitoBook-Bold"
       ],
-      "image_color_space": "DeviceCMYK",
-      "minimum_effective_image_ppi": 302.17,
-      "checked_text_spans": 0,
-      "sha256": "9248ee9e8b2a91c2fc8dc78b3e2e280409a6c826eee890f59ca786dea24078c5",
-      "bytes": 2036431
+      "image_color_spaces": [
+        "DeviceCMYK"
+      ],
+      "image_placements": 4,
+      "minimum_effective_image_ppi": 304.0,
+      "checked_text_spans": 21,
+      "minimum_font_size_pt": 15.0
+    },
+    {
+      "name": "Million_Whys_Review.pdf",
+      "pages": 35,
+      "sheet_sizes_inches": [
+        [
+          8.0,
+          10.0
+        ],
+        [
+          16.0,
+          10.0
+        ]
+      ],
+      "bytes": 21315053,
+      "sha256": "6222ad8044c5af01866760a8f4040b541acaf7aea51d69db9f61437b0bfdb82c"
     }
   ],
+  "errors": [],
   "content_checks": {
-    "unique_questions": 32,
-    "complete_answers": 32,
-    "noticing_activities": 16,
-    "review_pages_including_covers": 42,
-    "preview_images": 42
+    "unique_topics": 20,
+    "unique_questions": 40,
+    "matched_interior_text": {
+      "questions": 40,
+      "answers": 40,
+      "activities": 20
+    },
+    "topic_pages": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52
+    ]
   },
-  "remaining_before_publication": [
-    "Owner review and approval",
-    "KDP Print Previewer with exact premium-color, white-paper, 8 x 10, bleed settings",
-    "ISBN assignment and KDP barcode placement",
-    "AI-generated text and image disclosure",
-    "Physical proof for color, trim and readability",
-    "Recheck current pricing and royalty calculation"
-  ]
+  "play_checks": {
+    "stars": 31,
+    "star_pages": [
+      3,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      23,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      37,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      57,
+      59,
+      61,
+      63
+    ],
+    "quiz_references": 6
+  },
+  "status": "passed"
 }

@@ -1,37 +1,20 @@
-# One Million Whys - Book 004
+# I Have a Million Whys!
 
-Complete review proof of **One Million Whys: 32 Little Questions for Big Curious Minds**, by Nora Books. Ages 3-7, 40 interior pages, 16 illustrated topics. Not submitted to KDP.
+**40 Amazing Science Questions for Curious Kids** by Nora Books · Ages 3–7
 
-- [Read in the library](https://lakviat.github.io/kindle_books/?book=one-million-whys)
-- [Review, pricing and production settings](https://lakviat.github.io/kindle_books/production/004/review.html)
-- [Screen review PDF](../../downloads/004/One_Million_Whys_Review.pdf)
-- [Paperback print-files ZIP](../../downloads/004/One_Million_Whys_Print_Files.zip)
+[Open Book 004](https://lakviat.github.io/kindle_books/?book=one-million-whys) · [View pricing and download files](https://lakviat.github.io/kindle_books/production/004/review.html#downloads)
 
-The screen review contains the front cover, 40 interior pages and back cover. The separate interior and cover PDFs are the files intended for eventual KDP paperback upload. No EPUB is included in this paperback package.
-
-## Production sources
-
-- `book.json` and `manuscript.md`: original questions, answers, noticing activities, and source keys.
-- `art/`: 17 original PNG illustrations generated with the built-in image_gen tool; source files are preserved without image retouching. The build converts color space for print and places each at no more than 4.15 inches, retaining at least 302 effective pixels per inch.
-- `art-generation.json`: generation mode, saved prompts/briefs, and relative asset paths.
-- `fonts/`: Nunito and Fredoka, with both SIL Open Font License files. Static font instances have unique internal family/weight names so regular and bold remain separate in the PDF. Original variable fonts are retained.
-- `sources.json` and `fact-check.md`: educational references and the checks they support.
-- `layout-audit.json` and `preflight.json`: layout geometry and final PDF checks.
+The revised reader provides 64 pages and both covers. The reading PDF has 35 screens with paired pages. The paperback PDFs are 64 single pages with bleed and one full cover for premium color on white paper. The print archive contains just these two upload files. The reader assembles each file from 2 MB parts and verifies the original digest.
 
 ## Rebuild
 
-Use a Python environment with `reportlab`, `pypdf`, `pymupdf`, and `pillow` installed. From the repository root:
+Keep the editable working folder and KDP handoff private. Export the revised edition with its local Source project first. From the repository root, set REVISED to the directory containing the three exported PDFs and the Source folder. Use Python with PyMuPDF and pypdf, plus Node with sharp available. Run
 
-```sh
-python tools/build-million-whys.py
-python tools/preflight-million-whys.py
-python tools/pack-downloads.py one-million-whys 004 downloads/004/One_Million_Whys_Interior.pdf downloads/004/One_Million_Whys_Cover.pdf --direct
-node tests/catalog.test.cjs
-node tests/downloads.test.cjs
-node tests/direct-links.test.cjs
-python tests/direct-downloads.py
-```
+    python3 tools/build-million-whys.py "$REVISED"
+    python3 tools/preflight-million-whys.py "$REVISED"
+    node tests/catalog.test.cjs
+    node tests/downloads.test.cjs
+    node tests/direct-links.test.cjs
+    python3 tests/direct-downloads.py
 
-The build writes the interior, wraparound cover, trimmed review copy, front-cover JPEG, 42 WebP previews, searchable `million.js`, and a layout audit. Temporary contact sheets and the unboxed interior stay in ignored `output/`. Inspect the newly rendered pages after any design or text change; automated checks do not replace visual review.
-
-For a changed page count, ink or paper type, calculate the cover spine again. This cover is specifically for 40 pages, premium color on white paper, 8 x 10 inches. Review the current KDP specifications, disclose generated text and images, complete the Print Previewer and inspect a physical proof before publishing.
+The reader uses an RGB screen proof for the page images. The production files use resampled CMYK artwork. Check the Amazon Print Previewer and a physical proof before publishing. Disclose AI-generated text and artwork in the KDP submission. The editable illustrations and original generation records from the first proof are retained for the reused artwork.
