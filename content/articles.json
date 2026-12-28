@@ -1,0 +1,122 @@
+[
+  {
+    "book": "animals",
+    "slug": "animal-guessing-game",
+    "tag": "Read aloud",
+    "title": "Can you tell a rabbit by its thump?",
+    "description": "Play a preschool guessing game with three animal pictures, two tapping fingers, and one very quiet snail.",
+    "sections": [
+      {
+        "heading": "Give the rabbit a voice",
+        "paragraphs": [
+          "Open My First 100 Animals to the rabbit on page 3. Say the animal’s name, then tap two fingers on the book like a pair of rabbit feet. Leave a little silence. If your child taps back, let the rabbit answer.",
+          "Now try a whisper of a thump. Can your child make an even quieter one?"
+        ]
+      },
+      {
+        "heading": "Bring in two more players",
+        "paragraphs": [
+          "Look at the goldfish on page 6 and sweep one hand from side to side like its tail. Turn to the last page and let a single finger glide across the picture like the garden snail.",
+          "Close the book. Pick one of your three moves and ask, “Who am I?” A child can call out the name, point to the picture, or copy you."
+        ]
+      },
+      {
+        "heading": "Hand over the book",
+        "paragraphs": [
+          "Your child gets to pick a secret animal this time. Close your eyes while they find a page. If they give you a sound that could belong to several creatures, ask for a second clue. “Does yours have a tail?”",
+          "Leave a bookmark on the animal that fooled you. Tomorrow it gets to go first."
+        ]
+      }
+    ]
+  },
+  {
+    "book": "whys",
+    "slug": "why-the-moon-follows-your-car",
+    "tag": "Space",
+    "title": "Why does the Moon follow our car?",
+    "description": "A thumb, a faraway tree, and a little sideways shuffle can help kids picture the answer to the first question in 1,000 Whys for Curious Kids.",
+    "sections": [
+      {
+        "heading": "Think back to a night drive",
+        "paragraphs": [
+          "Picture the view through the side window. A fence streaks past, the houses go by a little more slowly, and the Moon seems to keep pace with you. Ask your child which of those three things they could reach first if the car stopped.",
+          "Read question 1 together, keeping the answer covered for one more minute."
+        ]
+      },
+      {
+        "heading": "Turn a thumb into a fence post",
+        "paragraphs": [
+          "Stand by a window and pick a distant tree or rooftop. Hold up a thumb at arm’s length. Close one eye and line the thumb up with the tree. Keep your hand still and move your head a few inches to the side.",
+          "Where’s the thumb now? Try again with it closer to your face. Which time did it seem to travel farther across the view?"
+        ]
+      },
+      {
+        "heading": "Go back to the Moon",
+        "paragraphs": [
+          "Uncover the answer. The Moon is so far away that even a whole car trip barely changes the direction you look to see it. The fence is a lot like your thumb.",
+          "Let your child pick the next stop. Question 12 tackles a daytime Moon, and question 16 asks what would happen if you jumped there."
+        ]
+      }
+    ]
+  },
+  {
+    "book": "express",
+    "slug": "dining-car-detectives",
+    "tag": "Puzzle time",
+    "title": "A dinner mystery for two detectives",
+    "description": "Turn three scraps of paper into a tabletop version of a dining car puzzle from The Midnight Cookie Express.",
+    "sections": [
+      {
+        "heading": "Set the scene",
+        "paragraphs": [
+          "Junie Fox has just found three crumbs where the tin of moon cookies should be. Before you follow the trail out of the dining car, there’s a smaller mystery to solve. Who was the last guest to arrive?",
+          "Find puzzle 2, “The late guest.” Give three scraps of paper the names Mole, Hare, and Owl. A quick sketch of each guest works, too."
+        ]
+      },
+      {
+        "heading": "Make a line at the door",
+        "paragraphs": [
+          "Pick one end of the table for the dining car door. The guest who arrived first goes closest to it. One detective reads the first clue aloud while the other moves the guests into position.",
+          "If the clue only tells you about two guests, leave the third to one side. How many places could that guest still go? Swap jobs for the next clue."
+        ]
+      },
+      {
+        "heading": "Put a guess on trial",
+        "paragraphs": [
+          "Once you agree on an order, switch two guests on purpose. Which clue gives away the mistake? See if your child can point to the exact words that catch you out.",
+          "For a second round, invent a new arrival order in secret. Write two clues for your partner and see if there’s only one way to line everyone up."
+        ]
+      }
+    ]
+  },
+  {
+    "book": "million",
+    "slug": "ice-cube-experiment",
+    "tag": "Kitchen science",
+    "title": "Where did the ice cube go?",
+    "description": "Try Pip’s ice experiment with a plate, a favorite song, and three quick sketches of a disappearing ice cube.",
+    "sections": [
+      {
+        "heading": "Draw what’s there",
+        "paragraphs": [
+          "Open I Have a Million Whys! to “Ice watch” on pages 54 and 55. A grown-up can put an ice cube on a plate on a steady table. Look closely at one corner. Is it pointy, rounded, or already wet?",
+          "On a piece of paper, draw three big circles for three pictures of the same plate. Let your child draw the ice inside the first one."
+        ]
+      },
+      {
+        "heading": "Use a song as a timer",
+        "paragraphs": [
+          "Pick a song you both know. Before singing, ask, “When we finish, what do you think will be bigger?”",
+          "Look again after the last note. In the second circle, draw what you can see. If almost nothing has changed, that’s worth drawing, too. Come back for the last picture once the ice has melted."
+        ]
+      },
+      {
+        "heading": "Read the pictures backward",
+        "paragraphs": [
+          "Start with the puddle and trace the story back to the cube. Invite your child to point to the water in all three drawings, even the first.",
+          "Warmth from the air and plate turns the solid ice into liquid water. Try telling the story one more time from the ice cube’s point of view. “I used to have corners…”"
+        ]
+      }
+    ]
+  }
+]

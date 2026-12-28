@@ -1,0 +1,30 @@
+{
+  "animals": [
+    "Cat. An orange tabby kitten sits among white daisies. “Meow, meow!”",
+    "Dog. A golden puppy sits in a sunny meadow. “Woof, woof!”",
+    "Rabbit. A brown rabbit perks up its long ears in a patch of clover. “Feet go thump, thump!”",
+    "Hamster. A fluffy golden hamster holds a snack in its tiny paws. “Squeak, squeak!”",
+    "Guinea pig. A brown and white guinea pig peeks out of the grass beside daisies. “Wheek, wheek!”"
+  ],
+  "whys": [
+    "Space & Stars, questions 1–4. A child looks through a telescope. Why does the Moon follow our car? Where do stars go in the daytime? Why do stars twinkle? Can a telescope look back in time?",
+    "Our Star, questions 5–10. Why does the Sun look huge next to other stars? It’s our closest star. Light from its surface takes about eight minutes to reach us.",
+    "Meet the Moon, questions 11–16. Why does the Moon change shape? As it circles Earth, we see different amounts of its sunlit half.",
+    "Shadow Show, questions 17–22. How can a little Moon hide the huge Sun? The Sun is about 400 times wider than the Moon but also about 400 times farther away.",
+    "Rocky Neighbors, questions 23–28. Which planet has the shortest year? Mercury travels around the Sun in just 88 Earth days."
+  ],
+  "express": [
+    "Three crumbs. Junie Fox lifts the glass lid. The blue tin of moon cookies meant for the night crew has vanished. Pip the mouse looks on. Under the plate lies a ticket with eight tiny riddles.",
+    "Puzzle 1, Tea for two. Pip needs a spoon for the crumbs. Trace a path through the teacup maze from the green arrow to the red arrow. Stay between the walls.",
+    "Puzzle 2, The late guest. Who arrived last for dinner? Mole arrived before Hare. Owl came in after Mole. Hare saved a seat for Owl, who was still outside.",
+    "Puzzle 3, Midnight menu. Find six words in the letter grid. Look to the right and straight down for COOKIE, SUGAR, OVEN, MILK, CRUMB and TRAY.",
+    "Puzzle 4, Fair shares. Two rows of six crescent cookies sit above three empty plates. When the tin turns up, Pip will share all 12 cookies equally among three plates. How many will go on each plate?"
+  ],
+  "million": [
+    "Pip the fox holds a magnifying glass. “Hi, I’m Pip! I have a million whys. Let’s start with forty. See that little star with a smile? I hid one in every pair of pages. Show me when you find it!”",
+    "Question 1. Why is the sky blue? Pip looks up from a flower-covered hill as birds swoop above the setting sun.",
+    "Air scatters blue light more than red, so blue reaches our eyes from all over the sky. Pip asks you to spot two birds. Question 2. Why can a sunset look orange? Sunlight travels through more air at sunset, scattering much of the blue away.",
+    "Question 3. Why do clouds stay up? Rain falls from a fluffy cloud over a garden pond, a sunflower and a folded pink umbrella.",
+    "Rising air helps hold up tiny drops and ice in a cloud. Pip invites you to tap your knees like raindrops. Question 4. Why does rain fall? Drops join and grow until the air can no longer hold them up. “Pitter, patter, plop!”"
+  ]
+}

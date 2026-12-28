@@ -2,88 +2,241 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f7f5ef">
-<title>Kindle Books Studio — Book Review</title>
-<link rel="stylesheet" href="styles.css?v=million2">
-<script src="books.js?v=exp1" defer></script>
-<script src="whys.js?v=review1225" defer></script>
-<script src="express.js?v=e030cf5828ce" defer></script>
-<script src="million.js?v=million2" defer></script>
-<script src="publishing.js?v=exp1" defer></script>
-<link rel="stylesheet" href="downloads.css?v=direct1">
-<script src="files.js?v=million2" defer></script>
-<script src="downloads.js?v=direct1" defer></script>
-<script src="app.js?v=million2" defer></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nora Books | Illustrated Children’s Books for Ages 3–11</title>
+<meta name="description" content="Read free samples of Nora Books picture books, science books, and detective puzzles for kids ages 3–11. Explore family activities and shop on Amazon.">
+<meta name="theme-color" content="#fffcf5">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="keywords" content="Nora Books, children’s books, illustrated books for kids, animal picture books, kids science books, puzzle books, read aloud, Kindle">
+<link rel="canonical" href="https://lakviat.github.io/kindle_books/">
+<meta property="og:title" content="Nora Books | Illustrated Children’s Books for Ages 3–11">
+<meta property="og:description" content="Read free samples of Nora Books picture books, science books, and detective puzzles for kids ages 3–11. Explore family activities and shop on Amazon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lakviat.github.io/kindle_books/">
+<meta property="og:image" content="https://lakviat.github.io/kindle_books/assets/storytime.webp">
+<meta property="og:site_name" content="Nora Books">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nora Books | Illustrated Children’s Books for Ages 3–11">
+<meta name="twitter:description" content="Read free samples of Nora Books picture books, science books, and detective puzzles for kids ages 3–11. Explore family activities and shop on Amazon.">
+<meta name="twitter:image" content="https://lakviat.github.io/kindle_books/assets/storytime.webp">
+<link rel="alternate" type="application/rss+xml" title="The Reading Corner" href="./blog/feed.xml">
+<link rel="icon" href="./assets/nora.svg" type="image/svg+xml">
+<link rel="preload" as="font" href="./assets/fonts/fredoka.ttf" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="./styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Nora Books","publisher":{"@type":"Organization","@id":"https://lakviat.github.io/kindle_books/#nora","name":"Nora Books","url":"https://lakviat.github.io/kindle_books/","logo":"https://lakviat.github.io/kindle_books/assets/nora.svg"},"inLanguage":"en","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://lakviat.github.io/kindle_books/books/my-first-100-animals/","name":"My First 100 Animals"},{"@type":"ListItem","position":2,"url":"https://lakviat.github.io/kindle_books/books/i-have-a-million-whys/","name":"I Have a Million Whys!"},{"@type":"ListItem","position":3,"url":"https://lakviat.github.io/kindle_books/books/the-midnight-cookie-express/","name":"The Midnight Cookie Express"},{"@type":"ListItem","position":4,"url":"https://lakviat.github.io/kindle_books/books/1000-whys-for-curious-kids/","name":"1,000 Whys for Curious Kids"}]},"url":"https://lakviat.github.io/kindle_books/"}</script>
+<script src="./app.js" defer></script>
 </head>
-<body>
-<header class="header">
-  <div class="brand"><span class="brand-mark" aria-hidden="true">K<span>.</span></span><div><strong>Kindle Books Studio</strong><small>Book review workspace</small></div></div>
-  <div class="header-actions"><span class="draft-pill" id="headerBookStatus"><i></i> Concept proof</span><button class="secondary" id="exportBtn" title="Export review decisions and notes">Export reviews <span aria-hidden="true">↓</span></button><button class="secondary compact" id="importBtn" title="Import previously exported reviews">Import</button><input id="importFile" type="file" accept=".json,application/json" hidden></div>
-</header>
-<main class="workspace">
-  <aside class="sidebar" id="sidebar" aria-label="Book library and pages">
-    <div class="sidebar-tabs" role="tablist" aria-label="Workspace navigation"><button id="libraryTab" role="tab" aria-selected="true" aria-controls="libraryPanel" class="active">Library</button><button id="pagesTab" role="tab" aria-selected="false" aria-controls="pagesPanel">Pages</button></div>
-    <section id="libraryPanel" class="sidebar-panel catalog-panel" role="tabpanel" aria-labelledby="libraryTab">
-      <div class="catalog-head"><div class="row"><h2>Publishing library</h2><span id="libraryCount" class="mono"></span></div><div class="catalog-metrics" aria-label="Publishing summary"><button type="button" data-catalog-filter="all" aria-pressed="true"><strong id="countTracked">0</strong><small>Books</small></button><button type="button" data-catalog-filter="submitted"><strong id="countSubmitted">0</strong><small>Submitted</small></button><button type="button" data-catalog-filter="published"><strong id="countPublished">0</strong><small>Live</small></button></div></div>
-      <div class="catalog-controls"><label class="search-box"><span aria-hidden="true">⌕</span><input id="bookSearch" placeholder="Find a book or author…" aria-label="Search books by title, author or status"></label><label class="sr" for="bookStatusFilter">Filter by publishing status</label><select id="bookStatusFilter"><option value="all">All publishing statuses</option><option value="history">All past and current submissions</option><option value="design:approved">Design approved</option><option value="design:pending">Design review pending</option><option value="production:preparing_print_files">Preparing print files</option><option value="production:proof_review">New proofs for review</option><option value="production:print_files_ready">Print files ready</option><option value="not_submitted">Not submitted</option><option value="draft">KDP draft</option><option value="ready">Ready to submit</option><option value="submitted">Submitted / in review</option><option value="in_review">In KDP review</option><option value="changes_requested">Changes requested</option><option value="published">Published / live</option><option value="archived">Archived</option></select></div>
-      <nav id="catalogList" class="catalog-list" aria-label="Books"></nav>
-      <div id="bookDownloads"></div>
-      <section id="publishingDetails" class="publishing-details" aria-label="Selected book publishing status"></section>
-      <p class="catalog-source">Submission status is tracked manually. Page notes stay in this browser.</p>
-    </section>
-    <section id="pagesPanel" class="sidebar-panel" role="tabpanel" aria-labelledby="pagesTab" hidden>
-      <div class="library"><div class="eyebrow">SELECTED BOOK</div><strong id="selectedBookTitle"></strong><div class="book-meta" id="bookMeta"></div></div>
-      <div class="side-progress"><div class="row"><strong>Page-specific decisions</strong><span id="progressCount" class="mono">0 / 102</span></div><div class="progress-track"><div id="progressFill"></div></div><div class="progress-labels"><span id="approvedCount">0 approved</span><span id="revisionCount">0 changes</span></div><p id="pageApprovalSummary" class="page-approval-summary"></p></div>
-      <div class="side-controls"><div class="row"><strong>Pages</strong><button id="coverBtn" class="text-btn">Go to cover</button></div><label class="sr" for="filter">Filter pages</label><select id="filter"><option value="all">All pages</option><option value="pending">No separate page decision</option><option value="approved">Approved</option><option value="revision">Needs changes</option></select><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" placeholder="Find a page or animal…" aria-label="Find a page or animal"></label></div>
-      <nav class="page-nav" id="thumbnails" aria-label="Pages"></nav>
-    </section>
-  </aside>
-  <section class="reader">
-    <div class="reader-toolbar"><div><button id="mobilePages" class="secondary pages-toggle" aria-controls="sidebar" aria-expanded="false">Library &amp; pages</button><div id="chapter" class="eyebrow">FRONT COVER</div><h1 id="currentTitle">My First 100 Animals</h1></div><div class="reader-options"><button class="secondary reader-focus" id="focusBtn" aria-pressed="false" title="Hide the review workspace for an immersive book preview">Reader view</button><div class="view-toggle" aria-label="View mode"><button id="singleBtn" aria-pressed="true" class="active">Single</button><button id="spreadBtn" aria-pressed="false">Spread</button></div></div></div>
-    <div class="proof-selector" id="proofSelector" role="group" aria-label="Compare layouts" hidden>
-      <span>Compare layouts</span>
-      <div class="proof-options">
-        <button data-proof="8.5" aria-pressed="true" type="button">8½″ approved</button>
-        <button data-proof="6" aria-pressed="false" type="button">6″ comparison</button>
-        <button data-proof="original" aria-pressed="false" type="button">Original</button>
-      </div>
-    </div>
-    <div class="reader-canvas" id="readerCanvas">
-      <button class="arrow prev" id="prev" aria-label="Previous page">‹</button>
-      <div id="bookStage" class="book-stage" aria-label="Book preview"></div>
-      <button class="arrow next" id="next" aria-label="Next page">›</button>
-    </div>
-    <div class="reader-footer"><div class="position-row">
-      <div id="pagePosition" class="page-position" aria-live="polite">Front cover</div>
-      <button type="button" class="enlarge" id="enlarge" aria-haspopup="dialog" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 5 5M7 10h6m-3-3v6"/></svg>Zoom page</button>
-    </div><div class="scrubber-row"><button id="first" class="icon-button" aria-label="Go to front cover">|‹</button><input id="scrubber" type="range" min="0" max="101" value="0" aria-label="Jump to page"><button id="last" class="icon-button" aria-label="Go to back cover">›|</button></div><div class="nav-buttons"><button class="secondary" id="prevBottom">← Previous</button><button class="primary" id="nextBottom">Next page →</button></div><div class="hint">Click the page, use the arrows, or swipe to turn. Every session starts at the cover.</div></div>
-  </section>
-  <aside class="review" aria-label="Page review">
-    <div class="review-heading"><div class="eyebrow">REVIEW</div><h2 id="reviewTitle">Front cover</h2><div id="reviewStatus" class="status pending"><i></i> No separate page decision</div><p id="reviewBookApproval" class="page-approval-summary"></p></div>
-    <div class="review-body"><div id="artStatus" class="art-info">Illustration preview · not print-ready</div><div class="decision-buttons"><button class="approve" id="approveBtn"><span aria-hidden="true">✓</span> Approve page</button><button class="revise" id="reviseBtn"><span aria-hidden="true">✎</span> Request changes</button><button id="resetBtn" class="text-btn reset">Reset decision</button></div>
-      <label class="notes-label" for="notes">Revision notes</label><textarea id="notes" rows="6" placeholder="What should we change on this page?"></textarea><span class="save-state" id="saveState">Saved in this browser</span>
-      <button id="approveNext" class="primary review-next">Approve &amp; next <span aria-hidden="true">→</span></button>
-    </div>
-    <div class="review-bottom"><strong>Review checklist</strong><ul><li>Spelling and age-appropriate wording</li><li id="accuracyCheck">Animal features and accuracy</li><li>Colors, readability and composition</li><li>Check margins and page numbers</li></ul><small>Decisions are saved locally. Export to transfer them across devices.</small></div>
-  </aside>
-</main>
-<div id="shade" class="shade" hidden></div><div id="toast" class="toast" role="status" hidden></div>
-<dialog id="pageZoom" aria-labelledby="zoomTitle">
-  <div class="zoom-heading">
-    <h2 id="zoomTitle" aria-live="polite"></h2>
-    <button class="secondary" type="button" id="zoomClose" autofocus>Close <span aria-hidden="true">×</span></button>
-  </div>
-  <div id="zoomWindow" tabindex="0" role="region" aria-label="Enlarged proof. Scroll or drag to read."></div>
-  <div class="zoom-controls">
-    <button type="button" class="secondary" id="zoomPrev" aria-label="Previous page">←<span> Previous</span></button>
-    <div class="zoom-options" role="group" aria-label="Page size">
-      <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
-      <button type="button" id="zoomFit" title="Fit to screen width">Fit width</button>
-      <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
-    </div>
-    <button type="button" class="secondary" id="zoomNext" aria-label="Next page"><span>Next </span>→</button>
-  </div>
-</dialog>
-</body>
-</html>
+<body data-view="home">
+<a class="skip" href="#main">Skip to content</a><header><div class="container top">
+ <a class="brand" href="./" aria-label="Nora Books home"><img width="63" height="55" src="./assets/nora.svg" alt="">Nora Books</a>
+ <nav aria-label="Main" id="nav"><a href="./" aria-current="page">Home</a><a href="./#books">Our Books</a><a href="./blog/">Blog</a><a href="./about/">About Us</a></nav>
+ <div class="tools">
+  <button type="button" class="round search" data-open="search" aria-label="Search books and articles"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.6"/><path d="m16.5 16.5 5 5"/></svg></button>
+  <button type="button" class="btn shop" data-open="shop">Shop on Amazon <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6 6h12v12"/></svg></button>
+  <button type="button" aria-label="Open navigation" class="round menu" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+ </div>
+</div></header>
+<main id="main"><section class="hero">
+ <img class="landscape" fetchpriority="high" width="2172" height="724" src="./assets/storytime.webp" alt="A fox, a little rabbit, and a yellow bird sharing a book beneath a tree.">
+ <div class="container"><div class="intro">
+ <h1><span>Little readers.<svg aria-hidden="true" viewBox="0 0 40 44" class="rays"><path d="M9 3Q13 0 16 6L26 21Q29 27 23 24L8 9Q5 5 9 3ZM2 24Q3 20 9 22L23 29Q26 33 20 33L4 29Q0 28 2 24ZM11 41Q8 37 13 36L24 35Q28 36 25 39L15 43Q12 44 11 41Z"/></svg></span><br><em>Big adventures.<svg viewBox="0 0 350 20" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffbb29" d="M3 14C50 3 211 -5 338 9Q358 13 336 15Q160 6 33 18L12 18L20 16L5 17Q-1 17 3 14Z"/></svg></em></h1>
+ <p>Picture books, science, and puzzles for curious kids ages 3–11. Made for reading together.</p>
+ <a href="#books" class="btn primary"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 2.7 1.8 4v15Q7 17.5 12 21Q17 17.5 22.2 19V4Q16 2.7 12 6ZM12 6v15"/></svg> Explore our books</a>
+ </div></div>
+ <svg class="wave" viewBox="0 0 1440 30" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,8 C180,39 318,-3 539,11 S842,29 1030,12 S1300,5 1440,14 V30 H0Z"/></svg>
+ </section>
+ <section class="container catalog" id="books">
+ <h2 class="section-title"><svg aria-hidden="true" viewBox="0 0 40 44" class="rays"><path d="M9 3Q13 0 16 6L26 21Q29 27 23 24L8 9Q5 5 9 3ZM2 24Q3 20 9 22L23 29Q26 33 20 33L4 29Q0 28 2 24ZM11 41Q8 37 13 36L24 35Q28 36 25 39L15 43Q12 44 11 41Z"/></svg>Our Books<svg aria-hidden="true" viewBox="0 0 40 44" class="rays"><path d="M9 3Q13 0 16 6L26 21Q29 27 23 24L8 9Q5 5 9 3ZM2 24Q3 20 9 22L23 29Q26 33 20 33L4 29Q0 28 2 24ZM11 41Q8 37 13 36L24 35Q28 36 25 39L15 43Q12 44 11 41Z"/></svg></h2>
+ <div class="shelf"><article class="book-card animals">
+ <a class="book-link" href="./books/my-first-100-animals/">
+ <div class="display"><span class="badge">Ages 3–5</span><span class="binding"><img src="./assets/books/animals/kindle.jpg" alt="My First 100 Animals cover" decoding="async"></span></div>
+ <h3>My First 100 Animals</h3></a>
+ <p>Meet 100 animals, one big picture and one playful sound at a time.</p>
+ <div class="card-actions"><button class="preview" data-preview="animals" aria-label="Read a free sample of My First 100 Animals"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 2.7 1.8 4v15Q7 17.5 12 21Q17 17.5 22.2 19V4Q16 2.7 12 6ZM12 6v15"/></svg> Read a sample</button><a class="round" aria-label="View My First 100 Animals" href="./books/my-first-100-animals/"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+ </article><article class="book-card million">
+ <a class="book-link" href="./books/i-have-a-million-whys/">
+ <div class="display"><span class="badge">Ages 3–7</span><span class="binding"><img src="./assets/books/million/cover.jpg" alt="I Have a Million Whys! cover" decoding="async"></span></div>
+ <h3>I Have a Million Whys!</h3></a>
+ <p>Ask 40 big science questions and hunt for hidden stars with Pip the fox.</p>
+ <div class="card-actions"><button class="preview" data-preview="million" aria-label="Read a free sample of I Have a Million Whys!"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 2.7 1.8 4v15Q7 17.5 12 21Q17 17.5 22.2 19V4Q16 2.7 12 6ZM12 6v15"/></svg> Read a sample</button><a class="round" aria-label="View I Have a Million Whys!" href="./books/i-have-a-million-whys/"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+ </article><article class="book-card express">
+ <a class="book-link" href="./books/the-midnight-cookie-express/">
+ <div class="display"><span class="badge">Ages 7–10</span><span class="binding"><img src="./assets/books/express/cover.jpg" alt="The Midnight Cookie Express cover" decoding="async"></span></div>
+ <h3>The Midnight Cookie Express</h3></a>
+ <p>Board a midnight train and solve 60 puzzles in a missing-cookie mystery.</p>
+ <div class="card-actions"><button class="preview" data-preview="express" aria-label="Read a free sample of The Midnight Cookie Express"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 2.7 1.8 4v15Q7 17.5 12 21Q17 17.5 22.2 19V4Q16 2.7 12 6ZM12 6v15"/></svg> Read a sample</button><a class="round" aria-label="View The Midnight Cookie Express" href="./books/the-midnight-cookie-express/"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+ </article><article class="book-card whys">
+ <a class="book-link" href="./books/1000-whys-for-curious-kids/">
+ <div class="display"><span class="badge">Ages 7–11</span><span class="binding"><img src="./assets/books/whys/cover.jpg" alt="1,000 Whys for Curious Kids cover" decoding="async"></span></div>
+ <h3>1,000 Whys for Curious Kids</h3></a>
+ <p>Explore space, animals, and everyday mysteries with 1,000 quick answers.</p>
+ <div class="card-actions"><button class="preview" data-preview="whys" aria-label="Read a free sample of 1,000 Whys for Curious Kids"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 2.7 1.8 4v15Q7 17.5 12 21Q17 17.5 22.2 19V4Q16 2.7 12 6ZM12 6v15"/></svg> Read a sample</button><a class="round" aria-label="View 1,000 Whys for Curious Kids" href="./books/1000-whys-for-curious-kids/"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+ </article></div></section>
+ <section class="features"><div class="container"><div class="row"><h2>The Reading Corner</h2><a class="inline" href="./blog/">Visit the blog <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div><div class="posts"><article class="post"><a href="./blog/animal-guessing-game/">
+ <img src="./assets/blog/animals.jpg" alt="A brown rabbit sitting among clover and daisies." loading="lazy"><span class="kicker">Read aloud</span><h3>Can you tell a rabbit by its thump?</h3><p>Play a preschool guessing game with three animal pictures, two tapping fingers, and one very quiet snail.</p><span class="inline">Read article <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span></a></article><article class="post"><a href="./blog/why-the-moon-follows-your-car/">
+ <img src="./assets/blog/whys.jpg" alt="A child aims a telescope at a starry sky dotted with planets." loading="lazy"><span class="kicker">Space</span><h3>Why does the Moon follow our car?</h3><p>A thumb, a faraway tree, and a little sideways shuffle can help kids picture the answer to the first question in 1,000 Whys for Curious Kids.</p><span class="inline">Read article <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span></a></article><article class="post"><a href="./blog/dining-car-detectives/">
+ <img src="./assets/blog/express.jpg" alt="Junie Fox with her magnifying glass beside Pip and the midnight train." loading="lazy"><span class="kicker">Puzzle time</span><h3>A dinner mystery for two detectives</h3><p>Turn three scraps of paper into a tabletop version of a dining car puzzle from The Midnight Cookie Express.</p><span class="inline">Read article <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span></a></article></div></div></section>
+ <section class="container welcome"><img src="./assets/nora.svg" width="132" height="114" loading="lazy" alt=""><div><h2>Hello from Nora Books</h2><p>We make books for the kid who wants one more question, one more puzzle, or one more page before bed.</p></div><a class="btn secondary" href="./about/">About us <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></section></main>
+<footer><div class="container"><div class="foot-top"><a class="brand" href="./" aria-label="Nora Books home"><img width="63" height="55" src="./assets/nora.svg" alt="">Nora Books</a><nav aria-label="Footer"><a href="./">Home</a><a href="./#books">Our Books</a><a href="./blog/">Blog</a><a href="./about/">About Us</a></nav><a class="inline" href="https://www.amazon.com/hz/contact-us" target="_blank" rel="noopener">Amazon order help <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6 6h12v12"/></svg></a></div>
+ <div class="foot-base"><span>© 2026 Nora Books</span><span>Amazon handles purchases, delivery, and returns.</span><a href="./blog/feed.xml">Blog RSS</a></div></div></footer>
+<dialog id="shop" aria-labelledby="shop-title"><div class="dialog-head"><h2 id="shop-title">Shop on Amazon</h2><button class="round close" aria-label="Close" data-close><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+ <div class="inner"><p>Choose a format to see the current price on Amazon.</p>
+ <div class="shop-row"><img loading="lazy" alt="" src="./assets/books/animals/kindle.jpg"><div><h3>My First 100 Animals</h3><div class="formats"><a class="format" target="_blank" rel="noopener" aria-label="My First 100 Animals — Paperback on Amazon" href="https://www.amazon.com/dp/B0HXYHCSCR">Paperback <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6 6h12v12"/></svg></a><a class="format" target="_blank" rel="noopener" aria-label="My First 100 Animals — Kindle on Amazon" href="https://www.amazon.com/dp/B0HY1J8Q22">Kindle <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6 6h12v12"/></svg></a></div></div></div><div class="shop-row"><img loading="lazy" alt="" src="./assets/books/million/cover.jpg"><div><h3>I Have a Million Whys!</h3><div class="formats"><a class="format" target="_blank" rel="noopener" aria-label="I Have a Million Whys! — Paperback on Amazon" href="https://www.amazon.com/dp/B0HY133HH3">Paperback <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6 6h12v12"/></svg></a></div></div></div><div class="shop-row"><img loading="lazy" alt="" src="./assets/books/express/cover.jpg"><div><h3>The Midnight Cookie Express</h3><div class="formats"><a class="format" target="_blank" rel="noopener" aria-label="The Midnight Cookie Express — Paperback on Amazon" href="https://www.amazon.com/dp/B0HXZH1ZMH">Paperback <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6 6h12v12"/></svg></a></div></div></div><div class="shop-row"><img loading="lazy" alt="" src="./assets/books/whys/cover.jpg"><div><h3>1,000 Whys for Curious Kids</h3><div class="formats"><a class="format" target="_blank" rel="noopener" aria-label="1,000 Whys for Curious Kids — Paperback on Amazon" href="https://www.amazon.com/dp/B0HXZVB7PT">Paperback <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 18.5 18 6M6 6h12v12"/></svg></a></div></div></div>
+ </div></dialog>
+ <dialog id="search" aria-labelledby="search-title"><div class="dialog-head"><h2 id="search-title">Search Nora Books</h2><button class="round close" aria-label="Close" data-close><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+ <div class="inner"><label class="field"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.6"/><path d="m16.5 16.5 5 5"/></svg><input autofocus type="search" placeholder="Try “animals”, “age 7”, or “puzzles”" aria-label="Search by title, age, or topic"></label>
+ <p id="results" role="status"></p>
+ <a class="match" data-terms="What does a rabbit say? Try a thump with two fingers. From a kitten in the daisies to a whale in the deep, each page pairs one animal with its name and a sound or movement to try together. My First 100 Animals Look, Learn &amp; Discover 3 4 5 first animal words, preschool animal picture book, animal sounds, early vocabulary, read aloud, pets, wildlife, farm, ocean Animal picture book ages years old paperback kindle ebook" href="./books/my-first-100-animals/"><img loading="lazy" src="./assets/books/animals/kindle.jpg" alt=""><span><small>Book · Ages 3–5</small>My First 100 Animals</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a class="match" data-terms="Why is the sky blue? Can an owl hear a tiny mouse? Follow Pip the fox from the clouds to the bottom of a pond. Make a guess, read the answer together, then look for a smiling star hiding in the picture. I Have a Million Whys! 40 Amazing Science Questions for Curious Kids 3 4 5 6 7 preschool nature read aloud, kindergarten STEM activities, simple experiments at home, animal facts for little learners, sky moon and stars, seek and find pictures, family bedtime nonfiction First science book ages years old paperback " href="./books/i-have-a-million-whys/"><img loading="lazy" src="./assets/books/million/cover.jpg" alt=""><span><small>Book · Ages 3–7</small>I Have a Million Whys!</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a class="match" data-terms="The moon cookies have vanished. Three crumbs, a curious ticket, and a train full of suspects are all Junie Fox has to go on. Join her and Pip, the mouse conductor, to follow the clues from carriage to carriage. The Midnight Cookie Express A Detective Puzzle Adventure 7 8 9 10 detective puzzle adventure, kids train mystery, logic puzzles, word searches, riddles, mazes, mystery activity book, puzzles for kids Puzzle adventure ages years old paperback " href="./books/the-midnight-cookie-express/"><img loading="lazy" src="./assets/books/express/cover.jpg" alt=""><span><small>Book · Ages 7–10</small>The Midnight Cookie Express</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a class="match" data-terms="Why does the Moon follow our car? Can a telescope look back in time? Start with one question and see where it leads. Short explanations and numbered questions let young readers pick a topic, dip in, and share a favorite fact at dinner. 1,000 Whys for Curious Kids  7 8 9 10 11 1000 whys, science questions for kids, curious kids, facts about space and animals, educational nonfiction, questions and answers, illustrated reference book Questions &amp; answers ages years old paperback " href="./books/1000-whys-for-curious-kids/"><img loading="lazy" src="./assets/books/whys/cover.jpg" alt=""><span><small>Book · Ages 7–11</small>1,000 Whys for Curious Kids</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a class="match" data-terms="Play a preschool guessing game with three animal pictures, two tapping fingers, and one very quiet snail. My First 100 Animals Look, Learn &amp; Discover 3 4 5 first animal words, preschool animal picture book, animal sounds, early vocabulary, read aloud, pets, wildlife, farm, ocean Animal picture book ages years old " href="./blog/animal-guessing-game/"><img loading="lazy" src="./assets/blog/animals.jpg" alt=""><span><small>Blog · Read aloud</small>Can you tell a rabbit by its thump?</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a class="match" data-terms="A thumb, a faraway tree, and a little sideways shuffle can help kids picture the answer to the first question in 1,000 Whys for Curious Kids. 1,000 Whys for Curious Kids  7 8 9 10 11 1000 whys, science questions for kids, curious kids, facts about space and animals, educational nonfiction, questions and answers, illustrated reference book Questions &amp; answers ages years old " href="./blog/why-the-moon-follows-your-car/"><img loading="lazy" src="./assets/blog/whys.jpg" alt=""><span><small>Blog · Space</small>Why does the Moon follow our car?</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a class="match" data-terms="Turn three scraps of paper into a tabletop version of a dining car puzzle from The Midnight Cookie Express. The Midnight Cookie Express A Detective Puzzle Adventure 7 8 9 10 detective puzzle adventure, kids train mystery, logic puzzles, word searches, riddles, mazes, mystery activity book, puzzles for kids Puzzle adventure ages years old " href="./blog/dining-car-detectives/"><img loading="lazy" src="./assets/blog/express.jpg" alt=""><span><small>Blog · Puzzle time</small>A dinner mystery for two detectives</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a><a class="match" data-terms="Try Pip’s ice experiment with a plate, a favorite song, and three quick sketches of a disappearing ice cube. I Have a Million Whys! 40 Amazing Science Questions for Curious Kids 3 4 5 6 7 preschool nature read aloud, kindergarten STEM activities, simple experiments at home, animal facts for little learners, sky moon and stars, seek and find pictures, family bedtime nonfiction First science book ages years old " href="./blog/ice-cube-experiment/"><img loading="lazy" src="./assets/blog/million.jpg" alt=""><span><small>Blog · Kitchen science</small>Where did the ice cube go?</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a></div></dialog>
+<dialog class="reader" id="reader" aria-labelledby="reader-title">
+ <div class="dialog-head"><h2 id="reader-title">Free sample</h2><button class="round close" aria-label="Close" data-close><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
+ <div class="reader-tools"><button id="toggle-text">Text view</button><button id="zoom" aria-label="Zoom in"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.6"/><path d="m16.5 16.5 5 5M7 10.5h7M10.5 7v7"/></svg></button><a id="to-book" href="./#books">View book <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+ <div class="reading" tabindex="0" aria-label="Sample page"></div>
+ <div class="reader-foot"><button class="round prev" aria-label="Previous page"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button><div><strong role="status"></strong><div class="steps"></div></div><button class="round next" aria-label="Next page"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button></div></dialog>
+ <template data-legacy="my-first-100-animals-v1" id="pages-animals" data-title="My First 100 Animals" data-page="./books/my-first-100-animals/"><section data-print="1"><img src="./assets/books/animals/1.webp" alt="Cat. An orange tabby kitten sits among white daisies. “Meow, meow!”"><div class="transcript">CAT
+
+Meow, meow!</div></section><section data-print="2"><img src="./assets/books/animals/2.webp" alt="Dog. A golden puppy sits in a sunny meadow. “Woof, woof!”"><div class="transcript">DOG
+
+Woof, woof!</div></section><section data-print="3"><img src="./assets/books/animals/3.webp" alt="Rabbit. A brown rabbit perks up its long ears in a patch of clover. “Feet go thump, thump!”"><div class="transcript">RABBIT
+
+Feet go thump, thump!</div></section><section data-print="4"><img src="./assets/books/animals/4.webp" alt="Hamster. A fluffy golden hamster holds a snack in its tiny paws. “Squeak, squeak!”"><div class="transcript">HAMSTER
+
+Squeak, squeak!</div></section><section data-print="5"><img src="./assets/books/animals/5.webp" alt="Guinea pig. A brown and white guinea pig peeks out of the grass beside daisies. “Wheek, wheek!”"><div class="transcript">GUINEA PIG
+
+Wheek, wheek!</div></section></template><template data-legacy="one-million-whys" id="pages-million" data-title="I Have a Million Whys!" data-page="./books/i-have-a-million-whys/"><section data-print="3"><img src="./assets/books/million/1.webp" alt="Pip the fox holds a magnifying glass. “Hi, I’m Pip! I have a million whys. Let’s start with forty. See that little star with a smile? I hid one in every pair of pages. Show me when you find it!”"><div class="transcript">Hi, I’m Pip! I have a million whys. Let’s start with forty. See that little star with a smile? I hid one in every pair of pages. Show me when you find it!
+
+Need a hint? Peek at pages 60 and 61.</div></section><section data-print="6"><img src="./assets/books/million/2.webp" alt="Question 1. Why is the sky blue? Pip looks up from a flower-covered hill as birds swoop above the setting sun."><div class="transcript">Question 1. Why is the sky blue?</div></section><section data-print="7"><img src="./assets/books/million/3.webp" alt="Air scatters blue light more than red, so blue reaches our eyes from all over the sky. Pip asks you to spot two birds. Question 2. Why can a sunset look orange? Sunlight travels through more air at sunset, scattering much of the blue away."><div class="transcript">Sunlight looks white, but it carries a whole rainbow. The air scatters blue light more than red light. Blue comes to your eyes from all over the sky!
+
+Pip says, I spy two birds. Can you find them before I do? 
+
+Question 2. Why can a sunset look orange?
+At sunset, sunlight takes a longer path through the air. Much of the blue scatters away. More red and orange light travels straight to your eyes.
+
+Scatter means to spread in many directions</div></section><section data-print="8"><img src="./assets/books/million/4.webp" alt="Question 3. Why do clouds stay up? Rain falls from a fluffy cloud over a garden pond, a sunflower and a folded pink umbrella."><div class="transcript">Question 3. Why do clouds stay up?</div></section><section data-print="9"><img src="./assets/books/million/5.webp" alt="Rising air helps hold up tiny drops and ice in a cloud. Pip invites you to tap your knees like raindrops. Question 4. Why does rain fall? Drops join and grow until the air can no longer hold them up. “Pitter, patter, plop!”"><div class="transcript">Pip says, Tap your knees like tiny raindrops. Here comes a downpour!
+
+Imagine a drop so tiny it takes a long, long time to fall. A cloud is full of drops like that, little bits of ice, or both. Rising air helps hold them up. 
+
+Question 4. Why does rain fall?
+Little drops bump together and make bigger drops. When the air can’t hold them up anymore, down they come. Pitter, patter, plop!
+
+Gravity means the pull that brings rain down to Earth</div></section></template><template data-legacy="midnight-cookie-express" id="pages-express" data-title="The Midnight Cookie Express" data-page="./books/the-midnight-cookie-express/"><section data-print="3"><img src="./assets/books/express/1.webp" alt="Three crumbs. Junie Fox lifts the glass lid. The blue tin of moon cookies meant for the night crew has vanished. Pip the mouse looks on. Under the plate lies a ticket with eight tiny riddles."><div class="transcript">Car 1. Dining car.
+
+Three crumbs
+
+Junie Fox lifted the glass lid. Three crumbs. The blue tin of moon cookies was gone! “But the midnight feast is for the night crew,” squeaked Pip, the mouse conductor. “They always miss dessert.” Under the plate lay a ticket with eight tiny riddles.</div></section><section data-print="4"><img src="./assets/books/express/2.webp" alt="Puzzle 1, Tea for two. Pip needs a spoon for the crumbs. Trace a path through the teacup maze from the green arrow to the red arrow. Stay between the walls."><div class="transcript">Puzzle 1. Maze. Tea for two
+
+Pip needs a spoon for the crumbs. Trace a path from the green arrow to the red arrow. Stay between the walls.
+
+Try going back from the end to the start.</div></section><section data-print="5"><img src="./assets/books/express/3.webp" alt="Puzzle 2, The late guest. Who arrived last for dinner? Mole arrived before Hare. Owl came in after Mole. Hare saved a seat for Owl, who was still outside."><div class="transcript">Puzzle 2. Deduction. The late guest
+
+Who arrived last for dinner?
+
+1. Mole arrived before Hare.
+
+2. Owl came in after Mole.
+
+3. Hare saved a seat for Owl, who was still outside.
+
+Mole, Hare, Owl. Which clue helped you decide?</div></section><section data-print="6"><img src="./assets/books/express/4.webp" alt="Puzzle 3, Midnight menu. Find six words in the letter grid. Look to the right and straight down for COOKIE, SUGAR, OVEN, MILK, CRUMB and TRAY."><div class="transcript">Puzzle 3. Word Search. Midnight menu
+
+Find all six words. Look to the right and straight down.
+
+E K P B L X M N
+C V Y E C X U M
+L Y E S O T V K
+S Z R N O R A E
+U M I L K A R N
+G Z K G I Y D D
+A F O V E N G L
+R V M C R U M B
+
+COOKIE, SUGAR, OVEN, MILK, CRUMB, TRAY.</div></section><section data-print="7"><img src="./assets/books/express/5.webp" alt="Puzzle 4, Fair shares. Two rows of six crescent cookies sit above three empty plates. When the tin turns up, Pip will share all 12 cookies equally among three plates. How many will go on each plate?"><div class="transcript">Puzzle 4. On The Case. Fair shares
+
+When the tin turns up, Pip will share all 12 cookies equally among three plates. How many will go on each plate?
+
+On each plate ____</div></section></template><template data-legacy="1000-whys" id="pages-whys" data-title="1,000 Whys for Curious Kids" data-page="./books/1000-whys-for-curious-kids/"><section data-print="3"><img src="./assets/books/whys/1.webp" alt="Space &amp; Stars, questions 1–4. A child looks through a telescope. Why does the Moon follow our car? Where do stars go in the daytime? Why do stars twinkle? Can a telescope look back in time?"><div class="transcript">Space &amp; Stars. Start with the Moon. Finish on a world with two suns.
+Look Up!
+
+1. Why does the Moon follow our car?
+A nearby fence rushes past. The Moon is so far away that even a long drive barely changes the direction we look to see it.
+
+2. Where do stars go in the daytime?
+They keep shining. Sunlight scatters through our air and makes the sky so bright that most stars disappear in the glare.
+
+3. Why do stars twinkle?
+Moving pockets of warmer and cooler air bend starlight in different ways. That makes each tiny point flicker and dance.
+
+4. Can a telescope look back in time?
+Yes! Light takes time to travel. A telescope catching light from a distant galaxy might show it before Earth even existed.</div></section><section data-print="4"><img src="./assets/books/whys/2.webp" alt="Our Star, questions 5–10. Why does the Sun look huge next to other stars? It’s our closest star. Light from its surface takes about eight minutes to reach us."><div class="transcript">Our Star
+
+5. Why does the Sun look huge next to other stars?
+It’s our closest star, so it looks enormous from here. Some distant stars could fit millions of Suns inside them.
+
+6. What keeps the Sun shining?
+Deep inside, the centers of tiny hydrogen atoms join to make helium. This releases energy. Scientists call this process fusion.
+
+7. Why do glowing loops rise from the Sun?
+Magnetic fields guide hot, charged gas into giant arches. Some of the loops are roomy enough to fit Earth underneath!
+
+8. How old is the sunlight on my face?
+Once light leaves the Sun’s surface, it takes about eight minutes to reach you. Its energy spent much longer getting to the surface.
+
+9. Why does the Sun have dark spots?
+Strong magnetic fields slow the flow of heat in some places. Those cooler patches look dark beside the blazing surface.
+
+10. Will the Sun ever run out of fuel?
+Yes, in billions of years. It will swell into a red giant, shed its outer layers and leave a hot, tiny core.</div></section><section data-print="5"><img src="./assets/books/whys/3.webp" alt="Meet the Moon, questions 11–16. Why does the Moon change shape? As it circles Earth, we see different amounts of its sunlit half."><div class="transcript">Meet the Moon
+
+11. Why does the Moon change shape?
+Sunlight usually lights half the Moon. As the Moon circles Earth, we see different amounts of that bright half.
+
+12. How can the Moon shine in daylight?
+The Moon often rises before the Sun sets or stays up after sunrise. It reflects enough sunlight to stand out against blue sky.
+
+13. Why do we see the same face of the Moon?
+The Moon turns once for each trip around Earth. Imagine circling a chair while always facing the seat.
+
+14. Is the far side always dark?
+The far side gets sunshine, too. At new Moon, daytime lights up the side facing away from us.
+
+15. Who punched all those holes in the Moon?
+Space rocks slammed into the surface and dug out craters. With almost no air and no rain, the scars last for ages.
+
+16. Could I jump higher on the Moon?
+Yes! The Moon’s pull at its surface is about one sixth as strong as Earth’s. The same takeoff speed sends you much higher.</div></section><section data-print="6"><img src="./assets/books/whys/4.webp" alt="Shadow Show, questions 17–22. How can a little Moon hide the huge Sun? The Sun is about 400 times wider than the Moon but also about 400 times farther away."><div class="transcript">Shadow Show
+
+17. How can a little Moon hide the huge Sun?
+The Sun is about 400 times wider than the Moon but also about 400 times farther away. The two look nearly the same size.
+
+18. Why isn’t there an eclipse every month?
+The Moon’s path tilts a little. Most months, the Moon passes above or below the line between Earth and the Sun.
+
+19. Why do only some towns see a total eclipse?
+The darkest part of the Moon’s shadow sweeps a narrow trail across Earth. Only places along that trail get the full blackout.
+
+20. What makes a ring of fire in the sky?
+When the Moon is farther away, it looks smaller. Even lined up perfectly, it can leave a bright rim of Sun showing.
+
+21. Can I watch a solar eclipse in sunglasses?
+No. Regular sunglasses let harmful sunlight through. Ask a grown-up to show you a live video of the eclipse instead.
+
+22. Why can the Moon turn red during an eclipse?
+Earth blocks direct sunlight. Our air bends some red light into Earth’s shadow, bathing the Moon in the colors of sunsets.</div></section><section data-print="7"><img src="./assets/books/whys/5.webp" alt="Rocky Neighbors, questions 23–28. Which planet has the shortest year? Mercury travels around the Sun in just 88 Earth days."><div class="transcript">Rocky Neighbors
+
+23. Why do planets stay near the Sun?
+Planets race forward while the Sun’s gravity pulls them inward. That combination bends their paths into loops called orbits.
+
+24. Which planet has the shortest year?
+Mercury wins. It travels the smallest loop and moves fastest around the Sun, finishing a lap in just 88 Earth days.
+
+25. Why does Mercury get so cold at night?
+Mercury has almost no blanket of air to hold in warmth. Its long nights give the ground plenty of time to cool.
+
+26. Why is Venus even hotter than Mercury?
+A thick layer of carbon dioxide slows heat escaping from Venus. Heat builds up until the ground gets hot enough to melt lead.
+
+27. Why is Venus so bright in our sky?
+Venus comes fairly close to Earth and wears a thick coat of clouds. Those clouds bounce lots of sunshine our way.
+
+28. Would the Sun rise in the west on Venus?
+Yes, if you could see through the clouds. Venus spins the opposite way from Earth, reversing the Sun’s trip across the sky.</div></section></template>
+</body></html>

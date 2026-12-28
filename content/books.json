@@ -1,0 +1,126 @@
+[
+  {
+    "id": "animals",
+    "slug": "my-first-100-animals",
+    "legacy": "my-first-100-animals-v1",
+    "title": "My First 100 Animals",
+    "subtitle": "Look, Learn & Discover",
+    "ages": [
+      3,
+      5
+    ],
+    "pages": 100,
+    "sample": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "category": "Animal picture book",
+    "paperback": "B0HXYHCSCR",
+    "kindle": "B0HY1J8Q22",
+    "summary": "Meet 100 animals, one big picture and one playful sound at a time.",
+    "description": "What does a rabbit say? Try a thump with two fingers. From a kitten in the daisies to a whale in the deep, each page pairs one animal with its name and a sound or movement to try together.",
+    "features": [
+      "100 full-page animal illustrations",
+      "Big, easy-to-spot animal names",
+      "Playful sounds and actions for reading aloud"
+    ],
+    "keywords": "first animal words, preschool animal picture book, animal sounds, early vocabulary, read aloud, pets, wildlife, farm, ocean",
+    "art": "A brown rabbit sitting among clover and daisies."
+  },
+  {
+    "id": "million",
+    "slug": "i-have-a-million-whys",
+    "legacy": "one-million-whys",
+    "title": "I Have a Million Whys!",
+    "subtitle": "40 Amazing Science Questions for Curious Kids",
+    "ages": [
+      3,
+      7
+    ],
+    "pages": 64,
+    "sample": [
+      3,
+      6,
+      7,
+      8,
+      9
+    ],
+    "category": "First science book",
+    "paperback": "B0HY133HH3",
+    "kindle": null,
+    "summary": "Ask 40 big science questions and hunt for hidden stars with Pip the fox.",
+    "description": "Why is the sky blue? Can an owl hear a tiny mouse? Follow Pip the fox from the clouds to the bottom of a pond. Make a guess, read the answer together, then look for a smiling star hiding in the picture.",
+    "features": [
+      "40 questions with short read-aloud answers",
+      "Three experiments to try with a grown-up",
+      "31 hidden stars, two picture hunts, and a quiz"
+    ],
+    "keywords": "preschool nature read aloud, kindergarten STEM activities, simple experiments at home, animal facts for little learners, sky moon and stars, seek and find pictures, family bedtime nonfiction",
+    "art": "Two children and Pip watch an ice cube melt on a yellow plate."
+  },
+  {
+    "id": "express",
+    "slug": "the-midnight-cookie-express",
+    "legacy": "midnight-cookie-express",
+    "title": "The Midnight Cookie Express",
+    "subtitle": "A Detective Puzzle Adventure",
+    "ages": [
+      7,
+      10
+    ],
+    "pages": 80,
+    "sample": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "category": "Puzzle adventure",
+    "paperback": "B0HXZH1ZMH",
+    "kindle": null,
+    "summary": "Board a midnight train and solve 60 puzzles in a missing-cookie mystery.",
+    "description": "The moon cookies have vanished. Three crumbs, a curious ticket, and a train full of suspects are all Junie Fox has to go on. Join her and Pip, the mouse conductor, to follow the clues from carriage to carriage.",
+    "features": [
+      "60 puzzles woven into a detective story",
+      "Mazes, word searches, riddles, and logic games",
+      "Eight riddle answers that unlock a final clue"
+    ],
+    "keywords": "detective puzzle adventure, kids train mystery, logic puzzles, word searches, riddles, mazes, mystery activity book, puzzles for kids",
+    "art": "Junie Fox with her magnifying glass beside Pip and the midnight train."
+  },
+  {
+    "id": "whys",
+    "slug": "1000-whys-for-curious-kids",
+    "legacy": "1000-whys",
+    "title": "1,000 Whys for Curious Kids",
+    "subtitle": "",
+    "ages": [
+      7,
+      11
+    ],
+    "pages": 176,
+    "sample": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "category": "Questions & answers",
+    "paperback": "B0HXZVB7PT",
+    "kindle": null,
+    "summary": "Explore space, animals, and everyday mysteries with 1,000 quick answers.",
+    "description": "Why does the Moon follow our car? Can a telescope look back in time? Start with one question and see where it leads. Short explanations and numbered questions let young readers pick a topic, dip in, and share a favorite fact at dinner.",
+    "features": [
+      "1,000 numbered questions with answers",
+      "Ten illustrated chapters to explore in any order",
+      "A topic finder for readers on a mission"
+    ],
+    "keywords": "1000 whys, science questions for kids, curious kids, facts about space and animals, educational nonfiction, questions and answers, illustrated reference book",
+    "art": "A child aims a telescope at a starry sky dotted with planets."
+  }
+]
