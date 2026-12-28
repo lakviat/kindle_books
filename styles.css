@@ -348,3 +348,32 @@ dialog::backdrop{background:#11233bb3;backdrop-filter:blur(4px)}
  html{scroll-behavior:auto}
  *,*:before,*:after{transition:none!important;animation:none!important}
 }
+
+/* Book guide and reading links */
+.guide-link.inline{display:flex;width:fit-content;max-width:100%;margin:38px auto 0;white-space:normal;text-align:center}
+.book-credit{font-size:15px;font-weight:750;margin:0 0 15px}
+.book-credit a,.choice h2 a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.details .sub{margin-bottom:10px}
+.book-guide{font-size:15px;margin-top:16px;white-space:normal}
+.guide{max-width:1020px;padding-bottom:90px}
+.guide .pagehead{max-width:810px;margin:0 auto 26px}
+.guide h1{margin-top:14px}
+.guide .pagehead p{max-width:680px;margin-inline:auto}
+.choice{display:grid;grid-template-columns:32% 1fr;align-items:center;gap:6%;border-bottom:1px solid var(--line);padding:48px 0;scroll-margin-top:80px}
+.choice .display{aspect-ratio:4/5;min-width:0;overflow:hidden}
+.choice .binding{height:70%;max-width:85%;transform:rotate(-4deg)}
+.choice .binding img{max-width:100%;object-fit:contain}
+.choice:nth-child(even) .binding{transform:rotate(4deg)}
+.choice .display:hover .binding{transform:translateY(-4px)}
+.choice h2{font-size:clamp(28px,3vw,42px);margin:6px 0}
+.choice h3{font-size:21px;margin:23px 0 7px}
+.choice .subtitle{font-weight:750}
+.choice .try{margin-top:13px}
+.choice .card-actions{flex-wrap:wrap;gap:6px 22px;justify-content:flex-start;margin-top:17px;font-size:16px}
+@media(max-width:680px){
+ .guide{padding-bottom:52px}
+ .choice{display:block;padding:30px 0}
+ .choice .display{aspect-ratio:auto;height:246px;margin-bottom:20px}
+ .guide .pagehead{margin-bottom:0}
+ .choice h3{font-size:20px}
+}

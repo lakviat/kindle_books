@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://norabooksonline.com/</loc></url>
-  <url><loc>https://norabooksonline.com/books/my-first-100-animals/</loc></url>
-  <url><loc>https://norabooksonline.com/books/i-have-a-million-whys/</loc></url>
-  <url><loc>https://norabooksonline.com/books/the-midnight-cookie-express/</loc></url>
-  <url><loc>https://norabooksonline.com/books/1000-whys-for-curious-kids/</loc></url>
-  <url><loc>https://norabooksonline.com/blog/</loc></url>
-  <url><loc>https://norabooksonline.com/blog/animal-guessing-game/</loc></url>
-  <url><loc>https://norabooksonline.com/blog/why-the-moon-follows-your-car/</loc></url>
-  <url><loc>https://norabooksonline.com/blog/dining-car-detectives/</loc></url>
-  <url><loc>https://norabooksonline.com/blog/ice-cube-experiment/</loc></url>
-  <url><loc>https://norabooksonline.com/about/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://norabooksonline.com/</loc><image:image><image:loc>https://norabooksonline.com/assets/storytime.webp</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/books/</loc><image:image><image:loc>https://norabooksonline.com/assets/storytime.webp</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/books/my-first-100-animals/</loc><image:image><image:loc>https://norabooksonline.com/assets/books/animals/cover.jpg</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/books/i-have-a-million-whys/</loc><image:image><image:loc>https://norabooksonline.com/assets/books/million/cover.jpg</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/books/the-midnight-cookie-express/</loc><image:image><image:loc>https://norabooksonline.com/assets/books/express/cover.jpg</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/books/1000-whys-for-curious-kids/</loc><image:image><image:loc>https://norabooksonline.com/assets/books/whys/cover.jpg</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/blog/</loc><image:image><image:loc>https://norabooksonline.com/assets/storytime.webp</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/blog/animal-guessing-game/</loc><image:image><image:loc>https://norabooksonline.com/assets/blog/animals.jpg</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/blog/why-the-moon-follows-your-car/</loc><image:image><image:loc>https://norabooksonline.com/assets/blog/whys.jpg</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/blog/dining-car-detectives/</loc><image:image><image:loc>https://norabooksonline.com/assets/blog/express.jpg</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/blog/ice-cube-experiment/</loc><image:image><image:loc>https://norabooksonline.com/assets/blog/million.jpg</image:loc></image:image></url>
+  <url><loc>https://norabooksonline.com/about/</loc><image:image><image:loc>https://norabooksonline.com/assets/storytime.webp</image:loc></image:image></url>
 </urlset>

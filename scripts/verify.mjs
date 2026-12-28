@@ -167,6 +167,42 @@ if (files.has('sitemap.xml')) {
   for (const url of loc) check(expected.has(url), 'Unexpected sitemap entry ' + url);
 }
 check(products.size >= books.length, 'Expected a distinct Amazon product link for each book');
+// Protect search discovery on the public pages as the catalog grows.
+const home = pages.get('index.html');
+const guide = pages.get('books/index.html');
+const robots = read('robots.txt');
+const sitemap = read('sitemap.xml');
+const plain = read('llms.txt');
+check(home?.elements.some(el => el.name === 'google-site-verification' && el.content), 'Missing Google ownership tag');
+check(robots.includes('User-agent: *') && robots.includes('Allow: /') && !/^Disallow:/mi.test(robots), 'Check crawler access');
+check(robots.includes('Sitemap: ' + base + 'sitemap.xml'), 'Wrong sitemap directive');
+check(guide?.canonical === pageUrl('books/index.html'), 'Missing reading guide');
+const metadata = (page, name) => page?.elements.find(el => el.name === name)?.content || '';
+for (const b of catalog) {
+  const file = 'books/' + b.slug + '/index.html';
+  const page = pages.get(file);
+  const html = page?.html || '';
+  const info = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)?.[1] || '{}');
+  const query = home?.elements.find(el => el.class === 'match' && el.href === './books/' + b.slug + '/')?.['data-terms'] || '';
+  const main = decode(html.split('</main>')[0].split('<main id="main">')[1] || '');
+  check(main.includes('<h1>' + b.title + '</h1>') && main.includes(b.isbn), 'Incorrect visible title or ISBN for ' + b.id);
+  check(decode(html).includes('<title>' + b.title + ' |') && metadata(page, 'description').includes(b.title), 'Missing title in search preview for ' + b.id);
+  for (const target of [home, guide, page]) {
+    check(metadata(target, 'keywords').includes(b.title), 'Missing title in metadata for ' + b.id);
+  }
+  for (const term of ['Nora Books', b.title, ...b.aliases, ...b.keywords, b.isbn, b.paperback, b.kindle].filter(Boolean)) {
+    check(query.includes(term), 'Missing local search term for ' + b.id + ' — ' + term);
+  }
+  check(info['@type'] === 'Book' && info.name === b.title && info.author?.name === 'Nora Books' &&
+    info.typicalAgeRange === b.ages.join('-') && info.workExample?.some(e => e.isbn === b.isbn), 'Check Book data for ' + b.id);
+  check(plain.includes('[' + b.title + '](' + pageUrl(file) + ')'), 'Missing plain catalog entry for ' + b.id);
+  check(sitemap.includes('<loc>' + pageUrl(file) + '</loc><image:image><image:loc>' + info.image + '</image:loc>'), 'Missing cover in sitemap for ' + b.id);
+}
+for (const a of articles) {
+  const b = catalog.find(book => book.id === a.book);
+  const page = pages.get('blog/' + a.slug + '/index.html');
+  check(b && metadata(page, 'description').includes(b.title), 'Missing related title in description for ' + a.slug);
+}
 if (errors.size) {
   for (const message of errors) console.error('• ' + message);
   process.exitCode = 1;
@@ -174,4 +210,3 @@ if (errors.size) {
   console.log('Verified ' + pages.size + ' pages, ' + products.size + ' Amazon product URLs, ' +
     books.length * 5 + ' sample images, links, metadata and sitemap.');
 }
-

@@ -37,7 +37,7 @@ const paths={
 const icon=(n,size=20)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">${paths[n]}</svg>`
 const rays=`<svg aria-hidden="true" viewBox="0 0 40 44" class="rays"><path d="M9 3Q13 0 16 6L26 21Q29 27 23 24L8 9Q5 5 9 3ZM2 24Q3 20 9 22L23 29Q26 33 20 33L4 29Q0 28 2 24ZM11 41Q8 37 13 36L24 35Q28 36 25 39L15 43Q12 44 11 41Z"/></svg>`
 const sectionTitle=t=>`<h2 class="section-title">${rays}${esc(t)}${rays}</h2>`
-const links=(r,active)=>[['Home','','home'],['Our Books','#books','books'],['Blog','blog/','blog'],['About Us','about/','about']].map(([label,path,id])=>`<a href="${r}${path}"${active===id?' aria-current="page"':''}>${label}</a>`).join('')
+const links=(r,active)=>[['Home','','home'],['Our Books','books/','books'],['Blog','blog/','blog'],['About Us','about/','about']].map(([label,path,id])=>`<a href="${r}${path}"${active===id?' aria-current="page"':''}>${label}</a>`).join('')
 const brand=r=>`<a class="brand" href="${r}" aria-label="Nora Books home"><img width="63" height="55" src="${r}assets/nora.svg" alt="">Nora Books</a>`
 const header=(r,active)=>`<a class="skip" href="#main">Skip to content</a><header><div class="container top">
  ${brand(r)}
@@ -62,7 +62,13 @@ const dialogs=r=>`<dialog id="shop" aria-labelledby="shop-title"><div class="dia
  ${list([...books,...posts],x=>{
  const b=x.book?bookBy(x.book):x, path=x.book?articlePath(x):bookPath(x), label=x.book?'Blog · '+x.tag:'Book · '+age(b)
  const ages=Array.from({length:b.ages[1]-b.ages[0]+1},(_,i)=>i+b.ages[0]).join(' ')
- return `<a class="match" data-terms="${esc([x.description,b.title,b.isbn,b.subtitle,ages,b.keywords,b.category,'ages years old',x.book?'':'paperback '+(b.kindle?'kindle ebook':'')].join(' '))}" href="${r}${path}"><img loading="lazy" src="${r}${x.book?'assets/blog/'+x.book+'.jpg':cover(x)}" alt=""><span><small>${esc(label)}</small>${esc(x.title)}</span>${icon('right')}</a>`
+ return `<a class="match" data-terms="${esc([
+    x.title,x.description,x.tag,b.title,b.subtitle,ages,'ages years old kids children',
+    ...(x.book ? [] : [
+      'Nora Books paperback ISBN ASIN free sample',b.isbn,b.paperback,b.kindle,b.kindle?'kindle ebook':'',
+      b.category,b.summary,...b.features,...b.keywords,...b.topics,...b.aliases
+    ])
+  ].join(' '))}" href="${r}${path}"><img loading="lazy" src="${r}${x.book?'assets/blog/'+x.book+'.jpg':cover(x)}" alt=""><span><small>${esc(label)}</small>${esc(x.title)}</span>${icon('right')}</a>`
  })}</div></dialog>`
 const previewBtn=b=>`<button class="preview" data-preview="${b.id}" aria-label="Read a free sample of ${esc(b.title)}">${icon('book',18)} Read a sample</button>`
 const reader=(r,set)=>`<dialog class="reader" id="reader" aria-labelledby="reader-title">
@@ -93,22 +99,25 @@ const home=()=>`<section class="hero">
  </section>
  <section class="container catalog" id="books">
  ${sectionTitle('Our Books')}
- <div class="shelf">${list(books,b=>card('./',b))}</div></section>
+ <div class="shelf">${list(books,b=>card('./',b))}</div>
+ <a class="guide-link inline" href="./books/">Find a book by age and interest ${icon('arrow',18)}</a></section>
  <section class="features"><div class="container"><div class="row"><h2>The Reading Corner</h2><a class="inline" href="./blog/">Visit the blog ${icon('arrow')}</a></div><div class="posts">${list(posts.slice(0,3),a=>story('./',a))}</div></div></section>
  <section class="container welcome"><img src="./assets/nora.svg" width="132" height="114" loading="lazy" alt=""><div><h2>Hello from Nora Books</h2><p>We make books for the kid who wants one more question, one more puzzle, or one more page before bed.</p></div><a class="btn secondary" href="./about/">About us ${icon('arrow')}</a></section>`
 const breadcrumb=(r,label,href)=>`<a class="inline back" href="${r}${href}">${icon('left',16)} ${label}</a>`
 const detail=(r,b)=>{
 const tie=posts.find(a=>a.book===b.id)
-return `<div class="container">${breadcrumb(r,'All books','#books')}
+return `<div class="container">${breadcrumb(r,'All books','books/')}
  <section class="details ${b.id}">
  <div class="display"><span class="binding"><img id="edition-cover" src="${r}${asset(b)}" alt="${esc(b.title)} book cover"></span></div>
  <div class="details-copy"><div class="facts"><span>${age(b)}</span><span>${b.pages} pages</span><span>${esc(b.category)}</span></div>
  <h1>${esc(b.title)}</h1>${b.subtitle?`<p class="sub">${esc(b.subtitle)}</p>`:''}
+ <p class="book-credit">By <a href="${r}about/">Nora Books</a> · Paperback ISBN ${b.isbn}</p>
  <p>${esc(b.description)}</p><ul class="ticks">${list(b.features,f=>`<li>${icon('check',17)}${esc(f)}</li>`)}</ul>
  <div class="purchase">${previewBtn(b)}
  <a class="btn shop" target="_blank" rel="noopener" href="${amazon(b.paperback)}">Buy paperback ${icon('external',18)}</a>
  ${b.kindle?`<a class="btn shop" target="_blank" rel="noopener" href="${amazon(b.kindle)}">Buy Kindle eBook ${icon('external',18)}</a>`:''}</div>
- <p class="note">See current prices and complete your purchase on Amazon.</p></div></section>
+ <p class="note">See current prices and complete your purchase on Amazon.</p>
+ <a class="inline book-guide" href="${r}books/#${b.id}">Reading tips for this book ${icon('arrow',17)}</a></div></section>
  ${tie?`<aside class="related"><img src="${r}assets/blog/${b.id}.jpg" loading="lazy" alt="${esc(b.art)}"><div><span class="kicker">From the blog</span><h2>${esc(tie.title)}</h2><p>${esc(tie.description)}</p><a class="inline" href="${r}${articlePath(tie)}">Try the activity ${icon('arrow',18)}</a></div></aside>`:''}
  <section class="more">${sectionTitle('More to explore')}<div class="shelf">${list(books.filter(x=>x!==b).slice(0,3),x=>card(r,x))}</div></section></div>`}
 const article=(r,a)=>{
@@ -124,12 +133,30 @@ const about=r=>`<section class="about container"><div class="post-intro"><div><h
  <div class="prose"><h2>Choosing a book together</h2>
  <p>For a first read-aloud, try copying the sounds in <a href="${r}${bookPath(bookBy('animals'))}">My First 100 Animals</a>. Children who ask “why?” at every turn can start with Pip’s picture hunts in <a href="${r}${bookPath(bookBy('million'))}">I Have a Million Whys!</a></p>
  <p>Older kids can look up a question in <a href="${r}${bookPath(bookBy('whys'))}">1,000 Whys for Curious Kids</a> or crack a case in <a href="${r}${bookPath(bookBy('express'))}">The Midnight Cookie Express</a>. Try five free sample pages from any book before you choose.</p>
+ <p><a href="${r}books/">Compare the books by age and interest</a> for a question to try with each sample.</p>
  <h2>Questions about an order?</h2><p>Amazon handles checkout, Kindle delivery, shipping, and returns. For help with a purchase, visit <a href="https://www.amazon.com/gp/your-account/order-history" target="_blank" rel="noopener">Your Orders</a> or <a href="${help}" target="_blank" rel="noopener">Amazon Customer Service</a>.</p></div></section>`
-const render=({path='',active,title,desc,image='assets/storytime.webp',body,ld,keywords='',error=false})=>{
+const guide=r=>`<section class="container guide">
+ <div class="pagehead"><span class="kicker">A Nora Books reading guide</span>
+ <h1>Children’s books by age and interest</h1>
+ <p>What does your child like to do with a book? Pick a starting point below, then try five pages together.</p></div>
+ <div class="choices">${list(books,b=>`<section id="${b.id}" class="choice ${b.id}">
+ <a class="display" href="${r}${bookPath(b)}"><span class="binding"><img src="${r}${cover(b)}" loading="lazy" alt="${esc(b.title)} cover"></span></a>
+ <div><span class="kicker">${age(b)} · ${esc(b.category)}</span>
+ <h2><a href="${r}${bookPath(b)}">${esc(b.title)}</a></h2>
+ ${b.subtitle?`<p class="subtitle">${esc(b.subtitle)}</p>`:''}
+ <h3>${esc(b.guide)}</h3><p>${esc(b.note)}</p>
+ <p class="try"><strong>Try this together.</strong> ${esc(b.prompt)}</p>
+ <div class="card-actions">${previewBtn(b)}<a class="inline" href="${r}${bookPath(b)}">View book ${icon('arrow',17)}</a></div></div>
+ </section>`)}</div>
+ <aside class="prose"><h2>Which Whys book should we start with?</h2>
+ <p>Does your child want to hunt for a hidden star while you read? Start with <a href="${r}${bookPath(bookBy('million'))}">I Have a Million Whys!</a> for ages 3–7. Pip the fox explores 40 science questions with you.</p>
+ <p>For a reader who wants to pick a question and find the answer on their own, try <a href="${r}${bookPath(bookBy('whys'))}">1,000 Whys for Curious Kids</a> for ages 7–11. At seven, try a page of each and see which one earns a “just one more.”</p></aside>
+ </section>`
+const render=({path='',active,title,desc,image='assets/storytime.webp',imageAlt='A fox and a bunny sharing a story beneath a tree.',body,ld,keywords='',error=false})=>{
  const url=base+path,r=error?base:path?'../'.repeat(path.split('/').length-1):'./'
  const type=ld['@type']==='BlogPosting'?'article':ld['@type']==='Book'?'book':'website'
  const file=error?'404.html':path+'index.html'
- if(!error)pages.push(url)
+ if(!error)pages.push({url,image:base+image})
  const html=`<!doctype html>
 <html lang="en">
 <head>
@@ -137,6 +164,7 @@ const render=({path='',active,title,desc,image='assets/storytime.webp',body,ld,k
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
+${active==='home'?'<meta name="google-site-verification" content="RnjQ3EuiDyreiK0aGtPW-QaPoTgL09X0qLxlml-9WYs">':''}
 <meta name="theme-color" content="#fffcf5">
 <meta name="robots" content="${error?'noindex':'index,follow,max-image-preview:large'}">
 ${keywords?`<meta name="keywords" content="${esc(keywords)}">`:''}
@@ -146,11 +174,13 @@ ${error?'':`<link rel="canonical" href="${url}">`}
 <meta property="og:type" content="${type}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${base+image}">
+<meta property="og:image:alt" content="${esc(imageAlt)}">
 <meta property="og:site_name" content="Nora Books">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${base+image}">
+<meta name="twitter:image:alt" content="${esc(imageAlt)}">
 <link rel="alternate" type="application/rss+xml" title="The Reading Corner" href="${r}blog/feed.xml">
 <link rel="icon" href="${r}assets/nora.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="${r}assets/fonts/fredoka.ttf" type="font/ttf" crossorigin>
@@ -167,23 +197,90 @@ ${['home','books'].includes(active)?reader(r,books):''}
 </body></html>`
  write(file,html)
 }
-render({active:'home',title:'Nora Books | Illustrated Children’s Books for Ages 3–11',desc:'Read free samples of Nora Books picture books, science books, and detective puzzles for kids ages 3–11. Explore family activities and shop on Amazon.',keywords:'Nora Books, children’s books, illustrated books for kids, animal picture books, kids science books, puzzle books, read aloud, Kindle',body:home,ld:{'@type':'WebSite',name:'Nora Books',publisher,inLanguage:'en',mainEntity:{'@type':'ItemList',itemListElement:books.map((b,i)=>({'@type':'ListItem',position:i+1,url:base+bookPath(b),name:b.title}))}}})
-for(const b of books){
- const editions=['paperback','kindle'].filter(f=>b[f]).map(f=>({'@type':'Book',name:b.title,isbn:f==='paperback'?b.isbn:undefined,bookFormat:'https://schema.org/'+(f==='kindle'?'EBook':'Paperback'),url:amazon(b[f]),identifier:{'@type':'PropertyValue',propertyID:'ASIN',value:b[f]}}))
- render({path:bookPath(b),active:'books',title:b.title+' | '+age(b)+' | Nora Books',desc:b.summary+' '+age(b)+'. Preview five pages and shop '+(b.kindle?'Kindle or paperback':'the paperback')+' on Amazon.',image:asset(b),keywords:b.keywords,body:r=>detail(r,b),ld:{'@type':'Book',name:b.title,alternativeHeadline:b.subtitle||undefined,description:b.description,author:publisher,numberOfPages:b.pages,genre:b.category,keywords:b.keywords,image:base+asset(b),inLanguage:'en',audience:{'@type':'PeopleAudience',suggestedMinAge:b.ages[0],suggestedMaxAge:b.ages[1]},workExample:editions}})
+const catalogTerms=['Nora Books',...books.map(b=>b.title),'children’s books by age','illustrated books for kids','science books for kids','animal picture books','detective puzzle books']
+const termsFor=b=>['Nora Books',b.title,b.subtitle,age(b),b.category,...b.keywords].filter(Boolean)
+const reference=b=>({'@type':'Book','@id':base+bookPath(b)+'#book',name:b.title,url:base+bookPath(b)})
+const shelf={
+ '@type':'ItemList',name:'Children’s books by Nora Books',numberOfItems:books.length,
+ itemListElement:books.map((b,i)=>({'@type':'ListItem',position:i+1,item:reference(b)}))
 }
-render({path:'blog/',active:'blog',title:'The Reading Corner | Nora Books Blog',desc:'Try read-aloud games, quick science experiments and at-home mysteries with kids ages 3–11. Discover an activity for every Nora Books title.',body:blog,ld:{'@type':'Blog',name:'The Reading Corner',publisher,blogPost:posts.map(a=>({'@type':'BlogPosting',headline:a.title,url:base+articlePath(a)}))}})
+const pageFor=(path,name,section,sectionPath)=>({
+ '@type':'WebPage','@id':base+path,url:base+path,name,
+ isPartOf:{'@id':base+'#website'},
+ breadcrumb:{'@type':'BreadcrumbList',itemListElement:[
+   ['Nora Books',''],[section,sectionPath],[name,path]
+ ].map(([label,location],i)=>({'@type':'ListItem',position:i+1,name:label,item:base+location}))}
+})
+render({
+ active:'home',title:'Nora Books | Illustrated Children’s Books for Ages 3–11',
+ desc:'Explore Nora Books for ages 3–11. Read five free pages from each animal picture book, science book or detective puzzle adventure, then shop on Amazon.',
+ keywords:catalogTerms.join(', '),body:home,
+ ld:{'@type':'WebSite','@id':base+'#website',name:'Nora Books',publisher,inLanguage:'en',mainEntity:shelf}
+})
+render({
+ path:'books/',active:'books',title:'Children’s Books by Age and Interest | Nora Books',
+ desc:'Compare Nora Books for ages 3–11, from My First 100 Animals to 1,000 Whys for Curious Kids. Try a reading activity and five free pages from each book.',
+ keywords:catalogTerms.join(', '),body:guide,
+ ld:{'@type':'CollectionPage',name:'Children’s books by age and interest',publisher,inLanguage:'en',mainEntity:shelf}
+})
+for(const b of books){
+ const editions=['paperback','kindle'].filter(f=>b[f]).map(f=>({
+   '@type':'Book',name:b.title,author:publisher,isbn:f==='paperback'?b.isbn:undefined,
+   bookFormat:'https://schema.org/'+(f==='kindle'?'EBook':'Paperback'),url:amazon(b[f]),
+   identifier:{'@type':'PropertyValue',propertyID:'ASIN',value:b[f]}
+ }))
+ render({
+   path:bookPath(b),active:'books',title:b.title+' | '+b.subject+' | Nora Books',
+   desc:b.lead,image:asset(b),imageAlt:b.title+' by Nora Books, paperback cover',
+   keywords:termsFor(b).join(', '),body:r=>detail(r,b),
+   ld:{...reference(b),alternativeHeadline:b.subtitle||undefined,description:b.description,
+     author:publisher,numberOfPages:b.pages,genre:b.category,keywords:termsFor(b),
+     about:b.topics.map(name=>({'@type':'Thing',name})),image:base+asset(b),inLanguage:'en',
+     typicalAgeRange:b.ages.join('-'),audience:{'@type':'PeopleAudience',suggestedMinAge:b.ages[0],suggestedMaxAge:b.ages[1]},
+     mainEntityOfPage:pageFor(bookPath(b),b.title,'Our Books','books/'),workExample:editions}
+ })
+}
+render({
+ path:'blog/',active:'blog',title:'The Reading Corner | Kids’ Activities and Reading Ideas | Nora Books',
+ desc:'Try read-aloud games, quick science experiments and at-home mysteries with kids ages 3–11. Discover an activity for every Nora Books title.',
+ keywords:['family reading activities',...catalogTerms].join(', '),body:blog,
+ ld:{'@type':'Blog',name:'The Reading Corner',publisher,blogPost:posts.map(a=>({'@type':'BlogPosting',headline:a.title,url:base+articlePath(a)}))}
+})
 for(const a of posts){
  const b=bookBy(a.book)
- render({path:articlePath(a),active:'blog',title:a.title+' | Nora Books',desc:a.description,image:'assets/blog/'+a.book+'.jpg',keywords:[a.tag,b.title,b.keywords].join(', '),body:r=>article(r,a),ld:{'@type':'BlogPosting',headline:a.title,description:a.description,author:publisher,publisher,datePublished:a.date||'2026-12-28',image:base+'assets/blog/'+a.book+'.jpg',about:{'@type':'Book',name:b.title,url:base+bookPath(b)}}})
+ const desc=a.description.includes(b.title)?a.description:a.description+' Pair it with '+b.title+(b.title.endsWith('!')?'':'.')
+ const terms=[a.title,a.tag,...termsFor(b)]
+ render({
+   path:articlePath(a),active:'blog',title:a.title+' | Nora Books',desc,
+   image:'assets/blog/'+a.book+'.jpg',imageAlt:b.art,keywords:terms.join(', '),body:r=>article(r,a),
+   ld:{'@type':'BlogPosting',headline:a.title,description:desc,author:publisher,publisher,
+     datePublished:a.date||'2026-12-28',inLanguage:'en',image:base+'assets/blog/'+a.book+'.jpg',
+     keywords:terms,about:reference(b),mainEntityOfPage:pageFor(articlePath(a),a.title,'The Reading Corner','blog/')}
+ })
 }
-render({path:'about/',active:'about',title:'About Nora Books | Books for Curious Kids',desc:'Get to know Nora Books, choose an illustrated read-aloud, science book, or puzzle adventure, and find Amazon help with an order.',body:about,ld:{'@type':'AboutPage',mainEntity:publisher}})
+render({path:'about/',active:'about',title:'About Nora Books | Books for Curious Kids',desc:'Get to know Nora Books, choose an illustrated read-aloud, science book, or puzzle adventure, and find Amazon help with an order.',keywords:catalogTerms.join(', '),body:about,ld:{'@type':'AboutPage',mainEntity:publisher}})
 render({path:'404.html',error:true,active:'error',title:'Page not found | Nora Books',desc:'Back to the Nora Books bookshelf.',body:r=>`<div class="pagehead missing"><h1>We lost that page.</h1><p>The books and free samples are all together on our shelf.</p><a class="btn primary" href="${r}#books">Explore our books ${icon('arrow')}</a></div>`,ld:{'@type':'WebPage'}})
-write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml')
+// One permissive group also covers other search clients through the wildcard.
+const agents=['Googlebot','Bingbot','OAI-SearchBot','Claude-SearchBot','PerplexityBot','*']
+write('robots.txt',agents.map(agent=>'User-agent: '+agent).join('\n')+'\nAllow: /\n\nSitemap: '+base+'sitemap.xml')
 write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.map(url=>`  <url><loc>${esc(url)}</loc></url>`).join('\n')}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${pages.map(({url,image})=>`  <url><loc>${esc(url)}</loc><image:image><image:loc>${esc(image)}</image:loc></image:image></url>`).join('\n')}
 </urlset>`)
+// Optional plain-text catalog. HTML and the XML sitemap remain the primary discovery sources.
+write('llms.txt',`# Nora Books
+
+> Illustrated children’s books for ages 3–11. Every book page offers a five-page sample and links to available editions on Amazon.
+
+## Books
+
+${books.map(b=>`- [${b.title}](${base+bookPath(b)}) — ${age(b)}. ${b.summary} Paperback ISBN ${b.isbn}.${b.kindle?' Also available on Kindle.':''}`).join('\n')}
+
+## For families
+
+- [Choose a book by age and interest](${base}books/)
+- [About Nora Books](${base}about/)
+${posts.map(a=>`- [${a.title}](${base+articlePath(a)}) — An activity for ${bookBy(a.book).title}`).join('\n')}`)
 write('blog/feed.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>The Reading Corner | Nora Books</title><link>${base}blog/</link><description>Reading ideas and activities for families.</description><language>en-us</language><atom:link href="${base}blog/feed.xml" rel="self" type="application/rss+xml"/>
 ${list(posts,a=>`<item><title>${esc(a.title)}</title><link>${base+articlePath(a)}</link><guid>${base+articlePath(a)}</guid><description>${esc(a.description)}</description><pubDate>${new Date((a.date||'2026-12-28')+'T13:00:00Z').toUTCString()}</pubDate></item>`)}

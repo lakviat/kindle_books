@@ -1,0 +1,32 @@
+name: Notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - '**/index.html'
+      - 'sitemap.xml'
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          # Compare across all commits in a push without downloading old assets.
+          fetch-depth: 0
+          filter: blob:none
+      - name: Confirm live pages and notify IndexNow
+        id: notify
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: node scripts/indexnow.mjs
+      - name: IndexNow HTTP 200
+        if: steps.notify.outputs.status == '200'
+        run: echo 'URLs received by IndexNow.'
+      - name: IndexNow HTTP 202
+        if: steps.notify.outputs.status == '202'
+        run: echo 'URLs received. IndexNow key validation is pending.'

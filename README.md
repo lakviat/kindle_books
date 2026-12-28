@@ -23,6 +23,13 @@ Commit the generated HTML, feed, sitemap, and robots file along with the source 
 - Add an article at the start of `content/articles.json` using an existing record as a template. Use a unique slug, the matching book ID, and a date formatted YYYY-MM-DD. Put the associated illustration in `assets/blog/<id>.jpg`. The first three articles feature on the home page. Rebuild and verify after every edit.
 - The generator reads the custom domain from `CNAME`. When changing it, update GitHub Pages and DNS first. Rebuild, check HTTPS, and submit the sitemap URL at the new domain to the search engines. The site links are relative.
 
+## Search visibility
+
+- Use the exact cover title and subtitle. The book's `lead` is its search description, `subject` completes its page title and `topics` describe its subjects. Use specific phrases in `keywords`. Alternate spellings in `aliases` help the site search. Write the `guide`, `note` and `prompt` for families using the five sample pages.
+- Rebuilding updates the book guide, HTML, structured data, RSS feed, image sitemap, crawler rules and optional plain-text catalog. Preserve the homepage Google verification tag in `scripts/build.mjs`.
+- Check the sitemap and URL Inspection reports in Google Search Console. Search visibility and AI citations depend on the individual provider.
+- The IndexNow workflow sends changed public page URLs to participating search engines after checking their contents against the live site. Preview the URL list with `node scripts/indexnow.mjs --dry-run`. Keep the public key file and host in sync with `scripts/indexnow.mjs` when moving domains.
+
 ## What belongs here
 
 Only approved public excerpts and customer-facing material belong in this repository. Keep complete books, production files, account details, and private records outside this public project. The local fonts Fredoka and Nunito are distributed with their OFL licenses in `assets/fonts/`.

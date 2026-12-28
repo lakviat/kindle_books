@@ -1,0 +1,19 @@
+# Nora Books
+
+> Illustrated children’s books for ages 3–11. Every book page offers a five-page sample and links to available editions on Amazon.
+
+## Books
+
+- [My First 100 Animals](https://norabooksonline.com/books/my-first-100-animals/) — Ages 3–5. Learn animal names and sounds with 100 full-page pictures for preschoolers. Paperback ISBN 9798156532650. Also available on Kindle.
+- [I Have a Million Whys!](https://norabooksonline.com/books/i-have-a-million-whys/) — Ages 3–7. Join Pip the fox for 40 science questions, three experiments, and a hidden star hunt. Paperback ISBN 9798157563585.
+- [The Midnight Cookie Express](https://norabooksonline.com/books/the-midnight-cookie-express/) — Ages 7–10. Solve 60 puzzles with Junie Fox in a detective story set aboard a midnight train. Paperback ISBN 9798157533717.
+- [1,000 Whys for Curious Kids](https://norabooksonline.com/books/1000-whys-for-curious-kids/) — Ages 7–11. Find 1,000 questions and answers about space, animals, inventions, and more. Paperback ISBN 9798156542635.
+
+## For families
+
+- [Choose a book by age and interest](https://norabooksonline.com/books/)
+- [About Nora Books](https://norabooksonline.com/about/)
+- [Can you tell a rabbit by its thump?](https://norabooksonline.com/blog/animal-guessing-game/) — An activity for My First 100 Animals
+- [Why does the Moon follow our car?](https://norabooksonline.com/blog/why-the-moon-follows-your-car/) — An activity for 1,000 Whys for Curious Kids
+- [A dinner mystery for two detectives](https://norabooksonline.com/blog/dining-car-detectives/) — An activity for The Midnight Cookie Express
+- [Where did the ice cube go?](https://norabooksonline.com/blog/ice-cube-experiment/) — An activity for I Have a Million Whys!

@@ -16,14 +16,23 @@
   const query = $('#search input')
   const matches = all('.match')
   function normalize(text) {
-    return text.toLowerCase().replace(/(\d),(\d)/g,'$1$2').replace(/[^a-z0-9]+/g,' ').trim()
+    return text.toLowerCase().replace(/(\d),(?=\d)/g,'$1').replace(/['’]/g,'')
+      .replace(/\b1 million\b/g,'one million').replace(/\be-book\b/g,'ebook')
+      .replace(/\bisbn(?:-13)?\s*/g,'').replace(/\b97[89][\d-]{10,16}\b/g,n=>n.replaceAll('-',''))
+      .replace(/[^a-z0-9]+/g,' ').trim()
   }
+  const searchIndex = matches.map(el=>({
+    el, words:normalize(el.dataset.terms+' '+el.textContent).split(' ')
+  }))
   function search(){
-    const tokens = normalize(query.value).split(' ').filter(s=>s && !['a','for','to','the','and'].includes(s))
+    const tokens = normalize(query.value).split(' ').filter(s=>s && !['a','for','to','the','and','by','of','on','in'].includes(s))
     let count = 0
-    for(const el of matches) {
-      const source = ' '+normalize(el.dataset.terms+' '+el.textContent)+' '
-      el.hidden = !tokens.every(word=>/^\d+$/.test(word) ? source.includes(' '+word+' ') : source.includes(word.replace(/s$/,'')))
+    for(const {el,words} of searchIndex) {
+      el.hidden = !tokens.every(word=>{
+        if (/^\d+$/.test(word)) return words.includes(word)
+        const stem = word.length>3 ? word.replace(/s$/,'') : word
+        return words.some(term=>term.startsWith(stem))
+      })
       if(!el.hidden)count++
     }
     $('#results').textContent=!tokens.length?'All books and articles':count?count+' result'+(count===1?'':'s'):'No matches. Try an age, “fox”, or “science”.'
