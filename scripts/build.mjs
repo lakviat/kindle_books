@@ -1,4 +1,5 @@
 import fs from 'node:fs'
+import { createHash } from 'node:crypto'
 import { dirname, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
@@ -6,6 +7,8 @@ process.chdir(fileURLToPath(new URL('../',import.meta.url)))
 const domain = fs.existsSync('CNAME') ? fs.readFileSync('CNAME','utf8').trim() : ''
 if(domain&&!/^[a-z0-9.-]+$/i.test(domain)) throw new Error('Expected a bare hostname in CNAME')
 const base = (process.env.SITE_URL || (domain?'https://'+domain:'https://lakviat.github.io/kindle_books')).replace(/\/+$/,'')+'/'
+const revision = file => createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0,12)
+const cssVersion=revision('styles.css'), jsVersion=revision('app.js')
 const read = file => JSON.parse(fs.readFileSync('content/'+file+'.json','utf8'))
 const books=read('books'), posts=read('articles'), alt=read('samples'), transcript=read('transcript')
 const write=(path,data)=>{fs.mkdirSync(dirname(path),{recursive:true});fs.writeFileSync(path,data+'\n')}
@@ -59,7 +62,7 @@ const dialogs=r=>`<dialog id="shop" aria-labelledby="shop-title"><div class="dia
  ${list([...books,...posts],x=>{
  const b=x.book?bookBy(x.book):x, path=x.book?articlePath(x):bookPath(x), label=x.book?'Blog · '+x.tag:'Book · '+age(b)
  const ages=Array.from({length:b.ages[1]-b.ages[0]+1},(_,i)=>i+b.ages[0]).join(' ')
- return `<a class="match" data-terms="${esc([x.description,b.title,b.subtitle,ages,b.keywords,b.category,'ages years old',x.book?'':'paperback '+(b.kindle?'kindle ebook':'')].join(' '))}" href="${r}${path}"><img loading="lazy" src="${r}${x.book?'assets/blog/'+x.book+'.jpg':cover(x)}" alt=""><span><small>${esc(label)}</small>${esc(x.title)}</span>${icon('right')}</a>`
+ return `<a class="match" data-terms="${esc([x.description,b.title,b.isbn,b.subtitle,ages,b.keywords,b.category,'ages years old',x.book?'':'paperback '+(b.kindle?'kindle ebook':'')].join(' '))}" href="${r}${path}"><img loading="lazy" src="${r}${x.book?'assets/blog/'+x.book+'.jpg':cover(x)}" alt=""><span><small>${esc(label)}</small>${esc(x.title)}</span>${icon('right')}</a>`
  })}</div></dialog>`
 const previewBtn=b=>`<button class="preview" data-preview="${b.id}" aria-label="Read a free sample of ${esc(b.title)}">${icon('book',18)} Read a sample</button>`
 const reader=(r,set)=>`<dialog class="reader" id="reader" aria-labelledby="reader-title">
@@ -151,9 +154,9 @@ ${error?'':`<link rel="canonical" href="${url}">`}
 <link rel="alternate" type="application/rss+xml" title="The Reading Corner" href="${r}blog/feed.xml">
 <link rel="icon" href="${r}assets/nora.svg" type="image/svg+xml">
 <link rel="preload" as="font" href="${r}assets/fonts/fredoka.ttf" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="${r}styles.css">
+<link rel="stylesheet" href="${r}styles.css?v=${cssVersion}">
 ${schema({...ld,url})}
-<script src="${r}app.js" defer></script>
+<script src="${r}app.js?v=${jsVersion}" defer></script>
 </head>
 <body data-view="${active}">
 ${header(r,active)}
@@ -166,7 +169,7 @@ ${['home','books'].includes(active)?reader(r,books):''}
 }
 render({active:'home',title:'Nora Books | Illustrated Children’s Books for Ages 3–11',desc:'Read free samples of Nora Books picture books, science books, and detective puzzles for kids ages 3–11. Explore family activities and shop on Amazon.',keywords:'Nora Books, children’s books, illustrated books for kids, animal picture books, kids science books, puzzle books, read aloud, Kindle',body:home,ld:{'@type':'WebSite',name:'Nora Books',publisher,inLanguage:'en',mainEntity:{'@type':'ItemList',itemListElement:books.map((b,i)=>({'@type':'ListItem',position:i+1,url:base+bookPath(b),name:b.title}))}}})
 for(const b of books){
- const editions=['paperback','kindle'].filter(f=>b[f]).map(f=>({'@type':'Book',name:b.title,bookFormat:'https://schema.org/'+(f==='kindle'?'EBook':'Paperback'),url:amazon(b[f]),identifier:{'@type':'PropertyValue',propertyID:'ASIN',value:b[f]}}))
+ const editions=['paperback','kindle'].filter(f=>b[f]).map(f=>({'@type':'Book',name:b.title,isbn:f==='paperback'?b.isbn:undefined,bookFormat:'https://schema.org/'+(f==='kindle'?'EBook':'Paperback'),url:amazon(b[f]),identifier:{'@type':'PropertyValue',propertyID:'ASIN',value:b[f]}}))
  render({path:bookPath(b),active:'books',title:b.title+' | '+age(b)+' | Nora Books',desc:b.summary+' '+age(b)+'. Preview five pages and shop '+(b.kindle?'Kindle or paperback':'the paperback')+' on Amazon.',image:asset(b),keywords:b.keywords,body:r=>detail(r,b),ld:{'@type':'Book',name:b.title,alternativeHeadline:b.subtitle||undefined,description:b.description,author:publisher,numberOfPages:b.pages,genre:b.category,keywords:b.keywords,image:base+asset(b),inLanguage:'en',audience:{'@type':'PeopleAudience',suggestedMinAge:b.ages[0],suggestedMaxAge:b.ages[1]},workExample:editions}})
 }
 render({path:'blog/',active:'blog',title:'The Reading Corner | Nora Books Blog',desc:'Try read-aloud games, quick science experiments and at-home mysteries with kids ages 3–11. Discover an activity for every Nora Books title.',body:blog,ld:{'@type':'Blog',name:'The Reading Corner',publisher,blogPost:posts.map(a=>({'@type':'BlogPosting',headline:a.title,url:base+articlePath(a)}))}})

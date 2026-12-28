@@ -28,7 +28,8 @@
       "Playful sounds and actions for reading aloud"
     ],
     "keywords": "first animal words, preschool animal picture book, animal sounds, early vocabulary, read aloud, pets, wildlife, farm, ocean",
-    "art": "A brown rabbit sitting among clover and daisies."
+    "art": "A brown rabbit sitting among clover and daisies.",
+    "isbn": "9798156532650"
   },
   {
     "id": "million",
@@ -59,7 +60,8 @@
       "31 hidden stars, two picture hunts, and a quiz"
     ],
     "keywords": "preschool nature read aloud, kindergarten STEM activities, simple experiments at home, animal facts for little learners, sky moon and stars, seek and find pictures, family bedtime nonfiction",
-    "art": "Two children and Pip watch an ice cube melt on a yellow plate."
+    "art": "Two children and Pip watch an ice cube melt on a yellow plate.",
+    "isbn": "9798157563585"
   },
   {
     "id": "express",
@@ -90,7 +92,8 @@
       "Eight riddle answers that unlock a final clue"
     ],
     "keywords": "detective puzzle adventure, kids train mystery, logic puzzles, word searches, riddles, mazes, mystery activity book, puzzles for kids",
-    "art": "Junie Fox with her magnifying glass beside Pip and the midnight train."
+    "art": "Junie Fox with her magnifying glass beside Pip and the midnight train.",
+    "isbn": "9798157533717"
   },
   {
     "id": "whys",
@@ -121,6 +124,7 @@
       "A topic finder for readers on a mission"
     ],
     "keywords": "1000 whys, science questions for kids, curious kids, facts about space and animals, educational nonfiction, questions and answers, illustrated reference book",
-    "art": "A child aims a telescope at a starry sky dotted with planets."
+    "art": "A child aims a telescope at a starry sky dotted with planets.",
+    "isbn": "9798156542635"
   }
 ]
