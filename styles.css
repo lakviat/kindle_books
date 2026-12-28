@@ -1,6 +1,6 @@
 @font-face{font-family:Fredoka;src:url('assets/fonts/fredoka.ttf') format('truetype');font-weight:300 700;font-display:swap}
 @font-face{font-family:Nunito;src:url('assets/fonts/nunito.ttf') format('truetype');font-weight:200 1000;font-display:swap}
-:root{--navy:#172e4b;--teal:#087775;--orange:#e85c2b;--sun:#ffca49;--paper:#fffdf7;--body:#37495b;--line:#e7e7de;--heading:Fredoka,'Trebuchet MS',sans-serif}
+:root{--navy:#172e4b;--teal:#087775;--orange:#dc5024;--sun:#ffca49;--paper:#fffdf7;--body:#37495b;--line:#e7e7de;--heading:Fredoka,'Trebuchet MS',sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:14px}
 body{margin:0;background:var(--paper);color:var(--navy);font:550 17px/1.55 Nunito,Arial,sans-serif;-webkit-font-smoothing:antialiased}
@@ -53,8 +53,8 @@ nav a:hover,nav a[aria-current]{color:var(--teal)}
 /* Storybook spread */
 .hero{position:relative;isolation:isolate;background:#fff2df;overflow:hidden}
 .landscape{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:fill}
-.hero .container{display:flex;align-items:center;min-height:clamp(445px,35.4vw,680px)}
-.intro{padding:3.7vw 0 5.6vw 1.3%;position:relative;width:55%}
+.hero .container{display:flex;align-items:center;min-height:clamp(445px,35.4vw,584px)}
+.intro{padding:min(3.7vw,60px) 0 min(5.6vw,88px) 1.3%;position:relative;width:55%}
 .intro h1{font-size:clamp(55px,5.28vw,84px);font-weight:625;line-height:1.015;letter-spacing:-.028em}
 .intro h1 span,.intro h1 em{position:relative;display:inline-block;white-space:nowrap}
 .intro h1 em{font-style:normal;color:var(--orange)}
@@ -97,6 +97,7 @@ nav a:hover,nav a[aria-current]{color:var(--teal)}
 .posts{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 .post a,.post{display:flex;flex-direction:column;align-items:flex-start}
 .post a{height:100%;width:100%}
+.post img[src$="/animals.jpg"],.related img[src$="/animals.jpg"]{object-position:center 14%}
 .post img{width:100%;aspect-ratio:1.57;object-fit:cover;border-radius:22px;margin-bottom:20px}
 .kicker{color:var(--teal);font-weight:900;letter-spacing:.09em;font-size:13px;text-transform:uppercase}
 .post h3{margin:8px 0 10px;line-height:1.15;font-size:clamp(23px,2vw,31px)}
@@ -148,7 +149,7 @@ footer{border-top:1px solid var(--line);background:#fcf5e7}
 .post-intro h1{margin-top:10px}
 .post-intro img{width:100%;aspect-ratio:1.17;object-fit:cover;border-radius:28px}
 .about .post-intro{margin-top:62px}
-.about .post-intro img{object-position: right}
+.about .post-intro img{object-position:90% center}
 .byline{font-size:15px;display:block;margin-top:22px;font-weight:800}
 .prose{max-width:720px;margin:auto;font-size:19px;line-height:1.72}
 .prose p{margin:16px 0}
@@ -204,7 +205,8 @@ dialog::backdrop{background:#11233bb3;backdrop-filter:blur(4px)}
 @media(min-width:1920px){
  .hero .container{max-width:1500px}
  .intro{padding:70px 0 115px}
- .hero .landscape{object-fit:cover;object-position:50% 54%}
+ .hero .landscape{object-fit:fill}
+ .hero .container{min-height:min(32vw,800px)}
 }
 @media(max-width:1100px){
  .container{width:90%}
@@ -231,7 +233,7 @@ dialog::backdrop{background:#11233bb3;backdrop-filter:blur(4px)}
  .intro h1{font-size:5.9vw}
  .intro p{font-size:17px;width:89%}
  .hero .container{min-height:390px}
- .landscape{object-fit:fill}
+ .landscape{object-fit:cover;object-position:57% 50%}
  .shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 26px}
  .book-card h3{font-size:25px}
  .foot-top,.welcome{flex-wrap:wrap}
@@ -257,7 +259,7 @@ dialog::backdrop{background:#11233bb3;backdrop-filter:blur(4px)}
  .tools{gap:1px}
  .intro h1{font-size:clamp(40px,10.4vw,59px);line-height:1.04}
  .hero .container{min-height:0;display:block;width:94%}
- .intro{text-align:center;width:100%;padding:37px 0 62vw}
+ .intro{text-align:center;width:100%;padding:34px 0 calc(65vw + 12px)}
  .intro p{max-width:360px;margin:20px auto;font-size:17px;line-height:1.42}
  .intro .btn{font-size:16px;padding:.87em 1.4em}
  .landscape{inset:auto 0 0 auto;height:65vw;width:100%;object-fit:cover;object-position:96% center;mask-image:linear-gradient(transparent,#000 13%)}

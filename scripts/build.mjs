@@ -2,8 +2,10 @@ import fs from 'node:fs'
 import { dirname, relative } from 'node:path'
 import { fileURLToPath } from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
-// Point this at the final HTTPS domain when the custom domain goes live.
-const base = (process.env.SITE_URL || 'https://lakviat.github.io/kindle_books').replace(/\/+$/,'')+'/'
+// Build all share and search URLs from the same domain GitHub Pages serves.
+const domain = fs.existsSync('CNAME') ? fs.readFileSync('CNAME','utf8').trim() : ''
+if(domain&&!/^[a-z0-9.-]+$/i.test(domain)) throw new Error('Expected a bare hostname in CNAME')
+const base = (process.env.SITE_URL || (domain?'https://'+domain:'https://lakviat.github.io/kindle_books')).replace(/\/+$/,'')+'/'
 const read = file => JSON.parse(fs.readFileSync('content/'+file+'.json','utf8'))
 const books=read('books'), posts=read('articles'), alt=read('samples'), transcript=read('transcript')
 const write=(path,data)=>{fs.mkdirSync(dirname(path),{recursive:true});fs.writeFileSync(path,data+'\n')}
